@@ -19,6 +19,11 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { checkoutHandoff } from "./lib/shipsite-checkout.mjs";
+import { handleApi } from "./backend/api.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -196,9 +201,8 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
-export default {
-  async fetch(request, env, ctx) {
-    const secureUrl = httpsRedirectFor(request.url);
+async function siteHandler(request, env, ctx) {
+  const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
@@ -222,6 +226,7 @@ export default {
     else headers.delete("X-Frame-Options");
     headers.set("Referrer-Policy", referrerPolicyFor(request.url));
     headers.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
+    if (preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     if (env.CF_VERSION_METADATA?.id) headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
     const enforceScriptSrc = String(env.CSP_SCRIPT_SRC ?? "").toLowerCase() === "enforce";
     if (enforceScriptSrc && (headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) {
@@ -245,5 +250,38 @@ export default {
     }
     const status = permanentRedirectStatus(response.status);
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
-  },
-};
+}
+
+// A preview never indexes: every page, redirect and API answer of a preview
+// carries X-Robots-Tag: noindex, nofollow (worker.mjs rules). The production
+// site is indexed; its robots.txt and canonical URLs come from the build.
+function withApiHeaders(response, env) {
+  const headers = new Headers(response.headers);
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+  if (env.SHIPSITE_ENVIRONMENT === "preview") headers.set("X-Robots-Tag", "noindex, nofollow");
+  if (env.CF_VERSION_METADATA?.id) headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+// /api first: the platform sign-in bridge (when its secrets are bound), then
+// the platform callback relay receiver, then the site's own routes. Everything
+// else is the static site.
+async function handleAny(request, env, ctx) {
+  const { pathname } = new URL(request.url);
+  if (pathname === "/api" || pathname.startsWith("/api/")) {
+    const auth = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (auth) return auth;
+    const relay = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: () => false });
+    if (relay) return relay;
+    return withApiHeaders(await handleApi(request, env, ctx), env);
+  }
+  return siteHandler(request, env, ctx);
+}
+
+// The checkout handoff: crawler, prefetch and HEAD requests to
+// /api/pay/checkout are refused before any provider session is created, and
+// pages may opt into the inline-v1 flow (X-Shipsite-Checkout) that turns the
+// provider redirect into { redirect } JSON. This checkout returns a hosted
+// redirect or sign-in, so the site advertises the handoff.
+export default checkoutHandoff(handleAny, (request, env) => env.CHECKOUT_DISABLED === "1");

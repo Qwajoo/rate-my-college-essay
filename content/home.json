@@ -2,7 +2,7 @@
   "title": "College Essay Grader — Free Instant Score & Feedback",
   "description": "Paste a Common App, UC PIQ, supplemental or transfer essay and get a free score out of 100, five rubric bars and the two fixes that cost you most.",
   "h1": "College Essay Grader",
-  "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, credit packs start at $4.99. Start with a [college essay grader](/) score, then send the same draft to the [UC PIQ grader](/uc-piq-grader/) or the [Common App essay grader](/common-app-essay-grader/).",
+  "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, credit packs start at $4.99. Start with a [college essay grader](/) score, then re-score the same draft under another type from the same tool's menu.",
   "ctas": [
     {
       "label": "Grade my essay free",
@@ -124,31 +124,31 @@
       "steps": [
         {
           "title": "The input",
-          "body": "A 612-word Common App personal statement, first draft. It opened with 'Ever since I was a child, I have always been passionate about science.' and spent four paragraphs summarizing a robotics club season without a single scene."
+          "body": "The 170-word Common App draft the grader ships with: four paragraphs summarizing one robotics season, opening on 'Ever since I was a child, I have always been passionate about building and improving things.'"
         },
         {
           "title": "The output",
-          "body": "Total 71/100. Opening hook 8/15 — the first line matched the cliché list. Story and specificity 14/25 — no scene longer than one sentence. Reflection 18/25, prompt fit 18/20, structure 13/15. Word limit: 612 of 650, pass. The two fixes named: replace the stock opener with the moment the robot failed, and cut one summary paragraph to make room for a scene."
+          "body": "Total 71/100, band 70-79. Opening hook 8/15 — the first line matched the cliché list twice. Story and specificity 14/25 — only 3 of the 12 sentences carry a scene detail; the rest summarize. Reflection and insight 18/25, prompt fit 18/20, structure and clarity 13/15. Word limit: 170 of 650, pass. The two fixes named: open on one specific moment instead of the stock opener, and cut one summary paragraph for a scene."
         },
         {
           "title": "The fix and the re-score",
-          "body": "The writer opened with the failure moment and added one specific scene: 71 became 84. Because the engine is deterministic, that 13-point gain is the rubric's honest verdict on the changes — not noise, not a new random roll."
+          "body": "The writer opened on 6:47 a.m. on competition morning and traded a summary paragraph for the wiring scene: 71 became 94. The opening hook moved 8 to 15, story 14 to 25, reflection 18 to 21 and structure 13 to 15, while prompt fit held at 18. Because the engine is deterministic, that 23-point gain is the rubric's honest verdict on the changes — not noise, not a new random roll."
         },
         {
           "title": "Verify it yourself",
           "body": "Paste a draft, note the score, change one thing, and re-score: this college essay grader returns the same number for the same text, every time. If a bar ever looks wrong to you, say so through the [contact page](/contact/) with the input and the score you expected — every report is reproducible, so a claimed error can be checked exactly."
         },
         {
-          "title": "A second example: a UC PIQ",
-          "body": "A 320-word PIQ answer scored 76. Prompt fit lost points because half the answer described the club rather than the applicant's role in it. The fix: cut background to two sentences and state one lesson learned."
+          "title": "A second target, same draft",
+          "body": "Switch the type menu to UC PIQ and the same engine re-targets the same draft at 350 words instead of 650: the rubric bars keep their weights and the word-limit verdict now reads against the PIQ limit. Type first, score second — that is the whole discipline."
         },
         {
-          "title": "The re-check",
-          "body": "After those edits the same engine returned 86. Ten points from two sentences is typical on a PIQ: specifics and stated reflection are its heaviest bars."
+          "title": "Try the revision yourself",
+          "body": "Load the worked example or its revised draft from the grader above: each fills the draft box without overwriting what you have typed, and Undo puts your own text back. Then change one line and re-score — the sheet tells you exactly what the change bought."
         },
         {
           "title": "What the flags look like",
-          "body": "Every rule flag names its trigger — stock opener matched the cliché list, paragraphs averaging 90 words. You edit the sentence the flag points at, not the score."
+          "body": "Every rule flag names its trigger — the sample's two flags both sit in its opener: 'Ever since I was a child' and 'I have always been passionate about'. You edit the sentence the flag points at, not the score."
         },
         {
           "title": "When the number refuses to move",
@@ -159,35 +159,35 @@
     {
       "id": "essay-types",
       "title": "Every application essay type has its own rules",
-      "body": "This college essay grader adjusts its word limit and rubric weights to the type you choose. Dedicated pages for each type sit one click away.",
+      "body": "This college essay grader adjusts its word limit and rubric weights to the type you choose. Pick the type in the grader above; each one sets its own word limit and minimum before scoring.",
       "items": [
         {
           "title": "Common App personal statement",
-          "body": "Seven prompts, 650 words, one essay for most of your list. Score it on the [Common App essay grader](/common-app-essay-grader/), built around narrative and reflection."
+          "body": "Seven prompts, 650 words, one essay for most of your list. Score it with the grader's Common App type, built around narrative and reflection."
         },
         {
           "title": "UC PIQs",
-          "body": "Four answers chosen from eight questions, 350 words each, sent to every UC campus. The [UC PIQ grader](/uc-piq-grader/) scores against the University of California's own format ([official PIQ rules](https://admission.universityofcalifornia.edu/how-to-apply/apply-by-selection/freshman-questions-guidance.html))."
+          "body": "Four answers chosen from eight questions, 350 words each, sent to every UC campus. The grader's UC PIQ type scores against the University of California's own format ([official PIQ rules](https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html))."
         },
         {
           "title": "Supplemental essays",
-          "body": "Why-us and why-major answers run short, so word discipline and prompt fit dominate. The [supplemental essay grader](/supplemental-essay-grader/) weights them accordingly."
+          "body": "Why-us and why-major answers run short, so word discipline and prompt fit dominate. The grader's supplemental type weights them accordingly."
         },
         {
           "title": "Transfer essays",
-          "body": "A transfer essay must explain a path, not repeat a high-school story. The [transfer essay grader](/transfer-essay-grader/) checks that the draft answers the transfer prompt directly."
+          "body": "A transfer essay must explain a path, not repeat a high-school story. The grader's transfer type checks that the draft answers the transfer prompt directly."
         },
         {
           "title": "Openers alone",
-          "body": "If you are stuck on the first line, the [hook rater](/college-essay-hook-rater/) scores an opening hook on its own before you commit a full draft to it."
+          "body": "If you are stuck on the first line, the grader's hook type scores an opening hook on its own before you commit a full draft to it."
         },
         {
           "title": "Topic choice",
-          "body": "Before you write, the [topic rater](/college-essay-topic-rater/) tells you whether an idea can carry 650 words or will collapse into summary."
+          "body": "Before you write, the grader's topic type tells you whether an idea can carry 650 words or will collapse into summary."
         },
         {
           "title": "Choosing among them",
-          "body": "Grade the draft you have. Still choosing a subject? Start with the topic rater. Draft stalls after line one? Score the hook alone first. One type per check keeps every score honest."
+          "body": "Grade the draft you have. Still choosing a subject? Start with the topic type. Draft stalls after line one? Score the hook alone first. One type per check keeps every score honest."
         },
         {
           "title": "Why the type matters",
@@ -337,7 +337,7 @@
     },
     {
       "question": "Which essay types are supported?",
-      "answer": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. There are also dedicated raters for an opening hook on its own and for topic choice before you write."
+      "answer": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. The grader also takes an opening hook on its own and a topic note before you write."
     },
     {
       "question": "Will it write my essay for me?",
@@ -413,7 +413,7 @@
             "name": "Which essay types are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. There are also dedicated raters for an opening hook on its own and for topic choice before you write."
+              "text": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. The grader also takes an opening hook on its own and a topic note before you write."
             }
           },
           {

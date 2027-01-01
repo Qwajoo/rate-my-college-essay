@@ -1,45 +1,164 @@
 @import "tailwindcss";
-@import "./frame-theme.css";
+@import "./site.css";
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   look here (the :root colour, font, radius and motion values, the base
-   styles, anything else). The geometry is the platform's: app/frame.css
-   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
-   page's lines, the spacing and type scale and the control sizes, and the
-   line above adds its names beside Tailwind's own (p-group, gap-related,
-   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
-   define paints nothing. Rename, extend or delete it as the design needs. */
-@theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-foreground: var(--text);
-  --color-muted: var(--text-muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-on-accent: var(--on-accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-accent-line: var(--accent-line);
-  --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
-  --color-secondary-soft: var(--secondary-soft);
-  --color-secondary-line: var(--secondary-line);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-bad: var(--bad);
-  --color-ok-ink: var(--ok-ink);
-  --color-warn-ink: var(--warn-ink);
-  --color-bad-ink: var(--bad-ink);
-  --color-ok-soft: var(--ok-soft);
-  --color-warn-soft: var(--warn-soft);
-  --color-bad-soft: var(--bad-soft);
-  --color-ok-line: var(--ok-line);
-  --color-warn-line: var(--warn-line);
-  --color-bad-line: var(--bad-line);
+/* ============================================================
+   Rate My College Essay — "bluebook exam desk" (approved comp)
+   Ultramarine #2338C9 exam field, white score sheet, red pen
+   #C8203C reserved for the lowest bar and rule flags.
+   Control edges #6E7794 (>=3:1 on white and paper).
+   ============================================================ */
 
-  --radius-panel: var(--radius);
-  --radius-control: var(--radius-control);
+:root{
+  --background:#EDEFF6;--surface:#FFFFFF;--surface-alt:#F4F5FB;
+  --text:#101322;--text-quiet:#414867;
+  --accent:#2338C9;--accent-strong:#1B2CA3;--accent-press:#16248A;--on-accent:#FFFFFF;
+  --pen:#C8203C;--pen-soft:#FBEAED;
+  --line:#DDE0EC;--edge:#6E7794;--field:#E7E9F2;
+  --radius:14px;--radius-sm:9px;--radius-xs:6px;
+  --font-display:'Bodoni Moda',Georgia,'Times New Roman',serif;
+  --font-ui:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
+html{background:var(--background);}
+body{background:var(--background);color:var(--text);font-family:var(--font-ui);font-size:17px;line-height:1.55;margin:0;}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-0.015em;text-wrap:balance;margin:0;}
+p{text-wrap:pretty;margin:0;}
+a{color:var(--accent);}
+::selection{background:#C9D0FF;color:#101322;}
+
+/* page line */
+.ss-container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px;box-sizing:border-box;}
+
+/* header on the same ultramarine field */
+.ss-header{background:var(--accent);color:#fff;}
+.ss-header-row{display:flex;align-items:center;gap:22px;padding:14px 0;}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;}
+.brand-mark{width:26px;height:26px;flex:none;border-radius:4px;background:#fff;position:relative;overflow:hidden;}
+.brand-mark::before{content:"";position:absolute;left:5px;top:5px;right:5px;height:2px;background:var(--accent);}
+.brand-mark::after{content:"";position:absolute;left:5px;top:11px;width:10px;height:2px;background:var(--pen);}
+.brand-name{font-family:var(--font-display);font-weight:600;font-size:19px;letter-spacing:-0.01em;}
+.nav-links{display:flex;gap:18px;margin-left:6px;}
+.nav-links a{color:#fff;text-decoration:none;font-size:16px;padding:10px 2px;border-bottom:2px solid transparent;}
+.nav-links a:hover{border-bottom-color:rgba(255,255,255,.7);}
+.nav-links a[aria-current="page"]{border-bottom-color:#fff;}
+.signin{margin-left:auto;color:#fff;text-decoration:none;font-size:16px;padding:10px 2px;border-bottom:1px solid rgba(255,255,255,.55);}
+.signin:hover{border-bottom-color:#fff;}
+.ss-header a:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+
+/* the exam field stage */
+.ss-field-stage{background:var(--accent);color:#fff;padding:26px 0 34px;}
+.ss-hero-head h1{color:#fff;font-size:2rem;line-height:1.15;}
+.ss-hero-tool{margin-top:18px;}
+.ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius);padding:22px;}
+.ss-tool-body{display:flex;flex-direction:column;gap:22px;}
+.ss-tool-part{min-width:0;}
+.ss-fields{display:flex;flex-direction:column;gap:16px;}
+.ss-field{display:flex;flex-direction:column;gap:6px;}
+.ss-field-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;}
+.ss-field-label{font-size:15px;font-weight:600;color:var(--text-quiet);}
+.word-count{font-size:14px;color:var(--text-quiet);font-variant-numeric:tabular-nums;}
+.control{width:100%;box-sizing:border-box;background:#fff;border:2px solid var(--edge);border-radius:var(--radius-sm);color:var(--text);font:400 17px/1.5 var(--font-ui);padding:12px 14px;}
+.control:hover{border-color:var(--accent);}
+.control:focus-visible{outline:3px solid var(--accent-press);outline-offset:2px;}
+textarea.control{min-height:260px;resize:vertical;}
+select.control{min-height:48px;}
+.ss-primary{background:var(--accent);color:#fff;border:2px solid var(--accent);border-radius:var(--radius-sm);font:600 17px/1 var(--font-ui);min-height:48px;padding:0 22px;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,transform 80ms ease;}
+.ss-primary:hover{background:var(--accent-strong);border-color:var(--accent-strong);}
+.ss-primary:active{background:var(--accent-press);border-color:var(--accent-press);transform:translateY(1px);}
+.ss-primary:focus-visible{outline:3px solid var(--accent-press);outline-offset:3px;}
+.ss-primary[aria-disabled="true"]{background:#B7BFE3;border-color:#B7BFE3;color:#fff;cursor:not-allowed;}
+.ss-aux{background:none;border:2px solid transparent;border-radius:var(--radius-sm);color:var(--accent);font:600 15px/1 var(--font-ui);min-height:44px;padding:0 10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;}
+.ss-aux:hover{border-color:var(--edge);}
+.ss-aux:focus-visible{outline:3px solid var(--accent-press);outline-offset:2px;}
+
+/* the score card */
+.result{background:var(--surface-alt);border-radius:var(--radius-sm);padding:18px 18px 16px;display:flex;flex-direction:column;gap:14px;}
+.score-top{display:flex;align-items:flex-end;gap:14px;}
+.score-num{font-family:var(--font-display);font-weight:700;font-size:3.25rem;line-height:.95;font-variant-numeric:tabular-nums;}
+.score-den{font-size:17px;color:var(--text-quiet);padding-bottom:6px;}
+.score-band{margin-left:auto;text-align:right;font-size:15px;color:var(--text-quiet);padding-bottom:4px;}
+.chip-pen{display:inline-block;background:var(--pen-soft);color:#8A1224;border-radius:var(--radius-xs);font-weight:600;padding:3px 8px;font-size:14px;}
+.bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;}
+.bar-row{display:grid;grid-template-columns:9.2rem 1fr 3.2rem;align-items:center;gap:10px;padding:5px 0;}
+.bar-name{font-size:15px;}
+.bar-track{height:8px;background:var(--field);border-radius:999px;overflow:hidden;}
+.bar-fill{display:block;height:100%;width:var(--fill,0%);border-radius:999px;background:var(--accent);transform-origin:left center;}
+.bar-fill[data-low="true"]{background:var(--pen);}
+.bar-points{font-variant-numeric:tabular-nums;text-align:right;font-weight:600;font-size:15px;}
+.wordlimit{font-size:15px;color:var(--text-quiet);}
+.wordlimit strong{color:var(--text);}
+.rule-scan{background:#fff;border-radius:var(--radius-xs);border-left:3px solid var(--pen);padding:10px 12px;font-size:15px;}
+.rs-title{font-weight:700;font-size:14px;color:var(--text-quiet);}
+.flag-match{color:var(--pen);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px;font-weight:600;}
+.fixes{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:8px;font-size:15px;}
+.fixes strong{display:block;font-size:16px;}
+.delta{display:inline-block;background:var(--pen-soft);color:#8A1224;font-weight:700;border-radius:var(--radius-xs);padding:3px 8px;font-size:14px;font-variant-numeric:tabular-nums;}
+
+/* states — scoped to the tool card, not the document */
+.st{display:none;}
+.ss-tool:not([data-state]) .st-arrival,.ss-tool[data-state=""] .st-arrival{display:flex;}
+.ss-tool[data-state="working"] .st-working{display:flex;}
+.ss-tool[data-state="success"] .st-revised{display:flex;}
+.ss-tool[data-state="reset"] .st-empty{display:flex;}
+.ss-tool[data-state="validation_error"] .st-error,.ss-tool[data-state="runtime_error"] .st-error{display:flex;}
+.st-arrival,.st-working,.st-revised,.st-empty,.st-error{flex-direction:column;gap:14px;}
+.working-head{font-size:16px;font-weight:600;}
+.progress{height:10px;background:var(--field);border-radius:999px;overflow:hidden;}
+.progress span{display:block;height:100%;width:var(--fill,0%);background:var(--accent);border-radius:999px;animation:rmBarGrow 260ms cubic-bezier(0.2,0,0,1) both;transform-origin:left center;}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;font-size:14px;}
+.chips li{border-radius:999px;padding:5px 10px;background:#fff;color:var(--text-quiet);}
+.chips li.done{color:var(--accent);font-weight:600;}
+.chips li.now{background:var(--accent);color:#fff;font-weight:600;}
+.hint{font-size:16px;color:var(--text-quiet);padding:26px 0;}
+.alert-error{background:var(--pen-soft);color:#8A1224;border-left:3px solid var(--pen);border-radius:var(--radius-xs);padding:12px 14px;font-size:15px;font-weight:600;}
+
+/* motion */
+@keyframes rmBarGrow{from{transform:scaleX(0);}}
+@keyframes rmFadeUp{from{opacity:0;transform:translateY(6px);}}
+.ss-tool[data-state="success"] .bar-fill{animation:rmBarGrow 260ms cubic-bezier(0.2,0,0,1) both;}
+.ss-tool[data-state="success"] .delta{animation:rmFadeUp 200ms cubic-bezier(0.2,0,0,1) both;}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;}
+  .bar-fill{transform:none!important;}
+}
+
+/* below the tool */
+.ss-hero-intro{color:rgba(255,255,255,.86);font-size:15px;padding-top:16px;}
+.ss-section{background:var(--background);padding:44px 0;}
+.ss-section h2{font-size:1.5rem;margin-bottom:10px;}
+.lede{max-width:64ch;color:var(--text-quiet);}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+.steps li{display:flex;gap:12px;}
+.steps .num{font-family:var(--font-display);font-size:1.25rem;line-height:1.2;color:var(--accent);min-width:1.4rem;}
+.steps strong{display:block;}
+.ss-footer{background:var(--accent);color:#fff;padding:32px 0 26px;}
+.ss-footer a{color:#fff;text-decoration:none;font-size:15px;}
+.ss-footer a:hover{text-decoration:underline;}
+.ss-footer a:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px;}
+.foot-grid h3{font-size:15px;font-family:var(--font-ui);font-weight:700;color:rgba(255,255,255,.86);margin-bottom:8px;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;}
+.foot-note{margin-top:24px;font-size:14px;color:rgba(255,255,255,.86);max-width:80ch;}
+
+/* two-pane score sheet on desktop; one pane on everything narrower */
+@media (min-width:940px){
+  .ss-tool-body[data-split]{display:grid;grid-template-columns:1.05fr .95fr;}
+}
+
+@media (max-width:939px){
+  .nav-links{display:none;}
+  .ss-tool{padding:18px;}
+  .ss-hero-head h1{font-size:1.65rem;}
+  textarea.control{min-height:200px;}
+  .bar-row{grid-template-columns:7.4rem 1fr 2.9rem;}
+  .score-num{font-size:2.7rem;}
+  .score-den{padding-bottom:3px;}
+  .ss-section{padding:36px 0;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:519px){
+  .foot-grid{grid-template-columns:1fr;}
+  .bar-row{grid-template-columns:6.6rem 1fr 2.7rem;}
+}
+
+/* the big score number (EssayGrader result card) */
+.ss-total{font-family:var(--font-display);font-size:44px;line-height:1;font-weight:600;color:var(--ink);font-variant-numeric:lining-nums;}

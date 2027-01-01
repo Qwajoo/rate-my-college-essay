@@ -1,54 +1,195 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Every visitor-facing word the site's own code writes — chrome labels, tool
+// labels, states, errors, aria-labels, form status text — comes from this file
+// by key. Pages pass uiStringsFor(language) to client tools as props; a client
+// component never imports lib/site-config. The rubric's own fixed copy
+// (dimension names, fix wording) lives with the engine in lib/grading.ts.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
-
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+export type UiStrings = {
+  lang: string;
+  /** chrome */
+  skipToContent: string;
+  menuLabel: string;
+  menuClose: string;
+  primaryNavLabel: string;
+  menuNavLabel: string;
+  menuLinks: { href: string; label: string }[];
+  /** tool */
+  toolRegionLabel: string;
+  resultRegionLabel: string;
+  typeLabel: string;
+  draftLabel: string;
+  draftPlaceholder: string;
+  typeOptions: { id: string; label: string }[];
+  scoreButton: string;
+  scoreButtonBusy: string;
+  clearDraft: string;
+  loadExample: string;
+  loadRevised: string;
+  undo: string;
+  sampleNote: string;
+  sampleCardLabel: string;
+  emptyTitle: string;
+  emptyBody: string;
+  workingTitle: string;
+  workingSteps: string[];
+  shortEssayError: string;
+  shortHookError: string;
+  runtimeErrorTitle: string;
+  runtimeErrorBody: string;
+  retryLabel: string;
+  totalSub: string;
+  bandChipTemplate: string;
+  dimensionsTitle: string;
+  wordLimitTitle: string;
+  wordWithinTemplate: string;
+  wordOverTemplate: string;
+  flagsTitle: string;
+  fixesTitle: string;
+  fixWord: string;
+  downloadReport: string;
+  deltaTemplate: string;
+  gainTemplate: string;
+  dropTemplate: string;
+  revisedBadge: string;
+  lowestHint: string;
+  reportFooter: string;
+  exportFileName: string;
+  exportHeader: string;
+  flagsEmpty: string;
+  fixesEmpty: string;
+  statusStripNote: string;
+  wordCountTemplate: string;
+  exampleV1Label: string;
+  exampleV2Label: string;
+  exampleStripLabel: string;
+  sourceLinkLabel: string;
+  flagsOpenerPrefix: string;
+  flagsOpenerSuffix: string;
+  /** contact form */
+  formTitle: string;
+  formIntro: string;
+  emailLabel: string;
+  messageLabel: string;
+  messagePlaceholder: string;
+  sendButton: string;
+  sendingButton: string;
+  statusOk: string;
+  statusInvalid: string;
+  statusError: string;
+  statusRateLimited: string;
+  formPrivacyNote: string;
+  /** pricing */
+  tableCheckedTemplate: string;
+  billingStateNote: string;
+  planContactLine: string;
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
+const en: UiStrings = {
+  lang: "en",
+  skipToContent: "Skip to main content",
+  menuLabel: "Menu",
+  menuClose: "Close menu",
+  primaryNavLabel: "Primary",
+  menuNavLabel: "All pages",
+  menuLinks: [
+    { href: "/", label: "Essay grader" },
+    { href: "/pricing/", label: "Pricing" },
+    { href: "/contact/", label: "Contact" },
+    { href: "/privacy/", label: "Privacy policy" },
+    { href: "/terms/", label: "Terms of use" },
+    { href: "/cookies/", label: "Cookie policy" },
+    { href: "/refund/", label: "Refund policy" },
+  ],
+  toolRegionLabel: "College essay grader",
+  resultRegionLabel: "Rubric score sheet",
+  typeLabel: "Essay type",
+  draftLabel: "Your draft",
+  draftPlaceholder: "Paste your draft here — the whole thing, first line to last.",
+  typeOptions: [
+    { id: "common-app", label: "Common App personal statement — 650-word limit" },
+    { id: "uc-piq", label: "UC PIQ — 350-word limit" },
+    { id: "supplemental", label: "Supplemental / Why Us — 300-word limit" },
+    { id: "transfer", label: "Transfer essay — 650-word limit" },
+    { id: "hook", label: "Opening hook only — no word limit" },
+    { id: "topic", label: "Topic note before writing — no word limit" },
+  ],
+  scoreButton: "Score my draft",
+  scoreButtonBusy: "Scoring…",
+  clearDraft: "Clear draft",
+  loadExample: "Load the worked example",
+  loadRevised: "Load the revised example",
+  undo: "Undo",
+  sampleNote:
+    "Worked example — a real draft and its real score sheet. Edit it or clear it freely; Undo brings your own text back.",
+  sampleCardLabel: "Worked example score sheet",
+  emptyTitle: "Your score sheet appears here",
+  emptyBody: "Pick a type, paste a draft, and press Score. Nothing leaves your browser.",
+  workingTitle: "Reading your draft",
+  workingSteps: [
+    "Checking the word limit…",
+    "Scanning openers and clichés…",
+    "Scoring the five rubric bars…",
+  ],
+  shortEssayError: "Add at least 50 words so the rubric has something to read.",
+  shortHookError: "Add at least 5 words so the rubric has something to read.",
+  runtimeErrorTitle: "That score did not go through",
+  runtimeErrorBody:
+    "Your draft is still in the box. Press Score again — the grader runs on your device, so a retry is instant.",
+  retryLabel: "Score again",
+  totalSub: "out of 100",
+  bandChipTemplate: "Band {band}",
+  dimensionsTitle: "Five admissions rubric bars",
+  wordLimitTitle: "Word limit",
+  wordWithinTemplate: "{words} of {limit} words — within the limit.",
+  wordOverTemplate: "{words} of {limit} words — over by {over}. Trim {over} to fit.",
+  flagsTitle: "Rule scan",
+  fixesTitle: "The two fixes that move the score",
+  fixWord: "Fix",
+  downloadReport: "Download report",
+  deltaTemplate: "Previous score {from} → {to}",
+  gainTemplate: "+{delta} on the same rubric",
+  dropTemplate: "{delta} lower than the previous score",
+  revisedBadge: "Revised example",
+  lowestHint: "lowest bar",
+  reportFooter: "Coaching and feedback only — a rubric estimate, not an admissions prediction.",
+  exportFileName: "college-essay-score-sheet.txt",
+  exportHeader: "Rate My College Essay — rubric score sheet",
+  flagsEmpty: "Nothing flagged in the rule scan.",
+  fixesEmpty: "No fixes left — this draft is at the top of its rubric band.",
+  statusStripNote:
+    "Free, no sign-up. The score is computed in your browser — the draft never leaves your device.",
+  wordCountTemplate: "{words} words in the box",
+  exampleV1Label: "The draft as pasted",
+  exampleV2Label: "The revised draft",
+  exampleStripLabel: "The same rubric applied twice: the pasted draft scored 71, the revised draft scored 94.",
+  sourceLinkLabel: "Source",
+  flagsOpenerPrefix: "— flagged in the opening lines:",
+  flagsOpenerSuffix: "the rule scan reads the first two sentences first.",
+  formTitle: "Message the owner",
+  formIntro:
+    "One question per message. The form goes to the site's owner inbox; you get a reply from hello@ratemycollegeessay.com.",
+  emailLabel: "Your email",
+  messageLabel: "Your message",
+  messagePlaceholder:
+    "What happened, what you expected instead, and any input involved (a link is fine).",
+  sendButton: "Send message",
+  sendingButton: "Sending…",
+  statusOk:
+    "Message received. Replies come from hello@ratemycollegeessay.com, usually within three business days.",
+  statusInvalid: "Add a valid email and a message, then send again.",
+  statusError: "That did not send — your text is still here. Try again in a moment.",
+  statusRateLimited:
+    "Too many messages in a short window — wait a little and send again.",
+  formPrivacyNote:
+    "Messages are stored only to answer you. Ask for deletion any time: hello@ratemycollegeessay.com.",
+  tableCheckedTemplate: "Prices and allowances checked {date}.",
+  billingStateNote:
+    "Card checkout is not switched on in this release — nothing is charged, and the prices and allowances above are the standing list. Ask anything through the contact page.",
+  planContactLine: "Questions about this plan? Write to hello@ratemycollegeessay.com or use the contact page.",
+};
+
+const strings: Record<string, UiStrings> = { en };
+
 export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
-
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+  return strings[language] ?? strings.en;
 }

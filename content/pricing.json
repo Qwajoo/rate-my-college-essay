@@ -160,7 +160,7 @@
     },
     {
       "question": "Where do the paid reads run?",
-      "answer": "Cloud generations run on the site's own server through a stronger cloud model; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [about page](/about/) explains what the deeper read can and cannot judge."
+      "answer": "Cloud generations run on the site's own server through a stronger cloud model — Google's Gemini, called through its official API; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [terms of use](/terms/) spell out the boundary: coaching and feedback only, never ghostwriting or AI-detection evasion."
     }
   ],
   "schema": {
