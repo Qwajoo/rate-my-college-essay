@@ -103,7 +103,8 @@
 .foot-legal a{color:#fff;}
 /* home sections on the pale paper field */
 .sec-grid{display:grid;gap:10px;}
-.sec-prose{max-width:76ch;}
+.sec-prose{max-width:68ch;margin-inline:auto;}
+.section-lead{max-width:68ch;}
 .sec-body{color:var(--text-quiet);margin-top:2px;max-width:76ch;}
 .sec-body a{text-decoration:underline;}
 .steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px;max-width:76ch;}
@@ -193,3 +194,22 @@
 .plan-card{gap:12px;}
 .compare-wrap{margin:18px 0 0;max-width:100%;}
 .pricing-faq{padding-bottom:48px;}
+
+/* phone header: the links fold behind the Menu drawer below 940px */
+@media (max-width:939px){
+  .menu-btn{display:inline-flex;}
+}
+
+/* label columns keep their words on one line on phones (the table scrolls) */
+.compare-table th{min-width:8.5rem;}
+
+/* wrap headlines and long prose between phrases instead of a stub last line */
+h1,h2,h3,.lede{text-wrap:balance;}
+p,li{text-wrap:pretty;}
+
+/* freshness line under the page's last section */
+.freshness{font-size:13px;color:var(--text-quiet);margin:0;}
+
+/* full-bleed bands share the container's inner text edge */
+.closing-inner{padding-inline:20px;}
+.contact-hero .ss-container{padding-inline:20px;}

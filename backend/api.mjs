@@ -65,8 +65,9 @@ function waffoFor(env) {
   const merchantId = test ? env.PAYMENT_TEST_MERCHANT_ID : env.PAYMENT_MERCHANT_ID;
   const privateKey = test ? env.PAYMENT_TEST_PRIVATE_KEY : env.PAYMENT_PRIVATE_KEY;
   if (!merchantId || !privateKey) return null;
-  try { return { client: new WaffoPancake({ merchantId, privateKey }), mode: test ? "test" : "live" }; }
-  catch { return null; }
+  const pem = privateKey.replace(/\\n/g, "\n").trim();
+  try { return { client: new WaffoPancake({ merchantId, privateKey: pem }), mode: test ? "test" : "live" }; }
+  catch (e) { console.error("waffoFor ctor failed:", e?.message ?? e); return null; }
 }
 const tierEnvVar = (tier) => "WAFFO_PRODUCT_" + tier.toUpperCase().replace(/-/g, "_");
 const productIdFor = (env, tier) =>

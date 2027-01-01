@@ -156,7 +156,7 @@ export default function ContactPage({
         </section>
 
         {whatToWrite ? (
-          <section className="page-section">
+          <section className="page-section" id={whatToWrite.id}>
             <div className="ss-container">
               <h2>{whatToWrite.title}</h2>
               <RichText text={whatToWrite.body} className="section-lead" />
@@ -173,12 +173,26 @@ export default function ContactPage({
         ) : null}
 
         {limits ? (
-          <section className="page-section">
+          <section className="page-section" id={limits.id}>
             <div className="ss-container">
               <h2>{limits.title}</h2>
               <RichText text={limits.body} className="section-lead" />
             </div>
           </section>
+        ) : null}
+        {content.updatedAt ? (
+          <div className="ss-container">
+            <p className="freshness">
+              Last updated:{" "}
+              <time dateTime={content.updatedAt}>
+                {new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                })}
+              </time>
+            </p>
+          </div>
         ) : null}
       </main>
       <SiteFooter config={config} />

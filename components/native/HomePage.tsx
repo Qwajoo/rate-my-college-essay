@@ -381,6 +381,20 @@ export default function HomePage({
             ) : null}
           </div>
         </section>
+        {content.updatedAt ? (
+          <div className="ss-container">
+            <p className="freshness">
+              Last updated:{" "}
+              <time dateTime={content.updatedAt}>
+                {new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                })}
+              </time>
+            </p>
+          </div>
+        ) : null}
       </main>
       <SiteFooter config={config} />
     </>

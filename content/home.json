@@ -2,6 +2,7 @@
   "title": "College Essay Grader — Free Instant Score & Feedback",
   "description": "Paste a Common App, UC PIQ, supplemental or transfer essay and get a free score out of 100, five rubric bars and the two fixes that cost you most.",
   "h1": "College Essay Grader",
+  "updatedAt": "2026-12-31",
   "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, credit packs start at $4.99. Start with a [college essay grader](/) score, then re-score the same draft under another type from the same tool's menu.",
   "ctas": [
     {
@@ -19,7 +20,7 @@
     {
       "id": "tool",
       "title": "Grade your draft now",
-      "body": "Choose the essay type, paste your draft, and press Score. The report appears on the same screen: a total out of 100, five rubric bars, your word-limit check and the two highest-priority fixes.",
+      "body": "Choose the essay type in the college essay grader, paste your draft, and press Score. The report appears on the same screen: a total out of 100, five rubric bars, your word-limit check and the two highest-priority fixes.",
       "steps": [
         {
           "title": "Paste your draft",
@@ -46,7 +47,7 @@
         },
         {
           "title": "Rule checks run first",
-          "body": "Opening-line check, cliché list, sentence and paragraph statistics, and word-limit math. The report labels these as rule scans so you know what was flagged and why."
+          "body": "Opening-line check, cliché list, sentence and paragraph statistics, and word-limit math. The report labels these as rule scans so you know what was flagged and why. A college essay grader is only trustworthy when its rules are visible, so every flag names the sentence that tripped it."
         },
         {
           "title": "The rubric turns checks into points",
@@ -54,7 +55,7 @@
         },
         {
           "title": "Where the free report ends",
-          "body": "Sentence-by-sentence comments, an AI-tone risk scan and a deeper v1-to-v2 reading use a stronger cloud model and are part of the paid plans. The free score needs none of that: it is complete on its own."
+          "body": "Sentence-by-sentence comments, an AI-tone risk scan and a deeper v1-to-v2 reading use a stronger cloud model and are part of the paid plans. The free score needs none of that: it is complete on its own. Those deeper passes are what the paid plans of this college essay grader cover."
         },
         {
           "title": "Reading your report",
@@ -69,7 +70,7 @@
     {
       "id": "rubric",
       "title": "The admissions rubric behind your score",
-      "body": "The score is not one vague number. Five dimensions, weighted by essay type, add up to the total — the same shape an admissions reader's rubric takes, applied to your draft with fixed rules.",
+      "body": "The score is not one vague number. Five dimensions, weighted by essay type, add up to the total — the same shape an admissions reader's rubric takes, and the same rubric the college essay grader applies to your draft with fixed rules.",
       "items": [
         {
           "title": "Opening hook — 15 points",
@@ -93,7 +94,7 @@
         },
         {
           "title": "Weighting by essay type",
-          "body": "A narrative-heavy Common App essay leans on story and reflection. A UC PIQ leans on prompt fit and insight. The rubric weights each type separately, which is why the grader asks for the type before it scores. That type-specific admissions rubric is the difference between a score you can act on and a generic grade."
+          "body": "A narrative-heavy Common App essay leans on story and reflection. A UC PIQ leans on prompt fit and insight. The rubric weights each type separately, which is why the grader asks for the type before it scores. That type-specific admissions rubric is the difference between a score you can act on and a generic grade. The college essay grader keeps each type's weights fixed, so two drafts are always scored the same way."
         },
         {
           "title": "How points move",
@@ -101,7 +102,7 @@
         },
         {
           "title": "90 and above",
-          "body": "Structure, specifics and stated reflection are all in place. Polish word choice, not substance."
+          "body": "Structure, specifics and stated reflection are all in place. Polish word choice, not substance. At this level the college essay grader is mostly confirming what a careful reader already senses."
         },
         {
           "title": "80-89",
@@ -120,11 +121,11 @@
     {
       "id": "worked-example",
       "title": "A worked example",
-      "body": "Here is what a real check looks like, with the input and the output the grader returned for it.",
+      "body": "Here is what a real check looks like, with the input and the output the college essay grader returned for it.",
       "steps": [
         {
           "title": "The input",
-          "body": "The 170-word Common App draft the grader ships with: four paragraphs summarizing one robotics season, opening on 'Ever since I was a child, I have always been passionate about building and improving things.'"
+          "body": "The 170-word Common App draft the grader ships with: four paragraphs summarizing one robotics season, opening on 'Ever since I was a child, I have always been passionate about building and improving things.'. It stays short on purpose: a college essay grader test draft should be quick to paste and quick to re-check."
         },
         {
           "title": "The output",
@@ -148,11 +149,11 @@
         },
         {
           "title": "What the flags look like",
-          "body": "Every rule flag names its trigger — the sample's two flags both sit in its opener: 'Ever since I was a child' and 'I have always been passionate about'. You edit the sentence the flag points at, not the score."
+          "body": "Every rule flag names its trigger — the sample's two flags both sit in its opener: 'Ever since I was a child' and 'I have always been passionate about'. You edit the sentence the flag points at, not the score. Paste the same sample into the college essay grader yourself and the flags land on the same sentences."
         },
         {
           "title": "When the number refuses to move",
-          "body": "If two revisions leave the score flat, check what the rubric can see. Swapping one vague phrase for another moves nothing; adding a scene, naming what a moment taught you, or answering the prompt's actual question does. The bars reward concrete detail and stated reflection, so aim your next edit at the lowest bar, not at the total."
+          "body": "If two revisions leave the score flat in the college essay grader, check what the rubric can see. Swapping one vague phrase for another moves nothing; adding a scene, naming what a moment taught you, or answering the prompt's actual question does. The bars reward concrete detail and stated reflection, so aim your next edit at the lowest bar, not at the total."
         }
       ]
     },
@@ -171,7 +172,7 @@
         },
         {
           "title": "Supplemental essays",
-          "body": "Why-us and why-major answers run short, so word discipline and prompt fit dominate. The grader's supplemental type weights them accordingly."
+          "body": "Why-us and why-major answers run short, so word discipline and prompt fit dominate. The grader's supplemental type weights them accordingly. Word discipline is where most supplements lose points, and it is exactly what a college essay grader measures."
         },
         {
           "title": "Transfer essays",
@@ -187,7 +188,7 @@
         },
         {
           "title": "Choosing among them",
-          "body": "Grade the draft you have. Still choosing a subject? Start with the topic type. Draft stalls after line one? Score the hook alone first. One type per check keeps every score honest."
+          "body": "Grade the draft you have. Still choosing a subject? Start with the topic type. Draft stalls after line one? Score the hook alone first. One type per check keeps every score honest. Whichever you pick, the college essay grader scores the draft you actually have, not the one you planned."
         },
         {
           "title": "Why the type matters",
@@ -198,11 +199,11 @@
     {
       "id": "free-vs-paid",
       "title": "Free score, paid depth",
-      "body": "The full score report is free and needs no account. The paid plans add what a fixed rubric cannot do: sentence-by-sentence comments and an AI-tone risk scan from a stronger cloud model.",
+      "body": "The full score report is free and needs no account. The paid plans add what a fixed rubric cannot do: sentence-by-sentence comments and an AI-tone risk scan from a stronger cloud model. The paid side never changes the score: the college essay grader returns the same number free, and the plans only add depth.",
       "items": [
         {
           "title": "Free: the full score report",
-          "body": "Total, five bars, two fixes, word-limit check, rule scans, export. No sign-up, no daily counter. The free score runs on your device, so it never costs you anything."
+          "body": "Total, five bars, two fixes, word-limit check, rule scans, export. No sign-up, no daily counter. The free score runs on your device, so it never costs you anything. Free is the whole score — the college essay grader holds no part of the report back for paying users."
         },
         {
           "title": "Pro: $9 a month",
@@ -296,15 +297,15 @@
         },
         {
           "title": "No detection evasion",
-          "body": "The AI-tone risk scan flags prose that reads as machine-written so you can make it sound like you. It is not built to defeat detectors, and the site will not help with that."
+          "body": "The AI-tone risk scan flags prose that reads as machine-written so you can make it sound like you. It is not built to defeat detectors, and the site will not help with that. An honest college essay grader helps you write better prose, not hide it."
         },
         {
           "title": "No admission odds",
-          "body": "A score says how a draft reads against its rubric. It cannot predict whether any college admits you, and no grader can."
+          "body": "A score says how a draft reads against its rubric. It cannot predict whether any college admits you, and no college essay grader can."
         },
         {
           "title": "Where the rules end",
-          "body": "The free engine checks structure, clichés, openers and limits — not taste. A distinctive voice can score 78 while a safer draft scores 85; use the bars as directions, not a verdict on your story. Common App prompts change by cycle, so confirm this year's prompts at [commonapp.org](https://www.commonapp.org)."
+          "body": "The free engine checks structure, clichés, openers and limits — not taste. A distinctive voice can score 78 while a safer draft scores 85; use the bars as directions, not a verdict on your story. Common App prompts change by cycle, so confirm this year's prompts at [commonapp.org](https://www.commonapp.org). No college essay grader replaces the read of a counselor who knows you."
         },
         {
           "title": "No originality score",
@@ -325,7 +326,7 @@
   "faq": [
     {
       "question": "Is the free score really free?",
-      "answer": "Yes. The full report — total out of 100, five rubric bars, two fixes, word-limit check — runs on your own device with no sign-up, no email and no daily count. Only the paid plans add sentence-by-sentence comments and an AI-tone risk scan, which need a stronger cloud model."
+      "answer": "Yes. The college essay grader's full report — total out of 100, five rubric bars, two fixes, word-limit check — runs on your own device with no sign-up, no email and no daily count. Only the paid plans add sentence-by-sentence comments and an AI-tone risk scan, which need a stronger cloud model."
     },
     {
       "question": "Does my essay get uploaded?",
@@ -333,11 +334,11 @@
     },
     {
       "question": "How is this different from other tools?",
-      "answer": "You see the full score report before any sign-up — several graders run a progress bar first and ask for an account before showing anything. The score is also reproducible: the same draft always returns the same number, so a revision's point gain is measurable."
+      "answer": "You see the full score report before any sign-up — several graders run a progress bar first and ask for an account before showing anything. This college essay grader is also reproducible: the same draft always returns the same number, so a revision's point gain is measurable."
     },
     {
       "question": "Which essay types are supported?",
-      "answer": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. The grader also takes an opening hook on its own and a topic note before you write."
+      "answer": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. The grader also takes an opening hook on its own and a topic note before you write. Each type is a one-menu switch in the college essay grader, so you never re-paste a draft to re-target it."
     },
     {
       "question": "Will it write my essay for me?",
@@ -345,7 +346,7 @@
     },
     {
       "question": "What's the catch?",
-      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
+      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back. The only boundary is depth: the college essay grader keeps its whole score free and charges for the longer analysis passes."
     }
   ],
   "schema": {

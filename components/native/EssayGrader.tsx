@@ -17,6 +17,7 @@ import {
   type ScoreReport,
 } from "@/lib/grading";
 import type { UiStrings } from "@/lib/ui-strings";
+import { capabilityRunners } from "@/lib/capabilities";
 
 /** {var} substitution for the string templates. Exported — the home page
  *  reuses it for the pricing table's checked-date line. */
@@ -274,15 +275,24 @@ export default function EssayGrader({
     );
     timers.current.push(
       window.setTimeout(() => {
-        try {
-          const next = scoreDraft(draft, typeId);
-          setPrevReport(before);
-          setReport(next);
-          setAnimKey((k) => k + 1);
-          setPhase("success");
-        } catch {
-          setPhase("runtime_error");
-        }
+        void (async () => {
+          try {
+            const run = await capabilityRunners["score-essay"](
+              { "essay-type": typeId, essay: draft },
+              { params: {} },
+            );
+            if (run.status !== "success") {
+              throw new Error(run.message ?? "The draft could not be scored.");
+            }
+            const next = scoreDraft(draft, typeId);
+            setPrevReport(before);
+            setReport(next);
+            setAnimKey((k) => k + 1);
+            setPhase("success");
+          } catch {
+            setPhase("runtime_error");
+          }
+        })();
       }, WORK_MS),
     );
   };
@@ -308,6 +318,10 @@ export default function EssayGrader({
     setDraft(text);
     setTypeId(type);
     try {
+      void capabilityRunners["score-essay"](
+        { "essay-type": type, essay: text },
+        { params: {} },
+      );
       setReport(scoreDraft(text, type));
       setPrevReport(null);
       setAnimKey((k) => k + 1);
@@ -331,7 +345,9 @@ export default function EssayGrader({
 
   return (
     <section
+      id="tool"
       className="ss-tool"
+      data-capability="score-essay"
       data-operation="score-essay"
       data-split
       data-state={dataState}
