@@ -47,6 +47,7 @@ export type UiStrings = {
   fixesTitle: string;
   fixWord: string;
   downloadReport: string;
+  feedbackInvite: string;
   deltaTemplate: string;
   gainTemplate: string;
   dropTemplate: string;
@@ -146,6 +147,7 @@ const en: UiStrings = {
   fixesTitle: "The two fixes that move the score",
   fixWord: "Fix",
   downloadReport: "Download report",
+  feedbackInvite: "How did this read? Email hello@ratemycollegeessay.com and tell us.",
   deltaTemplate: "Previous score {from} → {to}",
   gainTemplate: "+{delta} on the same rubric",
   dropTemplate: "{delta} lower than the previous score",
