@@ -53,6 +53,7 @@ a{color:var(--accent);}
 .ss-tool-part{min-width:0;}
 .ss-fields{display:flex;flex-direction:column;gap:16px;}
 .ss-field{display:flex;flex-direction:column;gap:6px;}
+.ss-field:has(> textarea#essay){align-self:stretch;align-items:stretch;}
 .ss-field-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;}
 .ss-field-label{font-size:15px;font-weight:600;color:var(--text-quiet);}
 .word-count{font-size:14px;color:var(--text-quiet);font-variant-numeric:tabular-nums;}
