@@ -333,7 +333,7 @@ export default function HomePage({
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <section className="ss-hero ss-lines ss-field-stage" aria-labelledby="stage-h1">
+        <section id="tool" className="ss-hero ss-lines ss-field-stage" aria-labelledby="stage-h1">
           <div className="ss-container">
             <div className="ss-hero-head">
               <h1 id="stage-h1">{content.h1}</h1>
@@ -375,7 +375,7 @@ export default function HomePage({
           <div className="ss-container closing-inner">
             <h2 id="closing-h">{toolSection?.title ?? content.h1}</h2>
             {content.ctas?.[0] ? (
-              <Link className="closing-cta" href={content.ctas[0].href}>
+              <Link className="closing-cta" href="#tool">
                 {content.ctas[0].label}
               </Link>
             ) : null}

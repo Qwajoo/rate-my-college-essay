@@ -165,11 +165,15 @@ function bucketLimited(key, cap = 60) {
 function payStatus(env, plan) {
   const waffo = waffoFor(env);
   const mode = waffo ? waffo.mode : "setup";
-  const catalog = plans.products?.[mode] ?? {};
-  const products = Object.fromEntries(PAID_TIERS.filter((t) => catalog[t]).map((t) => [t, catalog[t]]));
-  const productId = plan && PAID_TIERS.includes(plan) ? catalog[plan] ?? null : null;
-  // ready: this Worker can actually create a checkout for the named tier.
-  const ready = !!waffo && !!productId;
+  // The same lookup checkout charges with: the env var per tier, plans.json as
+  // the fallback. products lists the active public product ids.
+  const products = Object.fromEntries(
+    PAID_TIERS.map((t) => [t, productIdFor(env, t)]).filter(([, id]) => !!id)
+  );
+  const productId = plan && PAID_TIERS.includes(plan) ? products[plan] ?? null : null;
+  // ready: this Worker can actually create a checkout (keys bound and every
+  // approved tier has a verified product) — independent of a ?plan= argument.
+  const ready = !!waffo && PAID_TIERS.every((t) => !!products[t]);
   return { keysBound: !!waffo, ready, mode, project: env.SHIPSITE_PROJECT_ID ?? null, productId, products };
 }
 

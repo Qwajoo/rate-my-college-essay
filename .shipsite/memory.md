@@ -17,7 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-_(none yet)_
+- 2027-01-01 · QA keeps finding: commerce:site-payment-redirect: the site's checkout session (GET /api/pay/checkout) did not reach Waffo's hosted checkout (at /api/pay/checkout, HTTP 500): {"error":"internal_error"} — fix the site's ow — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_594c4bfb-9a4-infra-qa)
 
 ## Lessons
 - 2027-01-01 · The primary keyword must land at 1-3% of visible words, spread one natural mention per section, never twice in one sentence. — why: QA sent it back on / (from copy agent)

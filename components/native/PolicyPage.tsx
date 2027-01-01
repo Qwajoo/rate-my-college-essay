@@ -72,6 +72,18 @@ export function PolicyDocument({
         <section className="page-section doc-tail">
           <div className="ss-container">
             <p>{s.planContactLine}</p>
+            {content.updatedAt ? (
+              <p className="freshness">
+                Last updated:{" "}
+                <time dateTime={content.updatedAt}>
+                  {new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </time>
+              </p>
+            ) : null}
           </div>
         </section>
       </main>

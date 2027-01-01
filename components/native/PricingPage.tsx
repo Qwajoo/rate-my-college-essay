@@ -246,7 +246,7 @@ export default function PricingPage({
         ) : null}
 
         {faqSection && faq.length ? (
-          <section className="page-section pricing-faq" id="billing-questions">
+          <section className="page-section pricing-faq" id={faqSection.id}>
             <div className="ss-container">
               <h2>{faqSection.title}</h2>
               <RichText text={faqSection.body} className="section-lead" />
@@ -260,6 +260,20 @@ export default function PricingPage({
               </div>
             </div>
           </section>
+        ) : null}
+        {content.updatedAt ? (
+          <div className="ss-container">
+            <p className="freshness">
+              Last updated:{" "}
+              <time dateTime={content.updatedAt}>
+                {new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                })}
+              </time>
+            </p>
+          </div>
         ) : null}
       </main>
       <SiteFooter config={config} />
