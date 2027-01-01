@@ -9,7 +9,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { RichText } from "./rich-text";
-import { fill } from "./EssayGrader";
+import { fill } from "./fill";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageCta, PageSection } from "@/lib/content";
 import type { Route, SiteConfig } from "@/lib/site-config";
