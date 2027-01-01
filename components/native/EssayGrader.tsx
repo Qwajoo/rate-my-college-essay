@@ -43,9 +43,9 @@ function bandLabel(band: ScoreReport["band"]): string {
 }
 
 function lowestKeyOf(report: ScoreReport): ScoreReport["dimensions"][number]["key"] {
-  return report.dimensions.reduce((best, dim) =>
-    dim.points / dim.max < best.points / best.max ? dim : best,
-  );
+  return report.dimensions.reduce(
+    (best, dim) => (dim.points / dim.max < best.points / best.max ? dim : best),
+  ).key;
 }
 
 function ScoreCard({
