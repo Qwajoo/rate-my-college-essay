@@ -33,11 +33,11 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/refund/": RefundPage,
   "/terms/": TermsPage,
   "/about/": AboutPage,
-  "/common-app-essay-grader/": makeToolPage({ typeId: "common-app", draft: SAMPLE_ESSAY }),
-  "/uc-piq-grader/": makeToolPage({ typeId: "uc-piq", draft: SAMPLE_ESSAY }),
-  "/supplemental-essay-grader/": makeToolPage({ typeId: "supplemental", draft: SAMPLE_ESSAY }),
+  "/common-app-essay-grader/": makeToolPage({ typeId: "common-app" }),
+  "/uc-piq-grader/": makeToolPage({ typeId: "uc-piq" }),
+  "/supplemental-essay-grader/": makeToolPage({ typeId: "supplemental" }),
   "/college-essay-hook-rater/": makeToolPage({ typeId: "hook" }),
   "/college-essay-topic-rater/": makeToolPage({ typeId: "topic" }),
-  "/transfer-essay-grader/": makeToolPage({ typeId: "transfer", draft: SAMPLE_ESSAY }),
+  "/transfer-essay-grader/": makeToolPage({ typeId: "transfer" }),
 };
 
