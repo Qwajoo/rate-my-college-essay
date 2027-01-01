@@ -205,10 +205,12 @@ async function payCheckout(request, env) {
   const url = new URL(request.url);
   const tier = url.searchParams.get("plan") ?? "";
   const funnel = {};
-  for (const [q, key, re] of [["sfr", "shipsite_ref", SFR_RE], ["offer", "shipsite_offer", FUNNEL_RE], ["variant", "shipsite_variant", FUNNEL_RE], ["moment", "shipsite_moment", MOMENTS]]) {
+  for (const [q, key, re] of [["sfr", "shipsite_ref", SFR_RE], ["offer", "shipsite_offer", FUNNEL_RE], ["variant", "shipsite_variant", FUNNEL_RE]]) {
     const v = url.searchParams.get(q);
     if (v && re.test(v)) funnel[key] = v;
   }
+  const moment = url.searchParams.get("moment");
+  if (MOMENTS.has(moment)) funnel.shipsite_moment = moment;
   const session = await sessionFromRequest(env, request);
   if (!session) {
     return wantsHtml(request)
