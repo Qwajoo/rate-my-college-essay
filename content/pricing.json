@@ -123,7 +123,7 @@
   "faq": [
     {
       "question": "Is the college essay grader really free?",
-      "answer": "Yes. The instant score, five rubric bars, word-limit check, rule scan and two prioritized fixes run in your browser without sign-in. You only need credits for deeper feedback."
+      "answer": "Yes. The free grader runs in your browser without sign-in. After editing your draft, press “Score my draft” again to compare scores. You only need credits for deeper feedback."
     },
     {
       "question": "Do I need to cancel after my last draft?",
@@ -187,7 +187,7 @@
             "name": "Is the college essay grader really free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The instant score, five rubric bars, word-limit check, rule scan and two prioritized fixes run in your browser without sign-in. You only need credits for deeper feedback."
+              "text": "Yes. The free grader runs in your browser without sign-in. After editing your draft, press “Score my draft” again to compare scores. You only need credits for deeper feedback."
             }
           },
           {

@@ -374,11 +374,9 @@ export default function HomePage({
         <section className="closing-band" aria-labelledby="closing-h">
           <div className="ss-container closing-inner">
             <h2 id="closing-h">{toolSection?.title ?? content.h1}</h2>
-            {content.ctas?.[0] ? (
-              <Link className="closing-cta" href={content.ctas[0].href}>
-                {content.ctas[0].label}
-              </Link>
-            ) : null}
+            <a className="closing-cta" href="#tool">
+              {s.scoreButton}
+            </a>
           </div>
         </section>
         {content.updatedAt ? (
