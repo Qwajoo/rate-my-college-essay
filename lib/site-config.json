@@ -199,12 +199,27 @@
       "copyContractRef": "copy:f9f09f0c3f83cb7438b344c30d36b9e567ca6c3072afecb52510891c97c5b0fa",
       "verdict": "not_applicable",
       "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/college-essay-hook-rater/",
+      "contentKey": "college-essay-hook-rater",
+      "role": "tool_variant",
+      "title": "College Essay Hook Rater — Free Hook Score & Check",
+      "description": "Paste your opening paragraph for a free hook score out of 100, a cliché and topic-collision check, and the two fixes that make the first lines grab readers.",
+      "index": true,
+      "navLabel": "Hook Rater",
+      "lastModified": "2027-01-01",
+      "canonical": "/college-essay-hook-rater/"
     }
   ],
   "nav": [
     {
       "label": "Essay grader",
       "href": "/"
+    },
+    {
+      "label": "Hook Rater",
+      "href": "/college-essay-hook-rater/"
     },
     {
       "label": "Pricing",
@@ -1376,6 +1391,8 @@
   "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction.",
   "analyticsTags": {
     "ga4": "G-HZD7L0SQE5",
+    "clarity": "102485ye3mk",
+    "gtm": "GTM-M5KS4MRK",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "ratemycollegeessay.com"

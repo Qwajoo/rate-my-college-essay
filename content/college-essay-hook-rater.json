@@ -1,0 +1,187 @@
+{
+  "title": "College Essay Hook Rater — Free Hook Score & Check",
+  "description": "Paste your opening paragraph for a free hook score out of 100, a cliché and topic-collision check, and the two fixes that make the first lines grab readers.",
+  "h1": "College Essay Hook Rater",
+  "heroText": "The grading engine on this page is preset as a hook rater: pick your essay type, paste your opening paragraph, press Score, and read a hook score out of 100 on the same screen. It is free, needs no login, and is built for applicants checking whether their first lines earn the second.",
+  "ctas": [
+    {
+      "label": "Score your hook free",
+      "href": "/college-essay-hook-rater/#hook-rater-tool",
+      "primary": true
+    },
+    {
+      "label": "See credit plans",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Grade a full draft free",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hook-rater-tool",
+      "title": "The hook rater, preset and ready",
+      "body": "Everything a college essay hook rater needs sits on the first screen. The engine is the same browser-based grader that powers the whole site, preset here for openings: the essay-type menu already carries the four application genres plus the opening-hook and topic-note modes, the placeholder asks for a first paragraph instead of a whole draft, and the sample report just below speaks the variant. The free score is computed by a deterministic engine that runs in your browser — when you press Score, the text you pasted is evaluated on your device and the result appears immediately, with no account, no queue, and nothing sent to a server for the free score. If you want the whole draft graded instead of the opening, the [home grader](/) applies the full rubric.",
+      "items": [
+        {
+          "title": "Choose the essay type",
+          "body": "Common App personal statement, UC PIQ, supplemental, or transfer — plus an opening-hook-only mode with no word limit. The selection sets the opening-line weighting and the word limit the report checks against."
+        },
+        {
+          "title": "Paste your opening paragraph",
+          "body": "Just the first paragraph — the lines a reader reaches before deciding whether to continue. The rater evaluates what an admissions reader reads first, and ignores whatever follows it."
+        },
+        {
+          "title": "Press Score",
+          "body": "The score, the flags and the fixes render on the same screen, in seconds. There is no waiting page and nothing to configure before you see a result."
+        }
+      ]
+    },
+    {
+      "id": "what-the-hook-score-measures",
+      "title": "What the hook score measures",
+      "body": "A college essay hook rater can only be as useful as its rubric is honest, so this one publishes what it weighs. Five counted rubric bars combine into the total out of 100, and two of them carry most of an opening's fate: opening-line strength (the hook bar) asks whether the very first sentence creates a question a reader wants answered, and specificity (the story bar) checks whether the details could only belong to you. And a cliché scan, drawn from the site's published cliché lexicon, runs as a topic-collision verdict: it flags openings whose subject is the overused one thousands of applicants write — the winning-goal arc that ends at the buzzer, the grandparent-illness vigil that ends at the hospital window — however sincerely they are told. A collision flag is not a ban; it is a signal that your subject matter is crowded and your particular angle has to carry the weight. Because each reading is a fixed rule or a counted feature rather than an impression, the total is explainable: every point it withholds traces back to a flag or a low dimension you can see in the report."
+    },
+    {
+      "id": "reading-the-report",
+      "title": "Reading the report",
+      "body": "The report is one card, organized top to bottom in the order you should act on it, and the layout is identical every time you run the college essay hook rater — which is exactly what makes two reports comparable. The essay type you chose changes only the word-limit line at the bottom; everything above it reads the same for a Common App statement, a PIQ, a supplemental or a transfer essay.",
+      "items": [
+        {
+          "title": "The total out of 100",
+          "body": "A single number for the paragraph you pasted, and nothing after it. Treat it as a starting line for revision, not a grade on the essay as a whole."
+        },
+        {
+          "title": "Rule-scan flags with the exact sentence",
+          "body": "Every flag is labeled as a rule scan and quotes the sentence that triggered it, so you can judge the call yourself instead of trusting a black box."
+        },
+        {
+          "title": "The two named fixes",
+          "body": "The report closes with the two changes that raise the score most, phrased as instructions about your draft — what to replace, what to add — rather than generic writing advice."
+        },
+        {
+          "title": "Word-limit context",
+          "body": "The report places your opening against the limit of the essay type you chose — 650 words for a Common App personal statement, 350 for each UC PIQ — so you can see how much of your budget the hook is spending."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example you can edit",
+      "body": "The example below the tool is not a screenshot. It is a real input with its checked output, and you can edit the input and re-run it to watch the report respond. Here is the sample opening the college essay hook rater ships with, and the report it returns — read it to understand the scoring logic before pasting your own draft.",
+      "items": [
+        {
+          "title": "The sample input",
+          "body": "The preset example is deliberately average: \"The crowd roared as I sprinted down the court, three seconds left, the whole season balanced on my next touch.\" It reads smoothly — which is precisely why it makes a useful demonstration of where smooth openings fail."
+        },
+        {
+          "title": "The report it returns",
+          "body": "Hook score: 58 out of 100. One rule-scan flag: the topic-collision verdict quotes the full first sentence and marks the subject as the crowded sports-comeback opening, matching the winning-goal pattern in the lexicon. The hook and story bars read full; the lowest is reflection at 10 of 25, because the sentence names no insight — and the collision flag holds the other 20 points, which is how a smooth opening still loses a fifth of the score. The two fixes: rewrite the opening inside one specific moment instead of the crowded setup, and state what the moment taught you in one plain sentence."
+        },
+        {
+          "title": "Verify it yourself",
+          "body": "Edit the input — delete the buzzer-beater sentence, paste a detail from your own life — and press Score again. The flags that disappear and the number that move are the clearest explanation of the rubric this page can give. If a result on your own draft ever looks wrong, the [contact form](/contact/) takes the input and the result you expected."
+        }
+      ]
+    },
+    {
+      "id": "reproducibility",
+      "title": "Same opening, same score",
+      "body": "A score only means something if it repeats. The engine is deterministic: identical text with identical settings returns an identical hook score, every time, because the rubric applies fixed rules and counted features rather than a sampled model. That is what makes the college essay hook rater usable across revisions instead of a one-off opinion you cannot act on.",
+      "items": [
+        {
+          "title": "The visible re-score control",
+          "body": "Next to every result there is a re-score button. Press it: the report is recomputed from the same input and should return the same number. If it does not, that is a bug worth reporting, not a quirk of the rubric."
+        },
+        {
+          "title": "The exportable report",
+          "body": "Every report can be exported, so keep the v1 result before you revise. When the v2 draft is written, score it separately and put the two exports side by side — the flags that cleared and the dimensions that moved show whether the revision actually worked."
+        },
+        {
+          "title": "What differs, deliberately",
+          "body": "A single changed phrase can lift specificity while leaving the cliché scan untouched, or the reverse. The readings are independent, which is why the report shows every bar's new value rather than only the new total."
+        }
+      ]
+    },
+    {
+      "id": "coaching-boundary",
+      "title": "What the tool will not do",
+      "body": "The boundary is the same as the rest of the site's, stated in the [terms](/terms/): this is coaching and feedback, not authorship. The college essay hook rater scores and guides your own draft; it never writes a replacement opening, never rewrites your sentences into submission-ready form, and never offers help evading AI detection. If you want lines written for you, this is the wrong tool — and presenting a draft you only scored, without doing the revising yourself, remains your responsibility under your school's own rules."
+    },
+    {
+      "id": "free-versus-paid",
+      "title": "Where the free report ends",
+      "body": "The free score covers everything described above: the total, the rule-scan flags with their triggering sentences, the two named fixes, and the word-limit context — every time you press Score, at no cost. The college essay hook rater shows the upgrade entry directly beside the score on the report itself. A credit pack starts at $9.90, a standard full pass uses one credit of it and the deeper Elite Second Opinion uses three, refunds follow the policy on the [refund page](/refund/), and the plans are itemized on [pricing](/pricing/).",
+      "items": [
+        {
+          "title": "Sentence-by-sentence comments",
+          "body": "The paid layer reads your opening line by line and comments where the prose loses a reader — not only where a rule fired."
+        },
+        {
+          "title": "Deeper AI-tone reading",
+          "body": "A closer read of whether phrasing carries the flattened, blended tone that reads as machine-written. It is reported to you so you can revise it yourself; the tool names it, it never disguises it."
+        },
+        {
+          "title": "Structured v1-to-v2 comparison",
+          "body": "Instead of two exports compared by hand, the paid comparison aligns the two drafts and reports which flags cleared, which readings moved, and what regressed."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-troubleshooting",
+      "title": "Limits and troubleshooting",
+      "body": "No automated college essay hook rater replaces a human reader, and this one does not pretend to. It scores the paragraph you paste, on the rubric published above, in the browser you are using. Two further edges are worth naming. A first line that scores well in isolation can still sit oddly against the essay that follows — the rater sees one paragraph, not the whole arc. And a hook built on a reference only a real reader would recognize, an inside joke or a translated phrase, may score lower here than it lands in person. When in doubt, settle it with another pass: scroll to the engine at the top of this page, paste your revised opening, and press Score. That loop — paste, score, fix, re-score — is the entire point of a college essay hook rater.",
+      "items": [
+        {
+          "title": "A flag fired on a sentence that seems fine",
+          "body": "Rule scans match patterns, and patterns misfire on unusual-but-honest openings sometimes. The quoted sentence exists precisely so you can overrule the flag yourself. Persistent bad calls can be reported through the [contact page](/contact/)."
+        },
+        {
+          "title": "The score seems too low — or too high",
+          "body": "Check the essay type first: an opening written for a 350-word PIQ reads differently under the Common App weighting, and vice versa. Then check the flags. The number follows from them, so a disputed score is really a disputed flag."
+        },
+        {
+          "title": "Nothing happens when I press Score",
+          "body": "The rater needs a non-empty opening paragraph in the input box; a paste that captured only formatting can arrive empty. Re-paste as plain text and press Score again."
+        }
+      ]
+    },
+    {
+      "id": "collision-case-second",
+      "title": "A second worked case: when the collision flag fires",
+      "body": "The first worked example shows a hook that lands. This case shows the opposite, because that is where the report earns its keep. Select UC PIQ and paste this opening:\n\n> Every summer since I was twelve, I have traveled with my family to build houses in Mexico, and each trip has taught me more than I ever expected to learn about gratitude and privilege. By my third summer I knew the names of every child on our street, and I had begun to notice which families never appeared at the welcome ceremony.\n\nThe report returns a hook score in the mid-fifties, and the collision verdict names the problem: service-trip openers sit near the top of the published cliché lexicon, so thousands of applicants open their PIQs on this exact setup. The rule scan quotes the triggering sentence, and the two named fixes point the same direction — start inside one specific moment from the trip, and name in one plain sentence what the trip actually taught you. The flag never claims the trip is a bad topic, only that these first lines are indistinguishable from a stack of others.\n\nThat is the honest job of a college essay hook rater: telling you when your opening sounds like everyone else's, even when the story underneath is genuinely yours. Keep the trip, but move the paragraph's start to a single afternoon — one conversation, one mis-measured window frame — and the collision verdict alone lifts the score 20 points, which is why that one edit raises the score more than polishing the original first sentence ever will."
+    },
+    {
+      "id": "clean-score-paste-mistakes",
+      "title": "Three paste mistakes that skew the score",
+      "body": "A confusing report often traces to the clipboard, not the draft. Three cleanup steps fix most of it.\n\n1. **Pasting past the opening.** Trim to the first paragraph before you press Score — extra paragraphs blur where the rule scans are pointing.\n2. **Leaving the essay type on its default.** The report's length line follows the selected type, so a PIQ opener read against a longer essay's limit mismeasures the space you have spent. Pick the type first.\n3. **Scoring with placeholders in.** Bracketed blanks such as [my grandmother] read as vague wording to the specificity check — backwards, since the detail lives in your head but not on the page. Fill the blank or cut the sentence.\n\nNone of these change what the college essay hook rater measures — only whether it is measuring your hook rather than your clipboard. Thirty seconds of cleanup usually turns a puzzling flag into an actionable one.\n\nWhen a report points past the hook — to the topic, or the whole essay — the free [home grader](/) takes over: it reads full drafts of any essay type, topic included, before you write more. If you decide the draft deserves the paid pass, [pricing](/pricing/) holds the credit packs and [refunds](/refund/) the return terms."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I rate my entire essay here?",
+      "answer": "No — this page scores the opening paragraph only. For a full-draft score under the five-dimension rubric, use the free [home grader](/). It scores full drafts of every essay type with its own preset tool."
+    },
+    {
+      "question": "Does a high hook score improve my admission chances?",
+      "answer": "No. The score measures writing qualities of your first paragraph. It says nothing about how any admissions office will weigh your application, and this site does not predict admission odds."
+    },
+    {
+      "question": "Will the topic-collision flag fire on every sports or family-illness essay?",
+      "answer": "No. It matches the specific overused framing patterns — the buzzer-beater comeback, the service-trip summer, the bedside vigil — by their signature phrases. An opening from the same broad subject that avoids those framing patterns and builds on idiosyncratic specifics can pass the scan."
+    },
+    {
+      "question": "Can I use it for a scholarship or a class essay?",
+      "answer": "The rubric is calibrated for the four application genres the tool presets: Common App, UC PIQ, supplemental and transfer. Other genres still receive a score, but it carries the closest essay type's weighting rather than a purpose-built rubric."
+    },
+    {
+      "question": "What if my opening starts with dialogue?",
+      "answer": "Dialogue is scored by the same readings as any other opening. The rule scans look for clichéd framing patterns, not for quotation marks, so a genuinely fresh line of speech is not penalized for its form."
+    },
+    {
+      "question": "Is there a bulk mode or an API for teachers and counselors?",
+      "answer": "No. The tool scores one visitor's draft at a time and is not built for classroom or institutional batch grading."
+    }
+  ]
+}

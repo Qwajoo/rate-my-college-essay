@@ -52,6 +52,7 @@ function ScoreCard({
   typeId,
   typeLabel,
   s,
+  onRescore,
 }: {
   report: ScoreReport;
   prev: ScoreReport | null;
@@ -59,6 +60,7 @@ function ScoreCard({
   typeId: EssayTypeId;
   typeLabel: string;
   s: UiStrings;
+  onRescore?: () => void;
 }) {
   const isSample = typeId === SAMPLE_TYPE || typeId === REVISED_SAMPLE_TYPE;
   const lowest = lowestKeyOf(report);
@@ -208,6 +210,11 @@ function ScoreCard({
         <button type="button" className="ss-ghost" onClick={download}>
           {s.downloadReport}
         </button>
+        {onRescore ? (
+          <button type="button" className="ss-ghost" onClick={onRescore}>
+            {s.retryLabel}
+          </button>
+        ) : null}
         <p className="report-footer">{s.reportFooter}</p>
       </div>
     </div>
@@ -219,11 +226,14 @@ export default function EssayGrader({
   initialDraft,
   initialType,
   initialReport,
+  sectionId,
 }: {
   strings: UiStrings;
   initialDraft?: string;
   initialType?: EssayTypeId;
   initialReport?: ScoreReport | null;
+  /** Stable anchor for variant pages (defaults to the home page's "tool"). */
+  sectionId?: string;
 }) {
   const s = strings;
   const hasSample = typeof initialDraft === "string" && initialDraft.length > 0;
@@ -340,12 +350,21 @@ export default function EssayGrader({
     setPhase("reset");
   };
 
+  // Re-score the current draft in place: no snapshot, no previous-report
+  // delta — a deterministic recomputation for the reproducibility check.
+  const rescore = () => {
+    if (working || !report) return;
+    setPrevReport(null);
+    setReport(scoreDraft(draft, typeId));
+    setAnimKey((k) => k + 1);
+  };
+
   const dataState =
     phase === "empty" || phase === "reset" ? "reset" : phase;
 
   return (
     <section
-      id="tool"
+      id={sectionId ?? "tool"}
       className="ss-tool"
       data-capability="score-essay"
       data-operation="score-essay"
@@ -451,6 +470,7 @@ export default function EssayGrader({
               typeId={typeId}
               typeLabel={typeLabel}
               s={s}
+              onRescore={rescore}
             />
           ) : null}
           {phase === "working" ? (

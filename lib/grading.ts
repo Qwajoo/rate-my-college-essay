@@ -91,6 +91,15 @@ const CLICHES: string[] = [
   "the summer before my senior year",
 ];
 
+// Topic-collision verdict: the overused opening arcs rule scans can name by
+// their signature phrases. A flag quotes the triggering sentence and holds
+// 20 of the 100 points until the opening reads as the writer's own.
+const COLLISION_ARCS: RegExp[] = [
+  /\b(the crowd roared|seconds left|buzzer|state championship|game-winning|game winning|winning goal|championship game|walk-off)\b/i,
+  /\b(build|building|built|to build) (a |an |the )?houses? (in|abroad)\b|\b(mission trip|service trip|volunteer trip)\b/i,
+  /\bgrand(mother|father|parent|pa|ma)\b[^.!?]{0,80}\b(hospital|passed away|diagnosed|deathbed|last (breath|days))\b/i,
+];
+
 const NUMBER_WORDS =
   /\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|once|twice|midnight|dawn|morning|afternoon|evening|night|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december|september)\b/i;
 
@@ -181,15 +190,28 @@ export function scoreDraft(text: string, typeId: EssayTypeId): ScoreReport {
   } else if (sentences.length === 1) {
     scanEnd = sentences[0].length;
   }
+  let openerCliche = false;
   for (const cliche of CLICHES) {
     if (flags.length >= 4) break;
     const at = lower.indexOf(cliche);
     if (at === -1) continue;
+    if (at < scanEnd) openerCliche = true;
     flags.push({ match: text.slice(at, at + cliche.length), opener: at < scanEnd });
   }
 
+  // --- rule scan: topic-collision verdict ----------------------------------
+  let collision = false;
+  for (const arc of COLLISION_ARCS) {
+    if (collision) break;
+    const hit = sentences.find((sentence) => arc.test(sentence));
+    if (hit) {
+      flags.push({ match: hit, opener: true });
+      collision = true;
+    }
+  }
+
   // --- dimension scores ---------------------------------------------------
-  const openerCliche = flags.some((f) => f.opener);
+
   const openerWords = sentences.length ? countWords(sentences[0]) : 0;
   let hook = 15 - (openerCliche ? 7 : 0) - (openerWords > 28 ? 2 : 0);
   hook = clamp(hook, 0, 15);
@@ -224,13 +246,19 @@ export function scoreDraft(text: string, typeId: EssayTypeId): ScoreReport {
   structure = clamp(structure, 0, 15);
 
   const points = { hook, story, reflection, prompt, structure } as Record<DimensionKey, number>;
-  const total = DIMENSIONS.reduce((sum, d) => sum + points[d.key], 0);
+  const total = Math.max(0, DIMENSIONS.reduce((sum, d) => sum + points[d.key], 0) - (collision ? 20 : 0));
 
   const limit = type.wordLimit;
   const overBy = limit && words > limit ? words - limit : 0;
 
   // --- fixes: the two (or one) highest-priority moves ---------------------
   const fixes: Fix[] = [];
+  if (collision) {
+    fixes.push({
+      title: "Rewrite the opening inside one specific moment instead of the crowded setup.",
+      body: "The topic-collision verdict matched an overused opening arc; a fresh angle on the same subject is worth the 20 points the flag holds back.",
+    });
+  }
   if (overBy > 0 && limit) {
     fixes.push({
       title: `Bring the draft under the ${limit}-word limit.`,
