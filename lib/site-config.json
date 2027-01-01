@@ -4,6 +4,13 @@
   "brandName": "Rate My College Essay",
   "domain": "ratemycollegeessay.com",
   "language": "en",
+  "analyticsTags": {
+    "ga4": "G-HZD7L0SQE5",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ratemycollegeessay.com"
+    }
+  },
   "locales": [],
   "routes": [
     {
