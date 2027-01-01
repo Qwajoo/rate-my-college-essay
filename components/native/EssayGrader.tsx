@@ -277,7 +277,7 @@ export default function EssayGrader({
       window.setTimeout(() => {
         void (async () => {
           try {
-            const run = await capabilityRunners["score-essay"](
+            const run = await capabilityRunners["essay-grader"](
               { "essay-type": typeId, essay: draft },
               { params: {} },
             );
@@ -318,7 +318,7 @@ export default function EssayGrader({
     setDraft(text);
     setTypeId(type);
     try {
-      void capabilityRunners["score-essay"](
+      void capabilityRunners["essay-grader"](
         { "essay-type": type, essay: text },
         { params: {} },
       );
@@ -347,8 +347,8 @@ export default function EssayGrader({
     <section
       id="tool"
       className="ss-tool"
-      data-capability="score-essay"
-      data-operation="score-essay"
+      data-capability="essay-grader"
+      data-operation="essay-grader"
       data-split
       data-state={dataState}
       aria-label={s.toolRegionLabel}
