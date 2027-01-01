@@ -1,0 +1,88 @@
+{
+  "h1": "College Essay Topic Rater",
+  "heroText": "Paste your topic pitch — a sentence or a paragraph describing what your essay will be about — and get an instant cliché-risk and uniqueness read. The rater tells you how many other applications the topic will sit in, what angle would separate yours, and whether the material is strong enough to carry 650 words. Free, no sign-in.",
+  "ctas": [
+    { "label": "Rate my topic", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Rate your essay topic now",
+      "steps": [
+        { "title": "Describe your topic", "body": "Write one to five sentences: what happened, what it meant to you, what a reader would learn about you. Five words minimum." },
+        { "title": "Choose Topic as the type", "body": "The Topic preset is pre-selected on this page — the rubric switches from prose scoring to topic-risk scoring." },
+        { "title": "Press Score", "body": "You get a uniqueness bar, the cliché category your topic falls into if it has one, an angle suggestion, and a word-count feasibility read." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How topic risk is scored",
+      "body": "Topics are not good or bad; they are common or rare. Readers see the championship loss, the mission trip and the service club essay in stacks, so the rater scores the topic's collision rate — how often your material appears — separately from its ceiling, how far a strong angle could lift it. A common topic with a sharp angle beats a rare topic told flat, and the bars show you which situation you are in before you spend a month drafting.",
+      "steps": [
+        { "title": "Collision scan", "body": "Your pitch is matched against the recurring topic families — sports losses, volunteering, immigration and heritage, science fair, big-game and big-stage narratives." },
+        { "title": "Angle check", "body": "The grader looks for the twist in your pitch: a contradiction, a failure you caused, a small scale. Absent a twist, the uniqueness bar stays low." },
+        { "title": "Feasibility read", "body": "Some topics carry 650 words; some are one paragraph. The rater says which yours is, so you do not discover it at word 200." },
+        { "title": "Angle suggestion", "body": "You get one concrete way to differentiate: usually narrowing the time window, claiming the mistake, or moving the reader closer to the moment." }
+      ]
+    },
+    {
+      "id": "families",
+      "title": "The high-collision families this rater names",
+      "items": [
+        { "title": "The big game", "body": "Loss, injury, comeback. Scores low on uniqueness; a narrow, self-critical angle rescues it." },
+        { "title": "The service trip", "body": "Travel plus helping. The risk is the savior frame; the fix is what you got wrong." },
+        { "title": "The club founder", "body": "Founded a club, learned leadership. The fix is the weekly failure loop, not the founding moment." },
+        { "title": "The heritage essay", "body": "Identity and family history. Genuine and worthwhile — the grader checks that you, not the tradition, are the subject." },
+        { "title": "The death or divorce essay", "body": "Heavy material that often stays summary. The grader pushes toward one scene rather than the whole story." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "One pitch, two framings",
+      "body": "The shipped example on this page pitches founding a school's only Quiz Bowl team — and the pitch itself names the risk: founding-a-club essays are common. Score it and the uniqueness bar credits the twist, the weekly failure loop of writing bad questions and getting buzzed under by teammates. Reframe the same pitch as a story about leadership and perseverance and the bar drops, because every word of differentiation vanished. That is the rater's core lesson: the topic is only half the choice. The frame is the other half, and you can test both framings in seconds before drafting begins."
+    },
+    {
+      "id": "topics-good",
+      "title": "What makes a topic rare without being risky",
+      "items": [
+        { "title": "Small scale", "body": "A vending machine, a bus route, a family recipe scale badly upward but read as genuinely yours." },
+        { "title": "You were wrong", "body": "Topics where you were the mistake are rare, because most applicants edit the failure out." },
+        { "title": "A contradiction", "body": "Two true things that pull against each other — loving science and hating labs — make a reader lean in." },
+        { "title": "An obsession with a receipt", "body": "Anything you have done weekly for a year beats anything you did once abroad." },
+        { "title": "A question still open", "body": "An unresolved intellectual puzzle you keep returning to shows the mind readers want in a classroom." }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What the topic rater will not do",
+      "body": "It will not pick your topic for you, rank you against other applicants, or predict admissions outcomes — the bars measure craft risk against a published rubric. This site provides admissions rubric coaching and feedback only: ghostwriting is banned in our terms and we do not offer AI-detection evasion. A low uniqueness score is information, not a verdict; plenty of common-topic essays get written well every year, and plenty of rare topics are wasted on flat drafts. Rate the finished draft on the [college essay grader](/) once you have chosen."
+    },
+    {
+      "id": "checklist",
+      "title": "Choose between two topics in five steps",
+      "steps": [
+        { "title": "Rate both pitches", "body": "Score each topic separately and compare the uniqueness bars, not the totals." },
+        { "title": "Name the twist out loud", "body": "For each topic, say the angle in one sentence. If you cannot, the topic is not ready to draft." },
+        { "title": "Check the receipts", "body": "Prefer the topic you can document — something you did weekly beats something that happened once." },
+        { "title": "Test the 650-word carry", "body": "Read the feasibility note. A topic that runs out at 300 words belongs in a supplemental, not the personal statement." },
+        { "title": "Draft the winner fast", "body": "Commit, write a rough full draft, then score the draft itself — topic scoring is the start of the decision, not the end." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Topic rater questions"
+    }
+  ],
+  "faq": [
+    { "question": "What do I paste into the topic rater?", "answer": "One to five sentences describing what your essay will be about. Five words minimum — no draft needed, a pitch is enough." },
+    { "question": "Is a common topic automatically bad?", "answer": "No. The rater separates collision rate from ceiling. A common topic with a specific, self-critical angle still scores well on uniqueness." },
+    { "question": "Can two people with the same topic get different scores?", "answer": "Yes. The angle is part of the pitch. The same material framed as a failure you caused scores differently than framed as a triumph." },
+    { "question": "Does the rater store my topic?", "answer": "No. Scoring runs in your browser and nothing uploads." },
+    { "question": "Is it free?", "answer": "Yes — no sign-in, no cap on pitches or re-scores. Paid credits only add the deeper second opinion and export." },
+    { "question": "Will it tell me which prompt fits my topic?", "answer": "Indirectly: score the drafted essay on the home grader with a prompt selected, and the prompt bar shows the fit directly." },
+    { "question": "Does the cliché check work on supplemental topics too?", "answer": "Yes. Why Us pitches score in supplemental mode on the supplemental grader; this page rates personal-statement topics." },
+    { "question": "What if my topic scores low?", "answer": "Read the angle suggestion, reframe the pitch, and re-score in seconds. Most low bars are framing problems, not topic problems." }
+  ]
+}

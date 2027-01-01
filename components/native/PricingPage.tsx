@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { RichText } from "./rich-text";
+import { LAST_UPDATED_LABEL } from "@/lib/last-updated";
 import { fill } from "./fill";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageCta, PageSection } from "@/lib/content";
@@ -246,7 +247,7 @@ export default function PricingPage({
         ) : null}
 
         {faqSection && faq.length ? (
-          <section className="page-section pricing-faq" id="billing-questions">
+          <section className="page-section pricing-faq" id="faq">
             <div className="ss-container">
               <h2>{faqSection.title}</h2>
               <RichText text={faqSection.body} className="section-lead" />
@@ -261,6 +262,7 @@ export default function PricingPage({
             </div>
           </section>
         ) : null}
+        <p className="doc-updated page-tail-updated">Last updated: {LAST_UPDATED_LABEL}</p>
       </main>
       <SiteFooter config={config} />
     </>

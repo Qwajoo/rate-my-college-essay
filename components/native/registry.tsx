@@ -11,6 +11,8 @@ import PricingPage from "./PricingPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
+import AboutPage from "./AboutPage";
+import { makeToolPage } from "./ToolPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -30,5 +32,12 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,
+  "/about/": AboutPage,
+  "/common-app-essay-grader/": makeToolPage({ typeId: "common-app", draft: SAMPLE_ESSAY }),
+  "/uc-piq-grader/": makeToolPage({ typeId: "uc-piq", draft: SAMPLE_ESSAY }),
+  "/supplemental-essay-grader/": makeToolPage({ typeId: "supplemental", draft: SAMPLE_ESSAY }),
+  "/college-essay-hook-rater/": makeToolPage({ typeId: "hook" }),
+  "/college-essay-topic-rater/": makeToolPage({ typeId: "topic" }),
+  "/transfer-essay-grader/": makeToolPage({ typeId: "transfer", draft: SAMPLE_ESSAY }),
 };
 

@@ -1,0 +1,103 @@
+{
+  "h1": "UC PIQ Grader",
+  "heroText": "Paste any of your University of California Personal Insight Questions and get a /100 admissions-rubric score in seconds — the 350-word limit checked live, prompt fit scored against the exact PIQ you choose, and the two fixes worth the most points. Free, no sign-in.",
+  "ctas": [
+    { "label": "Score my PIQ draft", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Score your UC PIQ draft now",
+      "steps": [
+        { "title": "Paste your PIQ draft", "body": "Copy one answer from your document and paste it in. Words are counted against the 350-word UC limit while you type." },
+        { "title": "Pick your PIQ", "body": "Choose which of the eight Personal Insight Questions you are answering. Each PIQ has its own fit question, and the grader scores against it." },
+        { "title": "Press Score", "body": "You get the /100 total, the five rubric bars, the 350-word verdict and the two highest-value fixes on the same screen." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How this PIQ grader re-targets the rubric",
+      "body": "The engine behind the [college essay grader](/) has a UC mode. Switching to it changes three things at once: the word limit drops to 350, the prompt menu becomes the eight official PIQs, and the rubric weights shift toward what UC readers say they want — concrete examples and personal voice, with less room for scene-setting than a 650-word personal statement allows.",
+      "steps": [
+        { "title": "The draft is measured", "body": "Word count against 350, sentence lengths, and a directness check: PIQs reward answers that get to the point early." },
+        { "title": "The five bars re-weight", "body": "Story and reflection stay the heaviest bands, but the story bar now rewards one tight example over a long scene, and structure values economy." },
+        { "title": "PIQ fit is scored", "body": "The prompt bar asks the specific question your chosen PIQ asks — describe an example of leadership, for instance — and flags the parts of your draft that do not answer it." },
+        { "title": "Two fixes are chosen", "body": "Because a PIQ is short, the fixes are usually cuts: one sentence to delete and one detail to name. Both are worth points, and both are shown with the sentence they touch." }
+      ]
+    },
+    {
+      "id": "rubric",
+      "title": "What the 100 points measure on a PIQ",
+      "items": [
+        { "title": "Hook — 15 points", "body": "In 350 words the first sentence carries even more weight. Openers that announce rather than show score low." },
+        { "title": "Story — 25 points", "body": "One concrete example, named and specific. Lists of activities or roles score poorly; a single afternoon with details scores well." },
+        { "title": "Reflection — 25 points", "body": "What you learned or how you changed, connected to the example. UC readers reward genuine insight over vocabulary about growth." },
+        { "title": "PIQ fit — 20 points", "body": "Does the draft answer the chosen question? The bar reports which parts of the draft the PIQ does not reach." },
+        { "title": "Structure — 15 points", "body": "Economy and flow: short paragraphs, no throat-clearing, an ending that closes rather than trails off at the word limit." }
+      ]
+    },
+    {
+      "id": "piqs",
+      "title": "The eight PIQs, and what a strong answer does",
+      "body": "All eight questions share the 350-word limit and the same instruction: no right or wrong answers, all are given equal consideration. What differs is what the grader checks:",
+      "items": [
+        { "title": "PIQ 1 — an educational experience or opportunity", "body": "Name the experience in sentence one, then spend the middle showing what you did inside it." },
+        { "title": "PIQ 2 — a talent or skill, developed or challenged", "body": "Show the skill in action and the work behind it; talent claimed without evidence scores low." },
+        { "title": "PIQ 3 — a challenge or barrier you faced", "body": "The grader checks the balance: more words on what you did about it than on the difficulty itself." },
+        { "title": "PIQ 4 — an educational barrier, and how you worked to overcome it", "body": "Similar to PIQ 3 but school-focused; the reflection must name a change in how you learn." },
+        { "title": "PIQ 5 — an accomplishment that required effort", "body": "Significance must be argued through detail, not adjectives. The engine flags empty praise words." },
+        { "title": "PIQ 6 — a subject that inspires you", "body": "Show the inspiration through what you do unprompted — reading, building, teaching — not through statements of passion." },
+        { "title": "PIQ 7 — making a school or community better", "body": "A single concrete contribution with a measurable effect beats a broad claim of helping people." },
+        { "title": "PIQ 8 — what makes you a strong candidate, beyond the rest", "body": "The hardest PIQ to answer without cliché; prompt fit flags anything that could have been written by any applicant." }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Five PIQ mistakes this grader catches",
+      "items": [
+        { "title": "The activity-list answer", "body": "Rattling through four activities in 350 words. The story bar drops and the fix names the one activity to keep." },
+        { "title": "The 355-word draft", "body": "Five words over reads as careless. The verdict shows the exact overage so you can cut with intent." },
+        { "title": "Growth vocabulary without growth", "body": "Transformative, journey, eye-opening with no scene behind them. Reflection flags the words and points at the missing detail." },
+        { "title": "Repeating the application", "body": "A PIQ that restates activities listed elsewhere wastes all four answers. Prompt fit notes the overlap." },
+        { "title": "The generic candidate answer", "body": "PIQ 8 essays that any applicant could sign. The hook and reflection bars both flag it, with sentence-level pointers." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The same draft, scored as Common App and as a PIQ",
+      "body": "Load the worked example and notice the rubric re-target: the same 170-word draft scores differently once the engine treats it as a PIQ — the story bar tightens, the 350-word limit turns green well before the ceiling, and the fixes become cuts rather than additions. That is the point of a UC mode: a PIQ is not a short Common App essay, it is a different question with its own shape. Score each of your four PIQs in this mode, then compare which PIQ earned its strongest total, and lead your application with that answer first."
+    },
+    {
+      "id": "limits",
+      "title": "What this PIQ grader will not do",
+      "body": "It will not write your PIQs, suggest your answers, or rewrite sentences to evade AI detection — this site provides admissions rubric coaching and feedback only, and both ghostwriting and detector-evasion are banned in our terms. It will not tell you whether UC will admit you. And it does not show a score without showing its reasons: every bar, flag and fix names the text it came from."
+    },
+    {
+      "id": "checklist",
+      "title": "Before you submit four PIQs: a five-step pass",
+      "steps": [
+        { "title": "Score all four, not one", "body": "UC reads all answers together. Score each PIQ and check that the four describe different sides of you." },
+        { "title": "Cut to under 340 words", "body": "The 350 limit is a ceiling. Answers that end cleanly at 320 to 340 read more confident than answers truncated at the limit." },
+        { "title": "Check the verb density", "body": "PIQs reward doing. If a paragraph has more adjectives than verbs, the story bar will say so." },
+        { "title": "Re-read the chosen PIQ question", "body": "Score it again after re-reading: the prompt-fit bar catches answers that drifted off the question during editing." },
+        { "title": "Re-score the final version", "body": "Keep the report with the highest total; if two answers tie, lead with the more concrete one." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "UC PIQ grader questions"
+    }
+  ],
+  "faq": [
+    { "question": "Is this PIQ grader free?", "answer": "Yes. Browser scoring is free, needs no sign-in, and does not meter how many drafts you score. Credit packs add a deeper second opinion and export, nothing else." },
+    { "question": "Does it check the 350-word limit?", "answer": "Yes — live, as you type, with a verdict that shows the exact overage or the room you have left." },
+    { "question": "Can I use it for all eight PIQs?", "answer": "Yes. Choose the PIQ you are answering from the menu and the prompt-fit bar scores against that question. Four answers, four scores, no limit on re-scores." },
+    { "question": "Which four PIQs should I pick?", "answer": "The grader cannot choose for you, but it can inform the choice: score candidates under different PIQs and compare prompt-fit bars. The answer with the highest fit usually leads." },
+    { "question": "Will it write or edit my PIQ for me?", "answer": "No. This site provides admissions rubric coaching and feedback only. Ghostwriting is banned in our terms, and the grader will not rewrite your sentences." },
+    { "question": "Do UC readers see my score?", "answer": "No. The score exists only to guide your revision. It never leaves your browser unless you later choose the paid cloud second opinion." },
+    { "question": "How is a PIQ different from a personal statement to the engine?", "answer": "The 350-word limit, the eight official questions instead of seven Common App prompts, and rubric weights shifted toward economy and one concrete example." },
+    { "question": "What if my draft is only 200 words?", "answer": "Score it anyway. Short drafts often have the most fixable problems, and the report still gives the two fixes worth the most points at that length." }
+  ]
+}

@@ -5,6 +5,7 @@
 // registry maps one component per page.
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { RichText } from "./rich-text";
+import { LAST_UPDATED_LABEL } from "@/lib/last-updated";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageSection } from "@/lib/content";
 import type { Route, SiteConfig } from "@/lib/site-config";
@@ -71,6 +72,7 @@ export function PolicyDocument({
         ))}
         <section className="page-section doc-tail">
           <div className="ss-container">
+            <p className="doc-updated">Last updated: {LAST_UPDATED_LABEL}</p>
             <p>{s.planContactLine}</p>
           </div>
         </section>

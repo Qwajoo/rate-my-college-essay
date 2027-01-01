@@ -1,0 +1,88 @@
+{
+  "h1": "Supplemental Essay Grader",
+  "heroText": "Paste your Why Us, Why Major or other supplemental draft and get a /100 admissions-rubric score in seconds — school-match scoring, a 300-word check and the two fixes worth the most points. Free, no sign-in, and every flag names the sentence that earned it.",
+  "ctas": [
+    { "label": "Score my supplemental draft", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Score your supplemental draft now",
+      "steps": [
+        { "title": "Paste your draft", "body": "Copy the supplemental essay from your document. Words are counted against the 300-word supplemental ceiling as you type." },
+        { "title": "Choose the type", "body": "Select Supplemental / Why Us from the type menu. The rubric switches from personal-statement mode to school-match mode." },
+        { "title": "Press Score", "body": "You get the total out of 100, the five bars with the match bar highlighted, and the two fixes that move a supplemental essay most." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the supplemental rubric differs",
+      "body": "A supplemental essay is a different genre from the personal statement behind the [college essay grader](/): the reader is asking whether you know this school and whether you would use it, not whether you are interesting. The engine re-weights accordingly — the story band shrinks, a school-match band grows, and the checks look for evidence that could not be pasted into a different college's supplement.",
+      "steps": [
+        { "title": "The draft is measured", "body": "Word count against 300, plus a specificity scan that counts named courses, professors, programs and traditions." },
+        { "title": "Match evidence is scored", "body": "The largest supplemental band: concrete, checkable references to the school beat adjectives about its community." },
+        { "title": "Generic-essay detection runs", "body": "A why-us answer with the school name swapped scores low on purpose: the engine flags sentences that would survive a find-and-replace." },
+        { "title": "Two fixes are chosen", "body": "Usually one missing reference to name and one generic sentence to ground. Both are shown with the exact sentence they touch." }
+      ]
+    },
+    {
+      "id": "rubric",
+      "title": "What the 100 points measure on a supplemental",
+      "items": [
+        { "title": "Hook — 15 points", "body": "A specific, school-aware opening. Reading the school's motto back to it scores near zero." },
+        { "title": "Story — 20 points", "body": "A lighter band here: one brief personal anchor that shows why the school fits your direction, not a full narrative." },
+        { "title": "Reflection — 20 points", "body": "What you want to do with the school, not just at it. The grader rewards plans that connect to your stated direction." },
+        { "title": "School match — 30 points", "body": "The supplemental heavyweight: named programs, courses, labs, traditions or structures, used with a reason that is yours." },
+        { "title": "Structure — 15 points", "body": "Economy within 300 words: no throat-clearing, one idea per paragraph, an ending that commits rather than hopes." }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Five supplemental mistakes this grader catches",
+      "items": [
+        { "title": "The find-and-replace essay", "body": "Prestigious university, renowned faculty, vibrant community. The match bar flags every sentence that survives a school swap." },
+        { "title": "Parroting the brochure", "body": "Repeating the school's own description back. The engine scores it low because a reader wrote those words first." },
+        { "title": "The no-plan essay", "body": "Admiring the school without saying what you would do there. Reflection flags the missing plan." },
+        { "title": "The re-used personal statement", "body": "A chopped paragraph from your Common App draft pasted as a supplement. Story fit notes the overlap in content." },
+        { "title": "The 320-word supplement", "body": "Over the 300-word ceiling by twenty. The verdict shows the exact overage and which paragraph reads as padding." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A weak Why Us, made strong",
+      "body": "Load the worked example and look at the match bar first: the shipped draft names no course, no program and no professor, and the bar sits low. The two fixes say exactly that — name one specific structure you would use, and ground one generic sentence in your own plan. On the revised version the match bar fills and the total jumps into the nineties without adding a single adjective. That is the whole game of the supplemental essay: specificity you can verify, arranged around a plan that is yours. Score each school's supplement before you send it, because the mistakes are subtle from inside and obvious from a rubric."
+    },
+    {
+      "id": "limits",
+      "title": "What this supplemental grader will not do",
+      "body": "It will not research the school for you or invent references to plug in — name only programs you have actually checked exist, and treat every grader suggestion as a place to look, not a fact. It will not write, rewrite or finish your essay: this site provides admissions rubric coaching and feedback only, ghostwriting is banned in our terms, and we do not offer help with evading AI detection. And it will not rank schools for you or predict admission decisions."
+    },
+    {
+      "id": "checklist",
+      "title": "Before you send a supplement: a five-step pass",
+      "steps": [
+        { "title": "Verify every reference", "body": "Check that each course code, professor name and program you mention exists this year. One stale reference reads worse than none." },
+        { "title": "Run the swap test", "body": "Imagine another school's name in your draft. Every sentence that still works is a match-bar flag waiting to be fixed." },
+        { "title": "State a plan, not admiration", "body": "One sentence starting I want to... is worth more than a paragraph of praise." },
+        { "title": "Land under 300 words", "body": "Supplements reward density. Cut the opener if you need room — most do." },
+        { "title": "Re-score before sending", "body": "The bars move when the draft does. Keep the report with the highest total, and re-check it after any late edit." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Supplemental essay grader questions"
+    }
+  ],
+  "faq": [
+    { "question": "Is the supplemental essay grader free?", "answer": "Yes. Browser scoring is free with no sign-in and no cap on drafts or re-scores. Paid credits add a deeper second opinion and export only." },
+    { "question": "Does it know each school's real courses and programs?", "answer": "No. The engine scores specificity and structure, not facts about schools. Verify every reference you name — treat grader flags as places to check, not facts." },
+    { "question": "Can I use it for Why Major and scholarship essays?", "answer": "Yes. Any short school-specific essay scores usefully in supplemental mode; the match bar reads whether the draft is grounded in the specific opportunity." },
+    { "question": "What is the 300-word limit about?", "answer": "Most supplements cluster between 150 and 300 words. The grader counts against 300 and flags padding, since density is what readers reward." },
+    { "question": "Will it write my Why Us essay?", "answer": "No. Coaching and feedback only — ghostwriting is banned in our terms and the engine will not generate essay text." },
+    { "question": "How many supplements can I score?", "answer": "As many as you have schools. Score every draft before sending; the fixes differ per school because your references differ." },
+    { "question": "What if my school uses no word limit?", "answer": "The 300-word verdict becomes advisory. The rubric bars and fixes still apply unchanged." },
+    { "question": "Does scoring upload my essay?", "answer": "No. Browser scoring runs on your device. The text leaves the page only if you later opt into the paid cloud second opinion." }
+  ]
+}

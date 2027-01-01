@@ -1,0 +1,87 @@
+{
+  "h1": "College Essay Hook Rater",
+  "heroText": "Paste your opening line or first paragraph and get an instant /15 hook score — the same bar admissions readers apply in the first ten seconds. The rater names what the opener does, what it borrows from the cliché pile, and the one rewrite move worth the most points. Free, no sign-in.",
+  "ctas": [
+    { "label": "Rate my hook", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Rate your opening line now",
+      "steps": [
+        { "title": "Paste your opening", "body": "One line or a first paragraph — five words minimum. No word ceiling; hooks are judged on force, not length." },
+        { "title": "Choose Hook as the type", "body": "The Hook preset is already selected on this page, so you can paste and score straight away." },
+        { "title": "Press Score", "body": "You get the /15 hook bar, a plain-language read of what the opener does, the cliché flags it trips, and one rewrite move." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How a hook is rated",
+      "body": "Admissions readers skim. The first sentence decides whether the rest of your essay gets a tired read or an alert one, so the hook bar measures exactly the properties that buy attention: freshness against a list of openings readers see dozens of times a day, motion, a stake the reader can feel, and voice. The full five-bar rubric lives on the [college essay grader](/); this page zooms into its sharpest bar.",
+      "steps": [
+        { "title": "Cliché matching", "body": "The opener is checked against a curated list of overused openings — quotations from other people, dictionary definitions, grand abstractions, the grandparent essay, the big-game scene." },
+        { "title": "Force scoring", "body": "Concrete nouns and active verbs score; hedged openers and throat-clearing score low. The bar is proportional, not pass-fail." },
+        { "title": "Stake check", "body": "The grader looks for what is at risk in the first lines. A hook with no stake reads as a warm-up act." },
+        { "title": "One rewrite move", "body": "You always get a single highest-value suggestion: usually cut the first sentence, or replace an abstraction with the specific image already in your draft." }
+      ]
+    },
+    {
+      "id": "what-scores",
+      "title": "What a 15-point hook looks like",
+      "items": [
+        { "title": "It starts in the scene", "body": "A moment with a clock, a place or an object in it. The reader is somewhere within ten words." },
+        { "title": "It risks an opinion", "body": "Voice shows when the writer commits: a sharp claim beats a safe summary." },
+        { "title": "It names a specific", "body": "A brass kitchen timer, a mislabeled beaker, a bus route number. Specifics are memorable; categories are not." },
+        { "title": "It moves", "body": "Something happens or changes in the first sentence. Static description belongs later, if anywhere." },
+        { "title": "It is yours", "body": "The borrowed wisdom of adults, famous quotes and dictionary definitions all mark the opener as second-hand — the cliché check catches them by name." }
+      ]
+    },
+    {
+      "id": "cliches",
+      "title": "The openings this rater flags on sight",
+      "items": [
+        { "title": "Webster's defines", "body": "The dictionary-definition opener. Every reader has seen it a hundred times this season." },
+        { "title": "The quote scaffold", "body": "Open with someone else's words and your essay starts in a borrowed voice." },
+        { "title": "Ever since I was young", "body": "The time-distance opener. It announces a timeline instead of starting one." },
+        { "title": "The grand abstraction", "body": "Passion, resilience, change. No image, no stake, no scene — flagged as filler." },
+        { "title": "The blank-slate confession", "body": "I never thought much about X until Y. It buries the scene under the setup." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The same story, two openers",
+      "body": "The shipped worked example on this page opens on a kitchen timer ticking in a new dorm kitchen, with a grandmother's note underneath. Score it and the hook bar sits high — scene, object, stake, voice. The same story told as Ever since I was accepted, I have reflected on what my grandmother taught me about perseverance scores a fraction of that: same material, borrowed frame. The rater's rewrite move names the trade precisely, and re-scoring takes seconds, so try your own worst opener against your best and watch the bar move. A hook is the cheapest points on the sheet: the essay does not change, only the door."
+    },
+    {
+      "id": "limits",
+      "title": "What the hook rater will not do",
+      "body": "It will not write a hook for you, rank your voice against other applicants, or promise any outcome in admissions. This site provides admissions rubric coaching and feedback only — ghostwriting is banned in our terms and we do not offer AI-detection evasion. The bar measures craft against a published rubric, nothing more, and a great hook never rescues an essay whose middle does not deliver: score the full draft on the home grader once the opening earns its read."
+    },
+    {
+      "id": "checklist",
+      "title": "Fix a flagged hook in four moves",
+      "steps": [
+        { "title": "Cut your first sentence", "body": "In most drafts sentence two is the real opener. Delete sentence one and re-score; this single move lifts more hooks than any rewrite." },
+        { "title": "Swap the abstraction for the image", "body": "Wherever the flag names a vague word, put the specific thing you were actually looking at in its place." },
+        { "title": "Start later in time", "body": "Begin at the moment of change, not the backstory. Backstory earns its place only after the reader is hooked." },
+        { "title": "Re-score, then stop", "body": "Polish one opener, take the points, and move on. The hook is worth 15 points, not the essay." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Hook rater questions"
+    }
+  ],
+  "faq": [
+    { "question": "How short can the text I paste be?", "answer": "Five words minimum. A single sentence is enough for a hook score — the bar judges the opening, not the draft." },
+    { "question": "Is the hook score out of 15?", "answer": "Yes. The hook bar is worth 15 of the rubric's 100 points, and this rater shows it alone so you can iterate on openers fast." },
+    { "question": "Does a high hook score guarantee a strong essay?", "answer": "No. A great opener buys attention; the story, reflection and structure bars decide whether it is kept. Score the full draft on the home grader." },
+    { "question": "Can I paste dialogue or a question as my hook?", "answer": "Yes, both score. The grader measures force and freshness, not form — a question hook works when it carries a real stake." },
+    { "question": "Will you tell me my exact cliché?", "answer": "Yes. The cliché check names the pattern it matched and shows the sentence, so you know exactly what to replace." },
+    { "question": "Is this free and private?", "answer": "Free with no sign-in, and scoring runs in your browser. Your draft stays on your device." },
+    { "question": "Should every essay start with a scene?", "answer": "Mostly, but not always. A committed opinion or an unexpected claim can outscore a scene when it is genuinely yours — the rater scores force, not formula." },
+    { "question": "Does the rater use AI to write suggestions?", "answer": "The rubric checks are deterministic rules over your text; nothing generates essay text, and nothing uploads your draft." }
+  ]
+}

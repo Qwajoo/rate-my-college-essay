@@ -1,0 +1,96 @@
+{
+  "h1": "Transfer Essay Grader",
+  "heroText": "Paste your transfer essay — the Common App Transfer personal statement or a why-this-college answer — and get an instant score out of 100, five admissions-rubric bars, the word-limit verdict and two concrete fixes. The grader reads transfer drafts against the questions transfer readers actually ask: why you are leaving, why this college fits, and what you will do there. Free, in your browser, no sign-in.",
+  "ctas": [
+    { "label": "Score my transfer essay", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Score your transfer essay now",
+      "steps": [
+        { "title": "Paste your draft", "body": "The transfer personal statement, the why-us answer, or the paragraph you are unsure about. Five words minimum; finished drafts read best." },
+        { "title": "Choose Transfer as the type", "body": "The Transfer preset is pre-selected on this page — the rubric switches to the transfer weighting and the 650-word limit." },
+        { "title": "Press Score", "body": "You get the total out of 100, the five rubric bars, the word-limit verdict and two fixes, all on this screen." }
+      ]
+    },
+    {
+      "id": "what-readers-ask",
+      "title": "What a transfer reader is actually checking",
+      "body": "A first-year essay earns a reader's attention with potential; a transfer essay earns it with specificity. The reader already runs a college — they know what their own classrooms, advisors and transfer credit rules look like — so vague ambition reads as copy-paste. The rubric weights the five bars accordingly: reflection and fit carry the most points, because those are the two places transfer drafts most often go flat.",
+      "items": [
+        { "title": "Why you are leaving", "body": "A credible reason that names what your current school cannot give you — without trashing it. The grader flags drafts that blame and drafts that explain nothing at all." },
+        { "title": "Why this college fits", "body": "Named courses, named programs, named structures: the fit bar rewards drafts a reader could not paste onto another application." },
+        { "title": "What you did with year one", "body": "Transfer readers look for evidence you used your first college: clubs, research, a job, a hard course passed. The reflection bar scores the lesson, not the list." },
+        { "title": "Academic direction", "body": "A major or a question you can name, with coursework that points at it. The specificity bar checks that the direction appears in your draft, not just in your intentions." },
+        { "title": "Voice over apology", "body": "Drafts that spend 150 words apologising for a weak first year lose the opening bar. The grader shows where the essay actually starts." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the transfer rubric scores your draft",
+      "body": "The transfer preset re-weights the same five admissions rubric bars the whole site scores on: opening hook, prompt fit, reflection depth, specificity and style control. Transfer drafts live or die on reflection and specificity, so those two bars carry more of the 100 points than they do in the first-year weighting, and the word-limit check holds the Common App Transfer personal statement to 650 words. Nothing about the scoring is a black box: each bar's points are printed next to it, and every rule flag names the exact sentence it matched.",
+      "steps": [
+        { "title": "Rubric re-weighting", "body": "The transfer weighting moves points from hook and style toward reflection and fit, matching what transfer admission readers say they look for first." },
+        { "title": "Departure-story check", "body": "The grader scans for a stated reason you are leaving — what the current school cannot give — and flags drafts where the reason never lands." },
+        { "title": "Named-evidence scan", "body": "Fit is scored on named things: a course title, a program, a professor's research area, a co-op or advising structure. Unnamed praise scores low." },
+        { "title": "Word-limit verdict", "body": "The transfer personal statement carries a 650-word limit, the same as first-year. You get the count and the over-or-under verdict before you submit." },
+        { "title": "Two fixes", "body": "The two highest-value repairs appear at the top of the report — usually a sharpened departure line and one named program detail — so you know what to edit first." }
+      ]
+    },
+    {
+      "id": "window",
+      "title": "The transfer window this page is built for",
+      "body": "Most four-year transfer deadlines for fall entry sit between February and May: many state flagships close in February or March, competitive privates in March or April, and a few spring-entry rounds run later into the year. That makes winter the drafting season — you are writing the personal statement while this term's grades are still landing, which is also why the reflection bar rewards drafts that cite concrete recent work. Score the draft early, fix the two flagged repairs, and leave the final read for the week before your earliest deadline rather than the night before.",
+      "items": [
+        { "title": "February–March rounds", "body": "Large public universities often close earliest. If your target list leads with a flagship, treat January as your scoring month." },
+        { "title": "March–April rounds", "body": "Many selective privates close later, which buys a second revision cycle: re-score after each major edit and compare the bars." },
+        { "title": "Spring-entry rounds", "body": "A smaller set of schools admits for January start. The same rubric applies; the why-leaving question carries even more weight because you are moving mid-year." },
+        { "title": "One essay, many readers", "body": "The Common App Transfer essay goes to every campus on your list. Score it once here, then let the why-us answers carry the school-specific load." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, scored on this page",
+      "body": "The draft loaded in the grader is a first-year student who arrived set on nursing, discovered a human-biology research interest in an introductory lab, and is transferring to a university with an undergraduate research program her current college cannot offer. Score it and the specificity bar credits the named lab course and the named research program; the reflection bar credits the line where she admits the first choice was partly her family's, not hers. Now delete the named program and replace it with \"a school with better research opportunities\" and re-score: the fit bar drops sharply, because the sentence could now be sent anywhere. That before-and-after is the fastest way to feel what the rubric means by specificity.",
+      "steps": [
+        { "title": "Score the shipped draft", "body": "Press Score with the example as loaded and read the five bars and the two fixes." },
+        { "title": "Blur one detail", "body": "Replace the named program with generic praise and re-score; watch the fit bar fall." },
+        { "title": "Restore and rewrite", "body": "Put your own named evidence in and re-score. That is the edit loop this page is for." }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this transfer essay grader will not do",
+      "body": "It will not write, rewrite or ghostwrite your essay, predict whether any college admits you, or guess how your credits will transfer — credit evaluation belongs to each school's registrar, not to a rubric. This site provides admissions rubric coaching and feedback only: ghostwriting is banned in our terms, and we do not offer AI-detection evasion of any kind. A low bar is information about the draft in front of you, not a verdict on your application. Once your transfer statement is drafted, the free score on the [college essay grader](/) re-checks any revision in seconds."
+    },
+    {
+      "id": "checklist",
+      "title": "Get the transfer essay ready in six steps",
+      "steps": [
+        { "title": "Write the departure line first", "body": "One sentence naming what your current school cannot give you. If it is also true of twenty other students, sharpen it." },
+        { "title": "List your named evidence", "body": "Course titles, program names, advising structures you have actually looked up. Three named details beat three adjectives." },
+        { "title": "Draft inside 650 words", "body": "The limit is the same as first-year. Cut chronology before you cut reflection — the reader needs the lesson, not the timeline." },
+        { "title": "Score and read the two fixes", "body": "The report's two repairs are ordered by value. Fix them before touching anything else." },
+        { "title": "Re-score after every big edit", "body": "Compare the bars between versions. A bar that fell when you added words is telling you where the draft padded." },
+        { "title": "Give the why-us answers their own pass", "body": "The personal statement travels to every school; the school-specific detail belongs in the supplemental answers, scored on the [supplemental essay grader](/supplemental-essay-grader/)." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Transfer essay grader questions"
+    }
+  ],
+  "faq": [
+    { "question": "Does the grader work on the Common App Transfer essay?", "answer": "Yes. The Transfer preset applies the 650-word limit and the transfer rubric weighting to the personal statement that the Common App transfer application sends to every campus." },
+    { "question": "Can I score a why-this-college answer here?", "answer": "Yes — it reads well under the transfer rubric because fit and specificity are its core bars. For longer supplemental sets, the supplemental grader handles Why Us, community and activity answers directly." },
+    { "question": "What word limit does it check?", "answer": "650 words, the Common App Transfer personal statement limit. The verdict line tells you the count and whether you are over or under." },
+    { "question": "Does it check whether my credits will transfer?", "answer": "No. Credit evaluation is each registrar's job and depends on course equivalency records no rubric can see. The grader scores writing quality only." },
+    { "question": "Will it tell me if I'll get in?", "answer": "No. The score is a rubric estimate of the draft, not an admissions prediction — the site's footer and terms say the same thing." },
+    { "question": "Is my draft uploaded anywhere?", "answer": "No. The free score runs entirely in your browser. Nothing uploads, nothing is stored, and no sign-in is needed." },
+    { "question": "Is it free?", "answer": "Yes — the complete score report, the bars, the word-limit verdict and the two fixes are free with no cap. Paid credits only add a deeper second-opinion pass." },
+    { "question": "When should I start drafting?", "answer": "Winter. Most fall-entry transfer deadlines fall between February and May, so a January draft leaves room for two scoring-and-revision cycles." }
+  ]
+}

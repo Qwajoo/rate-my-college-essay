@@ -1,0 +1,102 @@
+{
+  "h1": "Common App Essay Grader",
+  "heroText": "Paste your Common App personal statement, pick one of the seven prompts, and get a /100 admissions-rubric score in seconds — a word-limit check, five rubric bars and the two fixes that move your score most. Free, no sign-in, nothing leaves your browser.",
+  "ctas": [
+    { "label": "Grade my Common App draft", "href": "#tool" },
+    { "label": "See every grader", "href": "/" }
+  ],
+  "updatedAt": "2027-01-01",
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Grade your Common App draft now",
+      "steps": [
+        { "title": "Paste your draft", "body": "Copy the personal statement from your document and paste it into the box. The grader counts your words against the 650-word limit as you type." },
+        { "title": "Choose your prompt", "body": "Pick the Common App prompt you are answering from the essay-type menu. Prompt fit is scored against that exact prompt, not guessed." },
+        { "title": "Press Score", "body": "You get the total out of 100, the five rubric bars, the word-limit verdict and the two highest-value fixes on the same screen." }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the Common App essay grader works",
+      "body": "The engine is the same one behind the [college essay grader](/) on our home page, with the Common App rules locked in: the 650-word limit, the seven official prompts and the personal-statement rubric admissions readers actually describe using.",
+      "steps": [
+        { "title": "The input is measured", "body": "Words are counted, the draft is split into paragraphs and sentences, and the opening line is read on its own — because that is where a tired reader stops." },
+        { "title": "The five bars are scored", "body": "Hook, story, reflection, prompt fit and structure each get points from their own rubric band, and the total is the sum, never a vibe." },
+        { "title": "Rules are checked", "body": "A cliché list, a vague-opening detector and a reflection-depth check run on the text. Each flag names the sentence it found." },
+        { "title": "Two fixes are chosen", "body": "Every possible fix is scored by how many points it is worth on your draft, and the two worth the most are the ones shown. Re-score after editing to see the bars move." }
+      ]
+    },
+    {
+      "id": "rubric",
+      "title": "What the 100 points measure",
+      "items": [
+        { "title": "Hook — 15 points", "body": "Does the first two sentences make a reader want the third? Generic openers score low; a concrete moment with a question in the air scores high." },
+        { "title": "Story — 25 points", "body": "The largest band. Scenes with specific detail beat summaries of feelings. The grader rewards time, place and action you can picture." },
+        { "title": "Reflection — 25 points", "body": "What the story changed in you, said in your own words. The engine checks that reflection exists, is concrete, and grows out of the story rather than being pasted on." },
+        { "title": "Prompt fit — 20 points", "body": "Whether your draft actually answers the prompt you selected. A brilliant essay about a different question loses points here, and the report says why." },
+        { "title": "Structure — 15 points", "body": "Paragraph rhythm, transitions and an ending that lands instead of stopping. Short, uneven paragraphs flag here." }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "All seven prompts, and what a grader looks for in each",
+      "body": "Prompt fit is not a topic checkbox. For each official prompt the engine asks a different question of your draft:",
+      "items": [
+        { "title": "Prompt 1 — background, identity, interest, talent", "body": "The draft must show the thing itself in scenes, then show it shaping decisions. A list of accomplishments does not answer this prompt." },
+        { "title": "Prompt 2 — a setback you faced", "body": "The obstacle must be real and specific, and the essay must spend more words on what you did than on how bad it felt." },
+        { "title": "Prompt 3 — a belief you questioned", "body": "Graders look for the moment of challenge: who or what shook the belief, and what you think now. Both halves need evidence." },
+        { "title": "Prompt 4 — a problem that made you happier, or grateful", "body": "The switch from problem to gratitude must be shown through an action or a scene, not announced in a single sentence." },
+        { "title": "Prompt 5 — an accomplishment that sparked growth", "body": "The engine checks that the accomplishment stays modest in tone and that the growth is visible in later behavior." },
+        { "title": "Prompt 6 — a topic, idea or concept you lose time in", "body": "Flow-state essays score when the draft shows you doing the thing, with details only someone who does it would know." },
+        { "title": "Prompt 7 — any topic of your choice", "body": "Free choice raises the bar elsewhere: prompt fit here measures whether the essay has one clear subject and stays on it." }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Five Common App mistakes the grader catches",
+      "items": [
+        { "title": "The resume opener", "body": "I have always been passionate about... scores near zero on the hook bar. The rule scan names the exact sentence." },
+        { "title": "Summary instead of story", "body": "One paragraph covering three years of feeling. The story bar drops and the fix suggests zooming into one scene." },
+        { "title": "Reflection pasted on at the end", "body": "A closing paragraph about lessons that the story never set up. The reflection bar flags the mismatch." },
+        { "title": "Answering the wrong prompt", "body": "The prompt bar explains which parts of the draft the selected prompt does not reach." },
+        { "title": "The 700-word draft", "body": "The word-limit verdict shows the exact overage and the structure bar suggests which paragraph to cut first." }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, scored twice",
+      "body": "The grader ships with a real 170-word Common App draft already scored at 71 out of 100 — the opening-hook bar is red, the word count is fine, and the two fixes say exactly why. Load the revised version of the same draft and re-score: the total reaches 94, the hook bar fills to its maximum and the red pen moves off the page. The point of the example is that improvement is mechanical: one scene added, one cliché cut, one reflection sentence grounded in the story. Try it from the grader above, then paste your own draft and press Score your draft to see your own bars."
+    },
+    {
+      "id": "limits",
+      "title": "What this Common App grader will not do",
+      "body": "It will not write, rewrite or finish your essay — the service is admissions rubric coaching and feedback only, and ghostwriting is banned on this site. It will not help text pass AI detectors, because that is not a service we offer. It will not tell you whether a college will admit you: a 94 is a strong draft, not an offer. And it does not invent feedback to fill the screen — every flag names the sentence that triggered it, so you can check the engine's work against your own draft."
+    },
+    {
+      "id": "checklist",
+      "title": "Before you submit: a five-step pass",
+      "steps": [
+        { "title": "Read it aloud once", "body": "Anywhere you stumble is a structure flag waiting to happen. Fix the stumble before you score." },
+        { "title": "Run the cut-the-first-line test", "body": "Delete your first sentence and see if the paragraph is stronger. If it is, the hook bar will confirm it." },
+        { "title": "Ground the reflection", "body": "Every lesson should point back to a moment in the story. Name the moment in the sentence itself." },
+        { "title": "Aim for 570 to 640 words", "body": "The 650-word limit is a ceiling, not a target. Drafts that use the room for one more scene score better than drafts padded to the limit." },
+        { "title": "Re-score after every edit", "body": "The grader is free and unlimited in visits; the bars move when the draft does, so score each version and keep the higher one." }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Common App essay grader questions"
+    }
+  ],
+  "faq": [
+    { "question": "Is the Common App essay grader really free?", "answer": "Yes. Scoring in the browser is free and needs no account. Paid credit packs only add the deeper second opinion and export, and there is no subscription." },
+    { "question": "Does the grader write or edit my essay for me?", "answer": "No. It scores your draft against an admissions rubric and tells you the two fixes worth the most points. We provide coaching and feedback only; ghostwriting is against our terms." },
+    { "question": "Which of the seven prompts should I choose?", "answer": "The one your draft genuinely answers. If you are unsure, score the draft twice under your two candidates and compare the prompt-fit bar; the difference is usually decisive." },
+    { "question": "How is this different from pasting my essay into a chatbot?", "answer": "The same draft always gets the same score: the rubric is deterministic, and every flag points at a specific sentence. A chatbot's feedback changes run to run and answers to nobody's rubric." },
+    { "question": "Does a 95 mean I will get in?", "answer": "No. The score measures draft quality against an admissions rubric, not your admissions chances. Readers weigh essays alongside everything else in your file." },
+    { "question": "Can I score more than one draft?", "answer": "As many as you like. Score, edit, re-score — the free tier does not meter browser scoring, so revision loops cost nothing." },
+    { "question": "What about the 650-word limit?", "answer": "The grader counts words as you type and shows the verdict — within the limit or over by how many — next to the score." },
+    { "question": "Does my draft get uploaded anywhere?", "answer": "No. Browser scoring runs entirely on your device; the text never leaves the page. The cloud second opinion is a separate, opt-in feature that uses credits." }
+  ]
+}

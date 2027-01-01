@@ -199,6 +199,230 @@
       "copyContractRef": "copy:f9f09f0c3f83cb7438b344c30d36b9e567ca6c3072afecb52510891c97c5b0fa",
       "verdict": "not_applicable",
       "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/common-app-essay-grader/",
+      "contentKey": "common-app-essay-grader",
+      "title": "Common App Essay Grader — Score Your 650-Word Draft Free",
+      "description": "Grade your Common App essay free: all 7 prompts, 650-word check, five admissions-rubric bars and two fixes, in your browser, no sign-in needed.",
+      "index": true,
+      "canonical": "/common-app-essay-grader/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/common-app-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/uc-piq-grader/",
+      "contentKey": "uc-piq-grader",
+      "title": "UC PIQ Grader — Rate Your 4 PIQs on the 350-Word Rubric",
+      "description": "Score your UC PIQs free with this PIQ grader: all 8 prompts, the 350-word limit, four-question rubric bars and fixes, instant and without sign-in.",
+      "index": true,
+      "canonical": "/uc-piq-grader/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/uc-piq-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/supplemental-essay-grader/",
+      "contentKey": "supplemental-essay-grader",
+      "title": "Supplemental Essay Grader — Why Us Fit Scored Free",
+      "description": "Grade supplemental essays free: Why Us fit, community and activity answers scored on a match rubric with word limits and two fixes, no sign-in.",
+      "index": true,
+      "canonical": "/supplemental-essay-grader/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/supplemental-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/college-essay-hook-rater/",
+      "contentKey": "college-essay-hook-rater",
+      "title": "College Essay Hook Rater — Score Your Opening Free",
+      "description": "Rate your college essay's first line free: the hook rater scores cliché risk, curiosity and momentum, then names the strongest fix, no sign-in.",
+      "index": true,
+      "canonical": "/college-essay-hook-rater/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/college-essay-hook-rater/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/college-essay-topic-rater/",
+      "contentKey": "college-essay-topic-rater",
+      "title": "College Essay Topic Rater — Check Originality Free",
+      "description": "Rate your college essay topic free: cliché-collision risk, uniqueness bar, one concrete angle suggestion and a 650-word feasibility read, instantly.",
+      "index": true,
+      "canonical": "/college-essay-topic-rater/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/college-essay-topic-rater/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/transfer-essay-grader/",
+      "contentKey": "transfer-essay-grader",
+      "title": "Transfer Essay Grader — Score Your Transfer Essay Free",
+      "description": "Grade your transfer essay free: the 650-word personal statement, why-this-college fit and the February–May window, scored on a transfer rubric.",
+      "index": true,
+      "canonical": "/transfer-essay-grader/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/transfer-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "start_or_confirm_processing",
+        "preview_result",
+        "replace_or_reset"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Rate My College Essay — Coaching & Feedback Only",
+      "description": "Who runs Rate My College Essay, how the scoring engine works, which model drafts the paid second opinion, and the coaching-only, no-ghostwriting rules.",
+      "index": true,
+      "canonical": "/about/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "inherited_template",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
     }
   ],
   "nav": [
@@ -1335,12 +1559,40 @@
         {
           "label": "College essay grader",
           "href": "/"
+        },
+        {
+          "label": "Common App essay grader",
+          "href": "/common-app-essay-grader/"
+        },
+        {
+          "label": "UC PIQ grader",
+          "href": "/uc-piq-grader/"
+        },
+        {
+          "label": "Supplemental essay grader",
+          "href": "/supplemental-essay-grader/"
+        },
+        {
+          "label": "College essay hook rater",
+          "href": "/college-essay-hook-rater/"
+        },
+        {
+          "label": "College essay topic rater",
+          "href": "/college-essay-topic-rater/"
+        },
+        {
+          "label": "Transfer essay grader",
+          "href": "/transfer-essay-grader/"
         }
       ]
     },
     {
       "title": "Plans and help",
       "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
         {
           "label": "Pricing",
           "href": "/pricing/"

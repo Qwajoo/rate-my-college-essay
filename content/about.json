@@ -1,0 +1,46 @@
+{
+  "title": "About Rate My College Essay — Coaching & Feedback Only",
+  "description": "Who runs Rate My College Essay, how the scoring engine works, which model drafts the paid second opinion, and the coaching-only, no-ghostwriting rules.",
+  "h1": "About Rate My College Essay",
+  "heroText": "Rate My College Essay is an independent admissions-coaching site: a free in-browser rubric scorer for application essays, and paid depth passes for drafts that want line-by-line reading. It is run by its owner, sells coaching and feedback only, and never writes or rewrites an applicant's essay.",
+  "ctas": [
+    { "label": "Score your draft free", "href": "/", "primary": true },
+    { "label": "Read the terms", "href": "/terms/" }
+  ],
+  "sections": [
+    {
+      "id": "what-this-is",
+      "title": "What this site is",
+      "body": "Rate My College Essay is a rubric-scoring and feedback service for college application essays. The free grader — the [college essay grader](/) on the home page and its type-specific pages for Common App, UC PIQ, supplemental, hook, topic and transfer drafts — reads your draft against a published admissions rubric and returns a score, five dimension bars, a word-limit verdict and two concrete fixes. It runs entirely in your browser, needs no account, and keeps no copy of your essay.",
+      "items": [
+        { "title": "Coaching and feedback only", "body": "The site grades, explains and suggests. It does not write, rewrite, ghostwrite or finish any part of your essay, and the [terms](/terms/) ban that use explicitly." },
+        { "title": "Your draft stays yours", "body": "Free scores never leave your device. A paid depth pass sends the draft to the site's server only to produce your result; it is not sold, shared or used to train anything." },
+        { "title": "Independent", "body": "The site is not affiliated with the Common Application, the University of California, or any college. Prompt lists and word limits are published facts; the rubric interpretation is the site's own." }
+      ]
+    },
+    {
+      "id": "engine",
+      "title": "How the scoring engine works",
+      "body": "The free score is deterministic: rule-based checks (cliché lists, opening-line patterns, prompt-fit signals, word-count arithmetic) combined with rubric weighting, computed on your device. That is why it is instant, free and private.",
+      "items": [
+        { "title": "Free score — your device", "body": "Every free score, on every page, is computed locally in JavaScript. No network call is made and no account exists in the flow." },
+        { "title": "Paid depth — a cloud model", "body": "The paid plans add sentence-by-sentence comments and an AI-tone risk scan. Those passes run on the site's own server through a stronger cloud model — Google's Gemini, called through its official API — and return analysis of the draft you supplied. The cloud pass never changes the free score: the rubric number is the same with or without it." },
+        { "title": "What the model is not used for", "body": "The cloud model is used only to read and critique drafts you paste in. It is not used to produce essay text for applicants, to complete sentences, or to rewrite passages, and we do not offer AI-detection evasion of any kind." }
+      ]
+    },
+    {
+      "id": "who",
+      "title": "Who runs it and how to reach us",
+      "body": "The site is owned and operated by its owner under the Rate My College Essay name at ratemycollegeessay.com. Questions about a score, a billing matter, a privacy request or a report under the acceptable-use rules go through the [contact form](/contact/) or to hello@ratemycollegeessay.com; reports of misuse are handled under the process set out in the [terms](/terms/).",
+      "items": [
+        { "title": "Reports and enforcement", "body": "Misuse — including requests to ghostwrite essays — is reported to hello@ratemycollegeessay.com, reviewed, and acted on up to termination of access under the terms." },
+        { "title": "Refunds", "body": "Unused credit packs are refundable within 14 days under the [refund policy](/refund/). There are no subscriptions on this site: paid purchases are one-time credit packs." }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Rate My College Essay"
+  }
+}

@@ -14,6 +14,7 @@
 import plans from "./plans.json";
 import { recordTrialTask } from "./trial-task.mjs";
 import { WaffoPancake, verifyWebhook } from "@waffo/pancake-ts";
+import { verifyRelaySignature } from "../lib/shipsite-relay.mjs";
 
 const PAID_TIERS = ["pro", "pro-annual", "pack"];
 const GRADE_TYPES = ["common-app", "uc-piq", "supplemental", "transfer"];
@@ -248,6 +249,7 @@ async function payCheckout(request, env) {
         shipsite_project_id: env.SHIPSITE_PROJECT_ID ?? "",
         shipsite_tier_id: tier,
         shipsite_plan: tier,
+        order_id: id,
         order_ref: orderRef,
         ...funnel,
       },
@@ -325,6 +327,19 @@ async function payReturn(request, env) {
 
 async function payWebhook(request, env) {
   const raw = await request.text();
+  // A Stripe-shaped envelope (checkout.session / charge object) takes the
+  // shared fulfillment path, with STRIPE_WEBHOOK_SECRET verified here — the
+  // shared fulfillment never re-checks signatures. Waffo events fall through
+  // to the store's own verification below.
+  let probe = null;
+  try { probe = JSON.parse(raw); } catch { probe = null; }
+  const objKind = probe?.data?.object?.object ?? null;
+  if (objKind === "checkout.session" || objKind === "charge") {
+    const stripeSig = request.headers.get("stripe-signature") ?? "";
+    const ok = env.STRIPE_WEBHOOK_SECRET && await verifyRelaySignature(stripeSig, raw, env.STRIPE_WEBHOOK_SECRET);
+    if (!ok) return json({ error: "bad_signature" }, 400); // before any write, keys or not
+    return json(await fulfillStripeEvent(probe, env));
+  }
   const sig = request.headers.get("x-waffo-signature") ?? request.headers.get("X-Waffo-Signature") ?? "";
   let event;
   try { event = verifyWebhook(raw, sig); }
@@ -510,6 +525,86 @@ async function legacyMe(request, env) {
   });
 }
 
+async function authLogout(request, env) {
+  // Revoke the session row the auth module wrote for this token, then clear
+  // both cookies. Row cleanup is best-effort: the cookie clearing alone ends
+  // the browser session even if the table is not reachable.
+  const token = cookie(request, "shipsite_session");
+  if (token && env.DB) {
+    try {
+      await env.DB.prepare("DELETE FROM shipsite_sessions WHERE token_hash = ?").bind(await sha256hex(token)).run();
+    } catch { /* cookie clearing below still revokes the session */ }
+  }
+  const setCookie = [
+    "shipsite_session=; Max-Age=0; Path=/; HttpOnly; Secure; SameSite=Lax",
+    "shipsite_session_hint=; Max-Age=0; Path=/; HttpOnly; Secure; SameSite=Lax",
+  ];
+  return wantsHtml(request)
+    ? new Response(null, { status: 303, headers: { Location: "/", "Set-Cookie": setCookie } })
+    : new Response(JSON.stringify({ ok: true }), { status: 200, headers: { "Content-Type": "application/json", "Set-Cookie": setCookie } });
+}
+
+/* ---------- shared Stripe fulfillment (webhook + relay) ---------- */
+
+// Takes an ALREADY VERIFIED Stripe-shaped event — the caller owns every
+// signature check — and applies it to pay_orders. /api/pay/webhook verifies
+// STRIPE_WEBHOOK_SECRET before calling this; /api/pay/relay is verified by
+// lib/shipsite-relay.mjs first. Dedupe is two-layered: the provider event id
+// is recorded after a successful run, and the grant itself only fires on a
+// pending row, so a replay or a concurrent retry grants nothing twice.
+export async function fulfillStripeEvent(event, env) {
+  const type = String(event?.type ?? "");
+  const obj = event?.data?.object ?? {};
+  const sessionId = String(obj?.id ?? "");
+  const project = String(obj?.metadata?.shipsite_project_id ?? "");
+  // Another project's event: acknowledge it, touch nothing of ours.
+  if (project && env.SHIPSITE_PROJECT_ID && project !== env.SHIPSITE_PROJECT_ID) return { received: true };
+  const known = [
+    "checkout.session.completed",
+    "checkout.session.async_payment_succeeded",
+    "checkout.session.expired",
+    "charge.refunded",
+  ];
+  if (!known.includes(type)) return { received: true };
+  if (!env.DB) return { received: true };
+  if (event?.id) {
+    const seen = await env.DB.prepare("SELECT 1 AS x FROM shipsite_webhook_events WHERE id = ?").bind(String(event.id)).first();
+    if (seen?.x) return { received: true };
+  }
+  const row = sessionId
+    ? await env.DB.prepare("SELECT * FROM pay_orders WHERE provider_session_id = ? OR provider_order_id = ? ORDER BY created_at DESC LIMIT 1").bind(sessionId, sessionId).first()
+    : null;
+  if (row) {
+    if (type === "checkout.session.completed" || type === "checkout.session.async_payment_succeeded") {
+      // An unpaid checkout session stays pending: the grant waits for proof.
+      if (String(obj.payment_status ?? "") !== "paid") return { received: true };
+      if (row.status === "pending") {
+        await insertEvent(env, "checkout_completed", "/api/pay/relay", {
+          plan: row.plan_id, amount_usd: row.amount_usd,
+          order_id: await orderDigest(row.provider_session_id ?? row.id), provider: "stripe",
+          ...(row.mode === "test" ? { test: true } : {}),
+        }, "", true);
+        await grantOrder(env, row);
+      }
+    } else if (type === "checkout.session.expired" && row.status === "pending") {
+      await env.DB.prepare("UPDATE pay_orders SET status = 'expired', updated_at = ? WHERE id = ? AND status = 'pending'").bind(nowIso(), row.id).run();
+      await insertEvent(env, "checkout_expired", "/api/pay/relay", { plan: row.plan_id }, "", true);
+    } else if (type === "charge.refunded" && row.status === "paid") {
+      await env.DB.prepare("UPDATE pay_orders SET status = 'refunded', updated_at = ? WHERE id = ?").bind(nowIso(), row.id).run();
+      await insertEvent(env, "refund", "/api/pay/relay", {
+        plan: row.plan_id, amount_usd: row.amount_usd,
+        order_id: await orderDigest(row.provider_session_id ?? row.id), provider: "stripe",
+        ...(row.mode === "test" ? { test: true } : {}),
+      }, "", true);
+    }
+  }
+  if (event?.id) {
+    await env.DB.prepare("INSERT OR IGNORE INTO shipsite_webhook_events (id, kind, order_ref, processed_at) VALUES (?,?,?,?)")
+      .bind(String(event.id), type, row?.id ?? null, nowIso()).run();
+  }
+  return { received: true };
+}
+
 /* ---------- router ---------- */
 
 export async function handleApi(request, env, _ctx) {
@@ -532,9 +627,7 @@ export async function handleApi(request, env, _ctx) {
       case pathname === "/api/auth/google/start" && method === "GET": return await legacyStart(request, env);
       case pathname === "/api/auth/google/callback" && method === "GET": return await legacyStart(request, env);
       case pathname === "/api/auth/me" && method === "GET": return await legacyMe(request, env);
-      case pathname === "/api/auth/logout": return wantsHtml(request)
-        ? new Response(null, { status: 303, headers: { Location: "/", "Set-Cookie": "shipsite_session=; Max-Age=0; Path=/; HttpOnly; Secure; SameSite=Lax" } })
-        : new Response(JSON.stringify({ ok: true }), { status: 200, headers: { "Content-Type": "application/json", "Set-Cookie": "shipsite_session=; Max-Age=0; Path=/; HttpOnly; Secure; SameSite=Lax" } });
+      case pathname === "/api/auth/logout": return await authLogout(request, env);
       default: return json({ error: "not_found" }, 404);
     }
   } catch (err) {
