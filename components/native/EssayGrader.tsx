@@ -430,7 +430,7 @@ export default function EssayGrader({
             </div>
           </div>
         </div>
-        <div className="ss-tool-part result" data-tool-output aria-live="polite" aria-label={s.resultRegionLabel}>
+        <div role="group" className="ss-tool-part result" data-tool-output aria-live="polite" aria-label={s.resultRegionLabel}>
           {phase === "success" && report ? (
             <ScoreCard
               report={report}
