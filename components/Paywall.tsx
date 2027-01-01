@@ -47,7 +47,7 @@ export type PaywallOffer = {
   tierId: string;
   /** The button's words with today's price: "Get Studio — $2 first month". */
   button: string;
-  /** The terms line under it: "then $9/month"; null when nothing follows today's price. */
+  /** The terms line under it; null when nothing follows today's price (credit packs never renew). */
   terms: string | null;
   /** Straight to the plan's checkout: "/api/pay/checkout?plan=studio". */
   href: string;

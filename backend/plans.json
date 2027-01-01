@@ -12,29 +12,6 @@
         "No sign-in, nothing uploaded"
       ]
     },
-    "pro": {
-      "label": "Pro",
-      "price_usd": 9,
-      "billing_period": "month",
-      "limits": { "cloud_generations_per_month": 660 },
-      "entitlements": [
-        "660 cloud generations a month",
-        "Sentence-level annotations and rewrite directions",
-        "Cliche and AI-tone risk scan",
-        "Before/after score comparison (v1 to v2)"
-      ]
-    },
-    "pro-annual": {
-      "label": "Pro (yearly)",
-      "price_usd": 90,
-      "billing_period": "year",
-      "limits": { "cloud_generations_per_month": 660 },
-      "entitlements": [
-        "660 cloud generations a month while active",
-        "Everything in Pro, billed yearly",
-        "Save 17% against monthly"
-      ]
-    },
     "pack": {
       "label": "Credit pack",
       "price_usd": 4.99,
@@ -42,16 +19,14 @@
       "limits": { "cloud_generations_total": 160 },
       "entitlements": [
         "160 cloud generations, never expire",
-        "Everything in Pro while credits last"
+        "Full paid feature set while credits last"
       ]
     }
   },
   "products": {
     "test": {
-      "pro": "PROD_30EhMJOEb3feUse4scxvX0",
-      "pro-annual": "PROD_1g5nYlhB0t5RmDMocCbF5K",
       "pack": "PROD_2eo27Fyx8XFg0qts4KH6Ie"
     },
-    "live": { "pro": null, "pro-annual": null, "pack": null }
+    "live": { "pack": null }
   }
 }

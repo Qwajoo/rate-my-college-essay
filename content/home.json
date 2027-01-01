@@ -55,7 +55,7 @@
         },
         {
           "title": "Where the free report ends",
-          "body": "Sentence-by-sentence comments, an AI-tone risk scan and a deeper v1-to-v2 reading use a stronger cloud model and are part of the paid plans. The free score needs none of that: it is complete on its own. Those deeper passes are what the paid plans of this college essay grader cover."
+          "body": "Sentence-by-sentence comments, an AI-tone risk scan and a deeper v1-to-v2 reading use a stronger cloud model and are part of the credit pack. The free score needs none of that: it is complete on its own. Those deeper passes are what the credit pack of this college essay grader covers."
         },
         {
           "title": "Reading your report",
@@ -199,15 +199,11 @@
     {
       "id": "free-vs-paid",
       "title": "Free score, paid depth",
-      "body": "The full score report is free and needs no account. The paid plans add what a fixed rubric cannot do: sentence-by-sentence comments and an AI-tone risk scan from a stronger cloud model. The paid side never changes the score: the college essay grader returns the same number free, and the plans only add depth.",
+      "body": "The full score report is free and needs no account. The credit pack adds what a fixed rubric cannot do: sentence-by-sentence comments and an AI-tone risk scan from a stronger cloud model. The paid side never changes the score: the college essay grader returns the same number free, and the pack only adds depth.",
       "items": [
         {
           "title": "Free: the full score report",
           "body": "Total, five bars, two fixes, word-limit check, rule scans, export. No sign-up, no daily counter. The free score runs on your device, so it never costs you anything. Free is the whole score — the college essay grader holds no part of the report back for paying users."
-        },
-        {
-          "title": "Pro: $9 a month",
-          "body": "660 cloud generations a month for sentence-by-sentence comments and AI-tone risk scans across a whole application season. A yearly option costs $90 for the same monthly allowance."
         },
         {
           "title": "Credit pack: $4.99 once",
@@ -326,7 +322,7 @@
   "faq": [
     {
       "question": "Is the free score really free?",
-      "answer": "Yes. The college essay grader's full report — total out of 100, five rubric bars, two fixes, word-limit check — runs on your own device with no sign-up, no email and no daily count. Only the paid plans add sentence-by-sentence comments and an AI-tone risk scan, which need a stronger cloud model."
+      "answer": "Yes. The college essay grader's full report — total out of 100, five rubric bars, two fixes, word-limit check — runs on your own device with no sign-up, no email and no daily count. Only a one-time credit pack adds sentence-by-sentence comments and an AI-tone risk scan, which need a stronger cloud model."
     },
     {
       "question": "Does my essay get uploaded?",
@@ -346,7 +342,7 @@
     },
     {
       "question": "What's the catch?",
-      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back. The only boundary is depth: the college essay grader keeps its whole score free and charges for the longer analysis passes."
+      "answer": "The paid pack exists for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back. The only boundary is depth: the college essay grader keeps its whole score free and charges for the longer analysis passes."
     }
   ],
   "schema": {
@@ -361,20 +357,6 @@
         "operatingSystem": "Web",
         "description": "Free college essay grader that scores Common App, UC PIQ, supplemental and transfer drafts out of 100 with five admissions rubric bars and the two fixes that cost the most points.",
         "offers": [
-          {
-            "@type": "Offer",
-            "name": "Pro",
-            "price": "9.00",
-            "priceCurrency": "USD",
-            "description": "660 cloud generations a month"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro (yearly)",
-            "price": "90.00",
-            "priceCurrency": "USD",
-            "description": "660 cloud generations a month, billed yearly"
-          },
           {
             "@type": "Offer",
             "name": "Credit pack",
@@ -430,7 +412,7 @@
             "name": "What's the catch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
+              "text": "The paid pack exists for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
             }
           }
         ]

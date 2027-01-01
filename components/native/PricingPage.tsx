@@ -1,7 +1,6 @@
 "use client";
-// /pricing/ — the plans. A monthly/yearly toggle switches which Pro card is
-// shown (both cards stay in the page's HTML); the free lane and the credit
-// pack are shared and appear once. Paid actions go straight to this tier's
+// /pricing/ — the plans. One-time purchases only: the free lane and the
+// credit pack, no subscription plans. Paid actions go straight to this tier's
 // checkout at /api/pay/checkout and only activate once /api/pay/status
 // reports the payment keys bound — otherwise the standing note explains the
 // state instead of a dead button.
@@ -11,37 +10,27 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { RichText } from "./rich-text";
 import { fill } from "./fill";
 import { uiStringsFor } from "@/lib/ui-strings";
-import type { PageContent, PageCta, PageSection } from "@/lib/content";
+import type { PageContent, PageCta } from "@/lib/content";
 import type { Route, SiteConfig } from "@/lib/site-config";
 
-// content's product names → the pricing contract's tier ids on checkout.
-const TIER_IDS: Record<string, string> = {
-  pro: "pro",
-  "pro-yearly": "pro-annual",
-  "pack-160": "pack",
-};
+// content's product name → the pricing contract's tier id on checkout.
+const PACK_PRODUCT = "pack-160";
 
-type PlanKind = "free" | "pro" | "proYearly" | "pack" | "plain";
+type PlanKind = "free" | "pack" | "plain";
 
 const PLAN_KIND: Record<string, PlanKind> = {
   Free: "free",
-  Pro: "pro",
-  "Pro (yearly)": "proYearly",
   "Credit pack": "pack",
 };
 
 const PRICE_MAIN: Record<PlanKind, string> = {
   free: "$0",
-  pro: "$9",
-  proYearly: "$90",
   pack: "$4.99",
   plain: "",
 };
 
 const PRICE_SUB: Record<PlanKind, string> = {
   free: "",
-  pro: "/ month",
-  proYearly: "/ year",
   pack: " once",
   plain: "",
 };
@@ -83,7 +72,6 @@ export default function PricingPage({
   config: SiteConfig;
 }) {
   const s = uiStringsFor("en");
-  const [billing, setBilling] = useState<"month" | "year">("month");
   const [payReady, setPayReady] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -137,52 +125,13 @@ export default function PricingPage({
             <div className="ss-container">
               <h2>{plans.title}</h2>
               <RichText text={plans.body} className="section-lead" />
-              <div className="billing-toggle" role="group" aria-label="Billing period">
-                <button
-                  type="button"
-                  className="toggle-btn"
-                  aria-pressed={billing === "month"}
-                  onClick={() => setBilling("month")}
-                >
-                  Monthly
-                </button>
-                <button
-                  type="button"
-                  className="toggle-btn"
-                  aria-pressed={billing === "year"}
-                  onClick={() => setBilling("year")}
-                >
-                  Yearly (save 17%)
-                </button>
-              </div>
               <div className="plan-grid">
                 {plans.items?.map((item) => {
                   const kind = PLAN_KIND[item.title] ?? "plain";
-                  const visible =
-                    kind === "pro" ? billing === "month" : kind === "proYearly" ? billing === "year" : true;
-                  const proCta =
-                    kind === "pro"
-                      ? checkoutCtas["pro"]
-                      : kind === "proYearly"
-                        ? checkoutCtas["pro-yearly"]
-                        : kind === "pack"
-                          ? checkoutCtas["pack-160"]
-                          : undefined;
-                  const tier =
-                    kind === "pro"
-                      ? "pro"
-                      : kind === "proYearly"
-                        ? "pro-annual"
-                        : kind === "pack"
-                          ? "pack"
-                          : "";
+                  const checkoutCta =
+                    kind === "pack" ? checkoutCtas[PACK_PRODUCT] : undefined;
                   return (
-                    <article
-                      className="plan-card"
-                      key={item.title}
-                      data-featured={kind === "pro" ? "true" : undefined}
-                      hidden={!visible}
-                    >
+                    <article className="plan-card" key={item.title}>
                       <p className="plan-name">{item.title}</p>
                       {PRICE_MAIN[kind] ? (
                         <p className="plan-price">
@@ -196,8 +145,8 @@ export default function PricingPage({
                           {freeCta.label}
                         </Link>
                       ) : null}
-                      {proCta && tier ? (
-                        <CheckoutLink cta={proCta} tier={tier} ready={payReady} />
+                      {checkoutCta ? (
+                        <CheckoutLink cta={checkoutCta} tier="pack" ready={payReady} />
                       ) : null}
                     </article>
                   );
@@ -246,7 +195,7 @@ export default function PricingPage({
         ) : null}
 
         {faqSection && faq.length ? (
-          <section className="page-section pricing-faq" id="billing-questions">
+          <section className="page-section pricing-faq" id={faqSection.id}>
             <div className="ss-container">
               <h2>{faqSection.title}</h2>
               <RichText text={faqSection.body} className="section-lead" />

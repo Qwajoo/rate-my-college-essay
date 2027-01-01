@@ -15,7 +15,7 @@ import plans from "./plans.json";
 import { recordTrialTask } from "./trial-task.mjs";
 import { WaffoPancake, verifyWebhook } from "@waffo/pancake-ts";
 
-const PAID_TIERS = ["pro", "pro-annual", "pack"];
+const PAID_TIERS = ["pack"];
 const GRADE_TYPES = ["common-app", "uc-piq", "supplemental", "transfer"];
 const MOMENTS = new Set(["wait", "limit", "result", "export", "return", "page"]);
 const FUNNEL_RE = /^[a-z0-9][a-z0-9_.-]{0,39}$/i;
@@ -219,7 +219,7 @@ async function payCheckout(request, env) {
     await insertEvent(env, "checkout_error", url.pathname, { reason: "invalid_plan", ...(isProbe(request) ? { probe: 1 } : {}) }, "", true);
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=error#plans", url.origin).href, 302)
-      : json({ error: "unknown_plan", detail: "plan must be one of pro, pro-annual, pack." }, 400);
+      : json({ error: "unknown_plan", detail: "plan must be pack." }, 400);
   }
   const waffo = waffoFor(env);
   const productId = waffo && productIdFor(env, tier);
