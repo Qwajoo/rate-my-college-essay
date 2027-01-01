@@ -367,6 +367,7 @@ export default function EssayGrader({
               </label>
               <select
                 id="essay-type"
+                data-tool-input="essay-type"
                 className="control ss-field-control"
                 value={typeId}
                 onChange={(event) => setTypeId(event.target.value as EssayTypeId)}
@@ -392,6 +393,7 @@ export default function EssayGrader({
               </div>
               <textarea
                 id="essay"
+                data-tool-input="essay"
                 ref={areaRef}
                 className="control ss-field-control"
                 value={draft}
