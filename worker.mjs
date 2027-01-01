@@ -22,7 +22,7 @@
 import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
 import { checkoutHandoff } from "./lib/shipsite-checkout.mjs";
-import { handleApi } from "./backend/api.mjs";
+import { handleApi, fulfillStripeEvent } from "./backend/api.mjs";
 
 const cspManifestCache = new WeakMap();
 
@@ -272,7 +272,7 @@ async function handleAny(request, env, ctx) {
   if (pathname === "/api" || pathname.startsWith("/api/")) {
     const auth = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
     if (auth) return auth;
-    const relay = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: () => false });
+    const relay = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
     if (relay) return relay;
     return withApiHeaders(await handleApi(request, env, ctx), env);
   }

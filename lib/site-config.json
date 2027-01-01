@@ -1376,6 +1376,8 @@
   "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction.",
   "analyticsTags": {
     "ga4": "G-HZD7L0SQE5",
+    "clarity": "102485ye3mk",
+    "gtm": "GTM-M5KS4MRK",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "ratemycollegeessay.com"
