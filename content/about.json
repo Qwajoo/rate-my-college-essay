@@ -1,0 +1,230 @@
+{
+  "title": "About — Method, Model & Boundaries | Rate My College Essay",
+  "description": "Who we are and how scoring works: a published rubric, a deterministic engine and paid AI reviews, coaching and feedback only — never ghostwriting. For US applicants.",
+  "h1": "About Rate My College Essay",
+  "heroText": "Rate My College Essay is a grading and coaching service for US college applicants. We score the essay you wrote and show you how to strengthen it — we never write an essay for you, and we never help disguise machine-written text as your own. This page explains exactly how our scoring works, what model sits behind paid reviews, and the boundaries we hold to.",
+  "ctas": [
+    {
+      "label": "Grade my essay free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See pricing",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "updatedAt": "2027-01-02",
+  "sections": [
+    {
+      "id": "who-we-are",
+      "title": "Who we are",
+      "body": "Rate My College Essay (ratemycollegeessay.com) is an independent editing-and-feedback product for the essay side of US college applications: the Common App personal statement, the University of California Personal Insight Questions, supplemental and \"why us\" essays, and transfer personal statements. The site is built around one free tool — the [college essay grader](/) — that any visitor can use without an account, plus one-time credit packs for deeper paid reviews. There is no subscription, no auto-renewal, and no word in our product that promises unlimited anything.",
+      "items": [
+        {
+          "title": "What we sell",
+          "body": "Admissions rubric coaching and feedback on essays the applicant has already written. Free scoring shows the verdict; paid credits unlock line-by-line annotations, rewrite directions, cliché and AI-flavor scans, and before/after score comparisons."
+        },
+        {
+          "title": "What we do not sell",
+          "body": "Ghostwriting, essay generation from a prompt, and any service that bypasses AI-detection tools. If a request asks us to produce or launder text, we decline it and refund the credit."
+        },
+        {
+          "title": "Who it is for",
+          "body": "First-year, UC, and transfer applicants writing in English for US undergraduate admission. International applicants applying to US schools use the same tools on the same terms."
+        },
+        {
+          "title": "Where we stand",
+          "body": "One site, in English, for US undergraduate admission. We do not run a writing service under another name, we do not sell finished essays at any price, and every page on the site discloses the same model and the same boundaries."
+        }
+      ]
+    },
+    {
+      "id": "how-the-free-grader-works",
+      "title": "How the free grader works",
+      "body": "The free grader is a deterministic engine that runs entirely in your browser. Your draft never leaves your device to be scored: the page loads a fixed rubric, measures your text against it, and renders the score sheet locally. Because the engine is deterministic, the same draft always earns the same score on the same essay type — you can verify it by grading, revising, and re-grading. Nothing about the free score involves a language model, a network call, or an account.",
+      "items": [
+        {
+          "title": "The five dimensions",
+          "body": "Every type is scored on opening hook, story and specificity, reflection and insight, prompt fit, and structure and clarity, weighted per essay type (a Common App statement weights narrative reflection higher; a \"why us\" supplemental weights prompt fit higher)."
+        },
+        {
+          "title": "The rule scans",
+          "body": "Alongside the rubric, deterministic scans check word limits, cliché openers and phrases, throat-clearing first paragraphs, vague academic language, and tells that usually accompany machine-written prose."
+        },
+        {
+          "title": "The fix list",
+          "body": "The free result names the two changes that raise your score most. The paid review applies those same findings sentence by sentence."
+        }
+      ]
+    },
+    {
+      "id": "rubric-sources",
+      "title": "Where the rubric comes from",
+      "body": "The five dimensions — opening hook, story and specificity, reflection and insight, prompt fit, structure and clarity — are the criteria admissions readers describe in published guidance from Common App member colleges and in the University of California's own Personal Insight Question instructions, combined with the repeat patterns of essays that succeed at selective US schools. The per-type weights are our editorial judgment, published on the site so you can argue with them on your own draft. What is not judgment is the arithmetic: a bar score is computed from measurements of your text, and the same text always produces the same number."
+    },
+    {
+      "id": "the-model-behind-paid-reviews",
+      "title": "The model behind paid reviews",
+      "body": "Paid reviews use a large language model — Google's **Gemini** text-generation API, on the current flash model tier — to produce line-by-line coaching on a draft you have already written and usually already graded. The model reads your essay and returns highlights, rewrite directions, and risk scans; it does not write replacement essays, and our prompts and product rules forbid it from generating wholesale text for submission. Free scoring does not use the model at all.",
+      "items": [
+        {
+          "title": "What the model sees",
+          "body": "The draft text you submit with a credit, the essay type, and the rubric context. Each paid review is deleted after processing and is never used to train any model."
+        },
+        {
+          "title": "What the model does not do",
+          "body": "It does not accept \"write my essay\" instructions; the review prompt is fixed by us and returns feedback, not replacement prose. Requests to evade AI detection are refused."
+        },
+        {
+          "title": "Known limits",
+          "body": "A language model can misread irony, non-English phrases, or highly unusual structures; its line notes are coaching judgment, not admissions verdicts. The deterministic rubric score, not the model, sets your published score."
+        }
+      ]
+    },
+    {
+      "id": "paid-review-contents",
+      "title": "What a paid review contains",
+      "body": "A standard full review (one credit) returns your graded draft with four layers of feedback, and an Elite Second Opinion (three credits) runs the same layers again through a second, independent reading pass. Concretely, a credit buys:",
+      "items": [
+        {
+          "title": "Line-by-line highlights",
+          "body": "Every sentence the engine and model flag — clichés, vague claims, overlong paragraphs, machine-flavored phrasing — is highlighted with a one-line reason attached."
+        },
+        {
+          "title": "Rewrite directions",
+          "body": "For each flag, a direction in prose — \"replace the definition opener with the scene from paragraph three\" — never replacement text. You write every word that goes into the application."
+        },
+        {
+          "title": "Risk scans",
+          "body": "Cliché density and machine-flavor tells, so you can revise the draft honestly rather than disguise anything about how it was made."
+        },
+        {
+          "title": "Before/after scores",
+          "body": "Your version-one and version-two scores on the same five bars, so the revision's effect is visible as numbers, not asserted in adjectives."
+        }
+      ]
+    },
+    {
+      "id": "our-boundaries",
+      "title": "Our boundaries: coaching, never ghostwriting",
+      "body": "Our entire product is an admissions rubric coaching and feedback service, and we state that everywhere we operate. College essays must be the applicant's own work; that is both the rule at every US college and the honest way to use a tool like this. Concretely:",
+      "items": [
+        {
+          "title": "No ghostwriting",
+          "body": "We do not produce essays, paragraphs, or sentences for submission, and we do not take prompts as writing briefs. Feedback explains what to change in your own words."
+        },
+        {
+          "title": "No AI-detection bypass",
+          "body": "We do not offer, sell, or engineer any tool or service whose purpose is defeating AI detectors, and we flag machine-flavored prose in your draft so you can revise it honestly."
+        },
+        {
+          "title": "Acceptable use and enforcement",
+          "body": "Our [Terms of Use](/terms/) publish the full acceptable-use policy, including the bans on unlawful use, abuse of the service, impersonation, and fraud, with a complete report-and-enforcement process. Reports go to hello@ratemycollegeessay.com and are handled under that published process."
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-your-draft",
+      "title": "Your draft and your data",
+      "body": "The free grader runs entirely in your browser: the draft you paste is never uploaded to be scored, and closing the tab erases it. Paid reviews necessarily send the draft text to the model provider's API for processing; each review is deleted after processing and is not used to train any model. We keep an account record — email, credit balance, purchase history — when you sign in or buy credits, we do not sell visitor data to anyone, and the [privacy policy](/privacy/) states every one of these points in full, with the contact address for deletion requests."
+    },
+    {
+      "id": "how-we-make-money",
+      "title": "How we make money",
+      "body": "One-time credit packs, priced once and never recurring: the Starter Pack ($9.9, five credits) and the Application Pack ($19.9, twenty credits). A standard full review costs one credit; an Elite Second Opinion costs three. Credits never expire, packs never auto-renew, and the free grader stays free with no credit card and no account. This page, like every page, states those boundaries the same way the [pricing page](/pricing/) and checkout do."
+    },
+    {
+      "id": "how-to-use-the-site",
+      "title": "How to use the site well",
+      "body": "The workflow the site is built for takes about twenty minutes across three sittings. First, paste your draft into the grader on any tool page and read the free verdict: the total, the five bars, the word-limit check, and the two named fixes. Second, revise toward those two fixes only — resist rewriting the whole essay in one sitting, because wholesale rewrites usually trade one weak bar for another. Third, re-grade and compare. If the same bar stays low across two revisions, that is the draft telling you where a paid review's sentence-level notes would earn their credit. Grade, fix two things, re-grade: that rhythm needs no account at any step, and it is how the free tool is meant to be used."
+    },
+    {
+      "id": "misconceptions",
+      "title": "Common misconceptions, corrected",
+      "body": "A few things visitors reasonably assume about a grading tool that are worth correcting directly:",
+      "items": [
+        {
+          "title": "\"A high score means I will get in\"",
+          "body": "It does not. A score measures craft against a rubric; admission turns on your whole file. The grader's job is to make the essay the strongest honest version of itself."
+        },
+        {
+          "title": "\"The AI review will rewrite my essay\"",
+          "body": "It will not, by design. It returns highlights and directions; you write every sentence that reaches the application, and prompts that ask for wholesale prose are refused."
+        },
+        {
+          "title": "\"Deterministic scoring is less useful than an AI opinion\"",
+          "body": "It is more auditable: the same draft always earns the same score, so you can see whether a revision actually moved the bars instead of trusting a fresh opinion each time."
+        },
+        {
+          "title": "\"Free scoring is a stripped demo\"",
+          "body": "The free score is the same rubric the paid review starts from. The paid layers add sentence-level depth and the model's coaching — not a different verdict."
+        }
+      ]
+    },
+    {
+      "id": "reading-the-bars",
+      "title": "How to read your five bars",
+      "body": "The free verdict gives you a total out of 100 and five bars out of 10 each. The bars are where the work is: the total tells you where you stand, the bars tell you what to touch next. Read them this way:",
+      "items": [
+        {
+          "title": "One low bar, four solid ones",
+          "body": "The cheapest possible revision. A bar at 4 beside four bars at 8 or above almost always traces to one paragraph — usually the opening if it is the hook, the close if it is reflection. Fix that paragraph, re-grade, and watch the bar move."
+        },
+        {
+          "title": "Two low bars that rhyme",
+          "body": "When the hook and the specificity bars are both low, the draft is probably summarizing a story instead of telling it. The fix in that case is structural — start in the scene, not before it — and it usually lifts both bars at once."
+        },
+        {
+          "title": "Everything mid-range",
+          "body": "A draft with five bars between 5 and 7 reads as cautious: real experiences described at arm's length. The named detail each bar's note asks for — a course number, a colleague's name, an actual number of hours — is what pushes mid-range bars up."
+        },
+        {
+          "title": "A high total on a thin draft",
+          "body": "Rare, but it happens when a short draft is clean. The word-limit verdict and the prompt-fit scan will catch a draft that is polished but does not carry enough of you; trust those flags over the total."
+        }
+      ]
+    },
+    {
+      "id": "about-faq",
+      "title": "Questions about the service",
+      "body": "The questions visitors ask most about who we are and how the product holds its boundaries:",
+      "items": [
+        {
+          "title": "Do I need an account to use the grader?",
+          "body": "No. The score, the word-limit verdict, and the fix list work with no sign-in on every page that carries the tool, on desktop and phone alike."
+        },
+        {
+          "title": "Which model exactly powers paid reviews?",
+          "body": "Google's Gemini on the current flash tier, called through the Gemini API. We name the model because a disclosure should match the implementation; if the underlying model changes, this page changes with it."
+        },
+        {
+          "title": "Do credits expire?",
+          "body": "No. Credits bought in either pack remain usable across application seasons, and neither pack renews or rebills on its own."
+        },
+        {
+          "title": "Do human editors read my draft?",
+          "body": "No. Reviews combine the deterministic rubric with model-generated coaching under fixed prompts. We do not staff human editors, and we say so plainly rather than implying a person reads every draft."
+        },
+        {
+          "title": "Is this an official service of any college?",
+          "body": "No. Rate My College Essay is independent and unaffiliated with any college, with Common App, Inc., or with the University of California system."
+        },
+        {
+          "title": "Where do I report misuse or a problem?",
+          "body": "To hello@ratemycollegeessay.com. Reports under the acceptable-use policy, refund questions, and score disputes all arrive at the same address and are handled under the published processes on the [terms](/terms/) page."
+        },
+        {
+          "title": "Can I reuse one draft across several pages of the site?",
+          "body": "Yes. The grader runs in your browser and keeps no history between pages, so you can paste the same Common App draft into the [college essay grader](/), then re-grade it as a transfer or supplemental draft, without creating an account. Only a paid review stores anything, and the draft text behind a review is deleted after processing."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact us",
+      "body": "Questions about a score, a review, a refund, or a report under the acceptable-use policy go to **hello@ratemycollegeessay.com**. We answer every substantive message, and refund or enforcement questions are handled first. For the fastest start, grade your draft free on the [home page](/) and bring the score sheet with you."
+    }
+  ]
+}

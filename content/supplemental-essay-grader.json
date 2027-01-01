@@ -1,0 +1,202 @@
+{
+  "title": "Supplemental Essay Grader — Free Score & Fix List",
+  "description": "Grade any supplemental essay free: score out of 100, prompt-fit rating, cliché flags and your two biggest fixes. No sign-up, no card, instant result.",
+  "updatedAt": "2027-01-01",
+  "h1": "Supplemental Essay Grader",
+  "heroText": "Paste a supplemental draft — a Why Us essay, a community prompt, an activity or a why-this-major answer — and get an instant /100 score on the five-part rubric, a word-limit verdict and the two fixes that raise your fit score fastest. It runs in your browser: no sign-up, no upload, no waiting.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-scoring-works",
+      "title": "How the supplemental rubric is aimed",
+      "body": "A supplemental essay is a targeted question wearing an essay's clothes: the college is not asking who you are in general, it is asking whether you and this school fit. This supplemental essay grader scores your draft on the same five dimensions the rubric applies everywhere, with the prompt-fit bar doing the heaviest lifting — it reads whether the draft actually addresses the school, the program or the community the prompt names, or whether it could be submitted to any college with the name swapped. The other four bars hold the draft to the same craft standard as a main essay, because a fit essay still has to be well written to be believed.",
+      "items": [
+        {
+          "title": "Prompt fit — up to 20 points",
+          "body": "The bar that matters most on a supplemental. It rewards drafts that speak to a specific school, program or community — named courses, named traditions, named people and places — and penalises the interchangeable draft that would work at any campus. If your Why Us essay never says anything another college's brochure could not have said, this is where the points went."
+        },
+        {
+          "title": "Opening hook — up to 15 points",
+          "body": "Short supplementals live and die on the first line for the same reason PIQs do: the reader has hundreds to get through. The bar rewards an opening inside a moment or a specific claim, and flags the announcing openers and the rephrased-prompt openings that burn the reader's attention."
+        },
+        {
+          "title": "Story — up to 25 points",
+          "body": "Fit is proved with experience, not asserted with adjectives. The bar measures how much of the draft is anchored in what you have actually done — a class you sought out, a project you ran, a community you showed up for — which is the only evidence that you will do the same thing on their campus."
+        },
+        {
+          "title": "Reflection — up to 25 points",
+          "body": "The bar looks for the writer working out what the experience means and where it points next — the sentence that connects the robotics league you ran to the engineering program you intend to join. Stated morals are discounted; earned connections between your past and their offering are paid."
+        },
+        {
+          "title": "Structure — up to 15 points",
+          "body": "One movement per paragraph, nothing abandoned, a close that lands on the future at this school rather than a summary of what you already said. The bar also reads repetition, the classic symptom of a supplemental padded to reach a word floor."
+        }
+      ]
+    },
+    {
+      "id": "word-limits",
+      "title": "Word limits: the 300-word preset, and your college's number",
+      "body": "Colleges cap supplemental essays anywhere from about 100 words to 650, and the same prompt can carry different limits at different schools. The grader's supplemental preset checks against 300 words — the most common ceiling for a Why Us or community prompt — and prints the verdict beside the score. If your prompt's limit is different, read the count against your own number: the craft scoring is unaffected by the preset, and the count is right there to check by eye.",
+      "items": [
+        {
+          "title": "Short-limit prompts (100-200 words)",
+          "body": "At these lengths the essay is a paragraph with a job. Draft the answer as two movements — the proof you belong, and the specific reason it is this school — and let the structure bar catch the padding that a 150-word limit cannot absorb."
+        },
+        {
+          "title": "Mid-limit prompts (250-400 words)",
+          "body": "The 300-word preset is aimed here. This is the range where one scene, one connection and one forward line fit; drafts that spend half their words describing the college's own brochure copy waste exactly the words the rubric pays for."
+        },
+        {
+          "title": "Under 50 words",
+          "body": "Below 50 words the rubric declines to score rather than invent a number. Most colleges would not read a 30-word supplemental as an answer either; treat the refusal as the count doing its job."
+        }
+      ]
+    },
+    {
+      "id": "rule-scan",
+      "title": "The hard-rule scan on a fit essay",
+      "body": "The rule scan runs over every draft: the worn openings, the generic claims and the summary morals, flagged where they appear with the first sentence checked explicitly. On a supplemental, generic language costs double — a claim that could describe any applicant at any school is precisely the opposite of the fit evidence the prompt asked for.",
+      "items": [
+        {
+          "title": "Brochure prose",
+          "body": "Sentences praising the school's world-class faculty, vibrant community or rich traditions are flagged as generic claims. The reader wrote the brochure; quoting it back proves nothing. The fix is always to get specific: the named course, the named lab, the named tradition you will actually use."
+        },
+        {
+          "title": "Cliché openings",
+          "body": "Ever since I was a child and its cousins appear in supplementals too, usually where the writer had no scene to open with. The flag is the cue to open on your evidence instead — the moment you first used the thing their program is known for."
+        },
+        {
+          "title": "Stated fit without proof",
+          "body": "I am confident I would thrive in your community asserts what a sentence about the intramural league you captained for two years would prove. The scan marks assertion patterns; the story bar prices the difference."
+        },
+        {
+          "title": "Two fixes, prioritised",
+          "body": "The report ends with the two highest-value repairs for this draft — on supplementals that is usually one swap of brochure prose for a named specific, and one rebuilt opening. Those two edits routinely lift a fit essay more than any rewrite of the middle."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "Grade a supplemental in under a minute",
+      "body": "No account, nothing uploaded, nothing stored. The scoring runs entirely in your browser on the text you paste.",
+      "items": [
+        {
+          "title": "Paste one draft",
+          "body": "Paste the supplemental draft into the box. Grade one prompt at a time — each supplemental is scored as its own answer, which is how admissions readers meet them."
+        },
+        {
+          "title": "Keep the type on Supplemental",
+          "body": "The type menu is preset to Supplemental essay on this page, checking against 300 words. Switch it if you are grading a Common App draft, a UC PIQ, a transfer essay, an opening hook or a topic note."
+        },
+        {
+          "title": "Score and read prompt fit first",
+          "body": "Press Score my draft. On this page, read the prompt-fit bar before the total: fit is the supplemental's own first gate, and a low fit bar with a strong total means the essay is well written but aimed at no school in particular."
+        },
+        {
+          "title": "Fix, re-score, next prompt",
+          "body": "Apply the two fixes, score again, and move to the next prompt on your list. Deterministic scoring keeps before-and-after comparisons honest across the whole set."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The worked example, read as a fit draft",
+      "body": "The loaded example is a robotics-club personal statement, scored here under the supplemental rubric. It shows the failure mode this page exists to catch: a well-formed draft that never once addresses a school. The reflection bar catches the announced lessons, the scan marks the generic claims — hardworking, dedication, problem solving — and prompt fit drops because nothing in the draft could not be sent to any college unchanged. That is the shape of a supplemental written as a second personal statement instead of an answer to a school's question. Paste your Why Us draft over it and see whether your prompt-fit bar clears the gap."
+    },
+    {
+      "id": "supplemental-mistakes",
+      "title": "The mistakes supplementals make most",
+      "body": "Each item names the bar it usually drags down. Check the list before rewriting anything structural — most supplemental losses are two sentences away from fixed.",
+      "items": [
+        {
+          "title": "The name-swapped essay",
+          "body": "A Why Us draft that works at five colleges works at none of them. Prompt fit pays only for evidence aimed at this school: the named program, the named professor's research area, the named student group you intend to join."
+        },
+        {
+          "title": "Rehearsing their website",
+          "body": "Retelling the college's own description of itself adds no evidence and reads as padding. Spend the words on what you bring to the thing you named."
+        },
+        {
+          "title": "Answering the wrong prompt by accident",
+          "body": "Schools stack six or more supplementals, and drafts migrate between prompts. Reread the question after scoring: a community essay that argues a major choice loses prompt fit no matter how well it is written."
+        },
+        {
+          "title": "No forward line",
+          "body": "A fit essay that ends on the past leaves its strongest claim unstated. Close on what you will do at the school — one sentence, concrete — and the reflection and structure bars both stop losing points at the close."
+        },
+        {
+          "title": "Restating the main essay",
+          "body": "If the supplemental repeats your personal statement's story, the reader learns nothing new. The story bar rewards the draft that shows a different facet; pick the experience you have not told yet."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free score, paid depth",
+      "body": "The score on this page is free and complete as a score: /100 total, five bars, the word verdict, the rule flags and the two priority fixes, no sign-up. Depth is paid with one-time credit packs — never a subscription. The Starter Pack is $9.9 for 5 credits; the Application Pack is $19.9 for 20 credits, which is sized for a main essay plus the supplemental set most colleges require. A standard full pass — sentence-level highlights, actionable rewrite direction, the cliché and AI-flavor risk scan, and a v1-to-v2 score comparison — costs 1 credit per draft; the Elite Second Opinion deep pass costs 3. Because most students write more supplementals than main essays, the packs are priced for volume: one credit grades one supplemental as fully as it grades a main essay."
+    },
+    {
+      "id": "what-it-wont-do",
+      "title": "What this grader will not do",
+      "body": "It does not write, rewrite or ghostwrite supplementals — the terms forbid it and the essay must be yours. It does not bypass AI detection, and it does not rank your admission odds: the score measures craft and fit evidence against a rubric, not a college's decision. It is rule-based and deterministic, so it grades the words on the page; an unconventional answer can score below a conventional one. The number exists to point your next revision at the lowest bar — nothing more, and honestly, nothing less."
+    },
+    {
+      "id": "why-us-checklist",
+      "title": "The why-us checklist, dimension by dimension",
+      "body": "\"Why us\" supplementals live and die on named evidence. Before you grade your draft, check it against this short list — each line maps to one bar of the rubric, so a miss tells you in advance which bar will drop:",
+      "items": [
+        {
+          "title": "Two named offerings, minimum",
+          "body": "Courses, labs, institutes, a capstone, a co-op, a departmental research line — the prompt-fit bar wants offerings that exist only at this school, not ones you could paste into any why-us essay and keep."
+        },
+        {
+          "title": "A use-plan, not a wish",
+          "body": "Not \"I hope to take advantage of the honors college\" but which seminar you would take first and what question it feeds. The specificity bar reads a concrete plan as seriousness; it reads hope as filler."
+        },
+        {
+          "title": "One link backward",
+          "body": "The strongest fit essays connect an offering to something you already did: the robotics league you mentored in meets this school's outreach program, the campus paper you edited meets its newsroom. The reflection bar rewards that bridge more than any compliment to the school."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Supplemental questions, answered",
+      "body": "Short answers to what this page gets asked most. The grader is at the top of the page whenever you want to grade a draft.",
+      "items": [
+        {
+          "title": "My college's limit is not 300. Does that break the score?",
+          "body": "No. The 300-word preset drives the verdict line only; the rubric scoring is independent of the limit. Read the count against your prompt's own number and edit to it."
+        },
+        {
+          "title": "Can I reuse one supplemental across colleges?",
+          "body": "You can reuse the bones, but the grader will show you why readers notice: the prompt-fit bar drops wherever the evidence is not aimed at a named program. Rename and re-aim per school, then re-score."
+        },
+        {
+          "title": "How is this different from the main essay grader?",
+          "body": "Same engine, different emphasis: here the prompt-fit bar — fit evidence — is the gate to read first, and the preset limit is 300 rather than 650. The craft bars work identically."
+        },
+        {
+          "title": "Is the score free with no account?",
+          "body": "Yes. Total, bars, verdict, flags and the two fixes render on this page. Paid credits add sentence-level notes, rewrite direction, the risk scan and v1-to-v2 comparisons."
+        },
+        {
+          "title": "Does anything I paste leave my browser?",
+          "body": "No. There is no network call in the scoring path, no storage and no account binding. Close the tab and the draft is gone."
+        },
+        {
+          "title": "What is a good supplemental score?",
+          "body": "The bands are 90+, 80-89, 70-79 and below 70. Submitted supplementals usually sit in the 80s, with prompt fit as the bar to protect — a dropped fit bar is the most common supplemental regression."
+        },
+        {
+          "title": "Will the grader write the essay for me?",
+          "body": "No. Ghostwriting is prohibited in the terms of use; the grader scores and diagnoses, and the writing stays yours."
+        },
+        {
+          "title": "Why does the same draft score differently across types?",
+          "body": "It does not change craft scoring arbitrarily — the type changes the preset word limit and how the prompt-fit bar is applied. That is why the type menu sits beside the draft box."
+        }
+      ]
+    }
+  ]
+}

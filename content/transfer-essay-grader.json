@@ -1,0 +1,193 @@
+{
+  "title": "Transfer Essay Grader — Free Score & Fix List",
+  "description": "Score your transfer essay free: rubric ratings for the reason you are moving, cliché flags and the two fixes that lift your score most. No sign-up.",
+  "h1": "Transfer Essay Grader",
+  "heroText": "Paste your transfer application essay, choose the Transfer type, and this transfer essay grader scores it out of 100 against a published admissions rubric: opening hook, story and specificity, reflection and insight, prompt fit, and structure and clarity. You get the 650-word-limit verdict and the two fixes that lift your score most — free, instant, and without an account.",
+  "updatedAt": "2027-01-02",
+  "sections": [
+    {
+      "id": "how-transfer-grading-works",
+      "title": "How this transfer essay grader reads your draft",
+      "body": "A transfer personal statement is a different document from the essay you wrote as a high-school senior. Admissions readers at the school you are trying to join are asking one question: [why this transfer](/transfer-essay-grader/) makes sense — academically, specifically, and now. The engine behind this page scores the same five dimensions it scores everywhere on the site, weighted for what a transfer reader actually checks, and returns a total out of 100 with the two highest-impact fixes on the same screen.",
+      "items": [
+        {
+          "title": "It measures, it does not guess",
+          "body": "Every bar is computed from your text: sentence positions, concrete-noun density, repeated generalities, tense and time markers. The same draft always earns the same score."
+        },
+        {
+          "title": "It knows the transfer genre",
+          "body": "Transfer readers expect a stated reason for the move, evidence you have used your current campus, and a concrete picture of yourself at the new one. Weak on those, and the rubric says so."
+        },
+        {
+          "title": "It names your two biggest fixes",
+          "body": "You get the total and the five bars free, plus the two changes that move your score most — the same fix list a paid review starts from."
+        }
+      ]
+    },
+    {
+      "id": "word-limit",
+      "title": "The 650-word limit for transfer applicants",
+      "body": "The Common App transfer personal statement carries the same **650-word limit** as the first-year essay, and transfer readers enforce it. The grader counts your words exactly as admissions does and prints one of three verdicts: within the limit, close to it, or over it with the number to cut. A draft that argues its way to 700 words reads as a first-year essay with extra paragraphs; the discipline of the limit is part of the test."
+    },
+    {
+      "id": "rubric-weights",
+      "title": "How the rubric weights shift for a transfer draft",
+      "body": "The five dimensions are the same across the site; the weights are not. A transfer statement is judged as an argument about your own academic direction, so prompt fit — the stated reason and the named destination — carries more weight than it does on a first-year Common App essay, and the opening hook carries slightly less: transfer readers arrive ready to be persuaded and will forgive a plain first line if paragraph two delivers the reason. Story and specificity still reward concrete evidence, but the evidence that counts postdates high school — courses, labs, jobs, and offices you actually used on your current campus. Reflection and insight measure what they measure everywhere, what you learned and where it points, with one transfer-specific test: the insight has to point forward, at the school you are joining, not only backward at the year that went wrong."
+    },
+    {
+      "id": "what-readers-look-for",
+      "title": "What transfer readers actually look for",
+      "body": "Transfer admission is closer to a hiring decision than to a first-year read. The committee has your college transcript, so your essay's job is not to prove you can do college work — it is to explain the move. Across public and private transfer pools, the same four elements separate accepted statements from waitlisted ones:",
+      "items": [
+        {
+          "title": "A specific reason for leaving",
+          "body": "Not \"my current school is not a good fit\" but the moment you sat in a 300-seat lecture and realized the major you declared exists only as a branch of another department at the school you want."
+        },
+        {
+          "title": "Evidence you used your current campus",
+          "body": "Clubs you joined, research you assisted with, a professor whose office hours you actually attended. Transfer readers worry the applicant will treat their campus the same way."
+        },
+        {
+          "title": "A concrete picture at the new school",
+          "body": "Name the program, the lab, the course sequence, the co-op. \"Your strong engineering program\" scores like a brochure; \"the two-semester senior capstone paired with the manufacturing co-op\" scores like a plan."
+        },
+        {
+          "title": "Direction, not escape",
+          "body": "The strongest transfer statements run toward something — a degree path, a career target, a research area — rather than away from a bad year. The reflection bar measures exactly this balance."
+        }
+      ]
+    },
+    {
+      "id": "transfer-outline",
+      "title": "A transfer essay outline that scores well",
+      "body": "You do not need a dramatic story to score well; you need a clean argument inside the word limit. The drafts that earn the highest totals on this grader follow the same five-beat shape, and each beat lands on a bar you can watch move when you re-grade:",
+      "items": [
+        {
+          "title": "Beat 1 — the moment, about 75–100 words",
+          "body": "Open inside one concrete scene that shows the gap between what you came to study and what your current campus can give you. No throat-clearing, no dictionary definition: the hook bar measures your first two sentences."
+        },
+        {
+          "title": "Beat 2 — the reason, about 125 words",
+          "body": "Name the academic reason for the move: the major, the course sequence, the concentration your current school cannot offer. This is the evidence the prompt-fit bar weighs most."
+        },
+        {
+          "title": "Beat 3 — what you used, about 150 words",
+          "body": "Show that you invested where you are: the research assistantship, the tutoring job, the professor's office hours you kept. The specificity bar reads this as proof you will invest again."
+        },
+        {
+          "title": "Beat 4 — the destination, about 150 words",
+          "body": "Name the program, lab, capstone, or co-op at the new school and what you will do inside it. Generic praise of \"your school\" is the single most common point loss in transfer drafts."
+        },
+        {
+          "title": "Beat 5 — the direction, about 100–125 words",
+          "body": "Close on where this leads: the degree, the career, the question you intend to spend four years on. Forward-looking reflection is what the reflection bar rewards most."
+        }
+      ]
+    },
+    {
+      "id": "transfer-window",
+      "title": "The transfer window you are writing inside",
+      "body": "Most four-year schools open transfer applications between **February and May** for fall enrollment, with a second wave in October and November for spring. That calendar shapes how you should use this page: run your first draft through the grader in January, fix the two named issues, and re-grade the revision before the earliest deadline on your list. Each pass takes minutes, so a February–March window comfortably fits three graded revisions — and the paid review, if you want line-by-line notes, still lands weeks before any deadline."
+    },
+    {
+      "id": "community-college",
+      "title": "Writing the essay as a community-college transfer",
+      "body": "Community-college applicants often write the strongest transfer statements, because the reason for the move is built into the path: a two-year plan to finish at a four-year school is itself the direction transfer readers want to see stated plainly. The risks run differently, though. Drafts from community-college applicants lose points most often for generic course lists — \"completed my requirements\" where named courses and a named intended major would score — for describing the destination school in brochure language rather than naming its programs, and for treating the essay as a recap of the transfer-admission checklist instead of an argument about a direction. Use the same engine the same way: grade the draft at the Transfer setting, read which bar sits lowest, and put the named detail that bar is asking for into the sentence it flags."
+    },
+    {
+      "id": "rough-semester",
+      "title": "Explaining a rough semester without excuses",
+      "body": "Many transfer statements have to acknowledge a semester that went badly. The rubric does not penalize mentioning it; it penalizes two framings. The first is the excuse paragraph — a hundred words on the illness, the family situation, or the professor — which spends your word limit on the past and drops the structure bar because the argument stalls mid-essay. The second is the grievance frame, blame aimed at your current school, which the cliché and reflection scans flag because readers treat it as a preview of how you will one day describe them. The framing that scores is one sentence of fact, then the pivot: what the semester taught you about how you work, and what concretely changed. That single pivot moves both the reflection bar and the top item on your fix list."
+    },
+    {
+      "id": "common-problems",
+      "title": "The transfer essay problems this grader flags most",
+      "body": "Grading transfer drafts all season produces a short list of repeat offenders. The rule scans behind the rubric check every one of them on your draft:",
+      "items": [
+        {
+          "title": "Bashing the current school",
+          "body": "Two sentences of grievance cost more than a paragraph of praise earns. The cliché and reflection scans flag contempt because readers read it as a preview of how you will talk about them."
+        },
+        {
+          "title": "Recycling your senior-year essay",
+          "body": "The story that got you into your current college is about a seventeen-year-old. The reflection scan measures whether your evidence — specific classes, jobs, internships — postdates high school."
+        },
+        {
+          "title": "Vague academic direction",
+          "body": "\"Explore my interests\" is the most common phrase in flagged transfer drafts. The prompt-fit bar rewards a named major, a named course, a named outcome."
+        },
+        {
+          "title": "Ignoring why-this-school",
+          "body": "Transfer readers grant the move; they audit the destination. If the new campus appears only as \"your school,\" the specificity bar drops and the fix list tells you what to name."
+        },
+        {
+          "title": "Throat-clearing openers",
+          "body": "\"Ever since I was a child\" and dictionary definitions score worst on the hook bar on every essay type, and transfer drafts are no exception."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked transfer example, pre-loaded",
+      "body": "The tool above opens with a worked example already typed and already scored at the Transfer setting, so you can see a real verdict before you paste anything: a 58/100 draft from a student leaving a large state school for a biomechanics program, with the hook bar dragging the total down and the fix list naming the cut. Press **Load the revised example** and the repaired version scores in the high seventies — same facts, same applicant, sharper opening, named program. Your own draft replaces the example the moment you type or paste."
+    },
+    {
+      "id": "international-transfer",
+      "title": "Transferring from outside the US",
+      "body": "International applicants write the same transfer statement under a few extra constraints, and the rubric treats the constraints the same way it treats everything else: as facts the draft must carry, not as handicaps. Three adjustments are worth making before you grade:",
+      "items": [
+        {
+          "title": "Translate the context, not the words",
+          "body": "A reader in the US cannot weigh a national exam score, a university ranking system, or a course title from your home system on sight. One clause of plain translation — what the exam covers, what the course actually taught — turns an opaque credential into evidence the specificity bar can score."
+        },
+        {
+          "title": "Give the reason a first-year shape",
+          "body": "The strongest international transfer statements still follow the argument form: the moment, the reason, what you used, the destination, the direction. If your reason is structural — a major your home university does not offer, a research field it cannot fund — say so plainly; structural reasons score as well as personal ones when they are named."
+        },
+        {
+          "title": "Watch the language tell",
+          "body": "Drafts translated from another language often score low on structure because the connective tissue — the sentences that say therefore and by contrast — drops out in translation. The fix-list notes flag those seams; restoring them usually raises the structure bar before any idea in the draft changes."
+        }
+      ]
+    },
+    {
+      "id": "transfer-faq",
+      "title": "Transfer essay questions, answered",
+      "body": "The questions transfer applicants ask this grader most, with answers that match exactly how the engine scores:",
+      "items": [
+        {
+          "title": "Is the transfer essay the same as the personal statement?",
+          "body": "On the Common App it is: transfer applicants write the personal statement, and some schools add their own transfer-specific prompts on top. Grade the Common App statement here at the Transfer setting; grade a school's own shorter prompt at the Supplemental setting."
+        },
+        {
+          "title": "Can I reuse my Common App essay from senior year?",
+          "body": "Rarely without heavy revision. Grade your old draft here at the Transfer setting: if the reflection scan shows your evidence ends at high school, the reader will see the same thing."
+        },
+        {
+          "title": "Do transfer essays need a different word limit?",
+          "body": "The Common App transfer statement is 650 words. Some schools add short supplements with their own limits — grade those drafts at the Supplemental setting for the tighter rubric."
+        },
+        {
+          "title": "Can I mention financial reasons for transferring?",
+          "body": "Yes, briefly and concretely: a cost that lets you finish, a work schedule the new program supports. One or two sentences tied to your direction score fine; a paragraph centered on money drops prompt fit."
+        },
+        {
+          "title": "Should I mention my grades or an upward trend?",
+          "body": "The transcript carries grades; the essay carries reasons. Mention a trend only when it explains the move — \"calculus II changed what I wanted to study\" — and the reflection bar rewards the link."
+        },
+        {
+          "title": "How many revisions is enough?",
+          "body": "Three graded passes is the honest minimum: one to get the verdict, one after the two named fixes, one to confirm the bars held while you cut words."
+        },
+        {
+          "title": "Does the grader check that the program I named exists?",
+          "body": "No. It checks whether your draft names a concrete program rather than praising the school generically; verifying the program, course, or professor is named correctly remains your fact-check before you submit."
+        },
+        {
+          "title": "What does a paid review add for a transfer essay?",
+          "body": "Line-by-line highlights, rewrite directions for each flagged sentence, cliché and AI-flavor scans, and a before/after score comparison — the free grader's fix list, applied sentence by sentence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "College Essay Topic Rater — Test Your Topic Idea Free",
+  "description": "Test a college essay topic idea free: score out of 100 on specificity, stakes and reflection space, with cliché overlap flagged. Know before you draft. No sign-up.",
+  "updatedAt": "2027-01-01",
+  "h1": "College Essay Topic Rater",
+  "heroText": "Test your college essay topic idea before you spend a weekend drafting it: a free score out of 100 on specificity, stakes and reflection space, with cliché overlap flagged and one direction to strengthen the idea. No sign-up, nothing to install.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-topic-rating-works",
+      "title": "How this college essay topic rater scores an idea",
+      "body": "Most essay time is lost before drafting starts, on topics that were never going to work: topics thousands of other applicants are writing the same week, topics too big for 650 words, topics with nothing left to reflect on. This topic rater measures the idea itself, the way the [full essay grader](/) later measures the draft: does the topic force specific nouns, does something genuinely depend on it, and is there room for you to work out what it meant. Paste a short description of the idea — a sentence or a paragraph — and the engine scores it against the same published standard every time, so you can compare two candidate topics on numbers instead of vibes.",
+      "items": []
+    },
+    {
+      "id": "three-topic-scores",
+      "title": "The three scores a topic gets",
+      "body": "The total breaks into three sub-scores, and reading them together tells you whether to keep the topic, sharpen it, or drop it. The same three appear in the hook rater's opening analysis — because a topic and its opening succeed for the same underlying reasons — but here they are applied to the idea before any drafting happens.",
+      "items": [
+        {
+          "title": "Specificity — can this topic force concrete detail?",
+          "body": "A strong topic cannot be written without particular nouns. My summer at the clinic can be written in generalities; the afternoon the vaccine cooler failed can only be written in specifics. This sub-score measures whether your idea, as described, drags a writer toward scenes and facts or leaves them free to float on summary. Topics that score low here usually need one narrowing question: which single day, object or moment is the essay actually about?"
+        },
+        {
+          "title": "Stakes — does anything depend on it?",
+          "body": "The rater looks for evidence that the topic contains a decision, a failure, a conflict or an unresolved question. A topic where everything went well and you learned a lot gives a reader nothing to lean forward for. Stakes do not require catastrophe: choosing between two obligations, being wrong about something you cared about, or building something that would not work all carry stakes. Low scores here are fixed by finding the friction inside the topic, not by inventing drama."
+        },
+        {
+          "title": "Reflection space — is there a lesson you can earn?",
+          "body": "A topic must leave room for you to work out what it meant, on the page, in your own words. Topics that are pure accomplishment (the science fair win) or pure circumstance (moving day) often score low here because the essay ends where the event ends. High-scoring topics contain a question you genuinely did not know the answer to at the start — which is also what the full grader's reflection bar looks for in a finished draft."
+        }
+      ]
+    },
+    {
+      "id": "overused-topics",
+      "title": "The overused topics this rater flags",
+      "body": "The cliché overlap scan checks your idea against the short list of topics admissions readers say they see every single cycle. None of these topics is banned, and students win admission with some of them every year — but each one arrives with a handicap: the reader has a fully formed expectation before your first line, and only an unusually specific treatment breaks it. The flag tells you the overlap exists so you can decide deliberately, not discover it in March.",
+      "items": [
+        {
+          "title": "The grandparent or elder-mentor essay",
+          "body": "A beloved grandparent's life, illness or wisdom — usually the applicant's most-written topic nationwide. It works only when the essay is demonstrably about a change in you that the relationship caused, told through specific shared moments, and even then the reader starts braced for sentiment. If you keep the topic, lead with the smallest scene, not the summary of who they were."
+        },
+        {
+          "title": "The sports season arc",
+          "body": "Injury, benching, comeback, lesson learned — the arc readers can recite before reading it. The interesting versions are almost never about the sport: they are about the statistics spreadsheet, the teammate conflict, the season you spent injured watching. Narrow past the scoreboard or choose a different topic."
+        },
+        {
+          "title": "The service trip or mission trip",
+          "body": "Two weeks somewhere, and what it taught me about gratitude — readers are wary of the savior framing long before your essay opens. If the experience genuinely shaped your direction, write the specific encounter that changed your mind and what you did differently afterward, and keep the reflection about you rather than about the place."
+        },
+        {
+          "title": "The single-game, single-performance highlight",
+          "body": "The winning goal, the perfect audition, the competition first place. Pure victory topics struggle on stakes (nothing unresolved) and on reflection space (the lesson is already decided). The rater will usually point you at the failure or the decision inside that same story, which is where its sub-scores recover."
+        },
+        {
+          "title": "The pandemic-era adaptation essay",
+          "body": "Zoom school, lost seasons, learning resilience at home — universally shared, which is exactly the problem: your reader lived it too, in nearly the same form. It can work if a genuinely unusual specific sits at the center, but the overlap scan flags it so the choice is yours and deliberate."
+        }
+      ]
+    },
+    {
+      "id": "overlap-is-not-fatal",
+      "title": "An overlap flag is a warning, not a verdict",
+      "body": "The rater distinguishes between a topic that is common and a treatment that is generic, because only the second one fails. Two drafts about the same grandparent can score thirty points apart: the generic one summarizes her life and its lessons; the specific one starts in her kitchen on one Tuesday with a task that would not cooperate. When you get an overlap flag, read your three sub-scores before abandoning the idea. Strong specificity and stakes mean you may have the unusual version of a common topic — and the flag is then a reminder to keep the treatment narrow, not a reason to start over. Weak sub-scores alongside the flag are the combination that warrants a different topic entirely.",
+      "items": []
+    },
+    {
+      "id": "topic-fit-by-type",
+      "title": "The same topic grades differently by essay type",
+      "body": "A topic's reflection space and stakes matter differently at 650 words than at 350 or 300, and the type menu lets you score the idea against the application that will actually receive it. Switch the type before you decide, because a topic that scrapes by at one length can fail at another.",
+      "items": [
+        {
+          "title": "Common App — one topic carries the whole application",
+          "body": "At 650 words against one of seven prompts, the topic needs depth: enough story for the reader to watch you think, and enough reflection room to end somewhere you did not start. Vague or highlight-reel topics that might survive a shorter format usually score poorly here, which is why the [Common App essay grader](/common-app-essay-grader/) weights story and reflection most heavily once a draft exists."
+        },
+        {
+          "title": "UC PIQ — four topics, each answering one question",
+          "body": "You are writing four 350-word answers from eight prompts, so no single topic has to do everything — but each one must directly answer its prompt. Score your idea against the [UC PIQ grader](/uc-piq-grader/) standard: the prompt-fit expectation is strict, and a beautiful topic that half-answers the question loses points on both pages."
+        },
+        {
+          "title": "Supplemental and transfer — the topic must serve the school's question",
+          "body": "Why-us, community and activity prompts constrain the topic from the other direction: the school chose the subject. Here the rater rewards topics showing researched specifics about the school or honest accounting of your record. The [supplemental essay grader](/supplemental-essay-grader/) and [transfer essay grader](/transfer-essay-grader/) carry those standards into full-draft scoring."
+        }
+      ]
+    },
+    {
+      "id": "test-two-topics",
+      "title": "A five-minute routine for choosing between two topics",
+      "body": "The rater is most useful as a head-to-head instrument, and this routine takes about five minutes per topic. It works because it forces the same narrowing questions the sub-scores measure — you are rehearsing the draft before writing it.",
+      "items": [
+        {
+          "title": "Write each idea as one concrete sentence",
+          "body": "Not I want to write about my internship but The Tuesday the archive's flood damage reached the map case I had catalogued. If you cannot write the concrete sentence, the topic is still too vague to score — which is itself a finding. Vague sentences score low on specificity because the engine can only measure what is there."
+        },
+        {
+          "title": "Score both, then read the lowest sub-score of each",
+          "body": "Paste idea A, note its three sub-scores, then idea B. Compare the weakest bar of each rather than the totals: a topic with a high ceiling but a zero on stakes is harder to fix than one with an evenly mediocre profile, because stakes are usually found, not added. Choose the topic whose weakest bar you know how to strengthen."
+        },
+        {
+          "title": "Narrow the winner once and re-score",
+          "body": "Take the winner and cut its scope once — from the summer to the week, from the project to the night it broke. Re-score. In most head-to-heads the narrowed version out-scores the original on all three bars, which tells you the essay's real subject before you have written a paragraph of it."
+        },
+        {
+          "title": "Draft the winner's opening only, and switch pages",
+          "body": "Write the first three sentences of the winning topic, then paste them into the [hook rater](/college-essay-hook-rater/) to confirm the idea survives contact with an actual opening. If the hook score is low, the topic may still be right — the treatment needs work — but you now know that before the weekend, not after it."
+        }
+      ]
+    },
+    {
+      "id": "topic-inventory",
+      "title": "Where strong topic ideas actually come from",
+      "body": "Applicants who score well on the uniqueness bar rarely invent from a blank page; they inventory first. Run the four prompts below against your own last two years, in writing, before you commit a topic — the ideas that survive this inventory are the ones specific enough to score well on all three bars:",
+      "items": [
+        {
+          "title": "Changes you caused",
+          "body": "Not \"I joined the debate team\" but the semester you rebuilt the team's case files and what changed in how you argue as a result. Initiative you can describe in one concrete scene almost always beats a membership you can only list."
+        },
+        {
+          "title": "Problems that kept bugging you",
+          "body": "The bus route that ate two hours a day, the family recipe nobody wrote down before the move, the friend group that dissolved over one group chat. Small persistent irritations carry surprisingly real reflection once you ask why they mattered to you."
+        },
+        {
+          "title": "Skills with receipts",
+          "body": "The spreadsheet tool your chemistry teacher actually uses, the translation shifts you covered at a clinic, the bikes you repaired for neighbors. A named skill plus evidence of use scores high on both uniqueness and development at once."
+        },
+        {
+          "title": "Quiet contradictions",
+          "body": "You coach little league and privately resent competition; you are the family's tech support and its worst at texting back. Tension inside one person is the raw material the development bar rewards most, and it is nearly impossible to fake."
+        }
+      ]
+    },
+    {
+      "id": "topic-faq",
+      "title": "Topic rater questions students actually ask",
+      "body": "The questions this page gets most, answered short. Pricing and credit mechanics for the paid depth review live on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "Should I avoid every flagged topic?",
+          "body": "No — avoid every generic treatment. The flag exists because readers arrive with expectations, and the risk is yours to take knowingly. Plenty of admitted essays sit on this list; they win through specificity the flag warns you to maintain. If your sub-scores are strong, keep the topic and keep the treatment narrow."
+        },
+        {
+          "title": "My topic is genuinely unusual. Why did it score mid-range?",
+          "body": "Unusual is not the same as specific, stakes-carrying or reflective. A rare experience described vaguely scores lower than a common experience told through one precise day, because the engine measures what your description forces a writer to include. Try the narrowing routine above; unusual topics usually gain the most from it."
+        },
+        {
+          "title": "Does the topic rater use AI, and who sees my idea?",
+          "body": "The topic score is computed in your browser by a published rubric — no AI, no upload, nothing leaves the page, and there is no account. The paid depth review uses AI only after you spend a credit, under the [privacy policy](/privacy/): essays are never sold or used for model training. We provide coaching and feedback only — we never write your essay for you."
+        },
+        {
+          "title": "Can I test a topic I have already drafted?",
+          "body": "Yes, and it is a useful cross-check: score the topic here, then run the existing draft through the [home grader](/). If the topic scores high but the draft scores low, the idea is fine and the execution needs work — which is exactly the draft's two-fix list. If the topic itself scores low, revision time is better spent re-narrowing the subject than polishing sentences."
+        }
+      ]
+    }
+  ]
+}

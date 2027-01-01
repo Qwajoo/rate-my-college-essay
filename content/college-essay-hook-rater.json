@@ -1,0 +1,169 @@
+{
+  "title": "College Essay Hook Rater — Rate Your Opening Lines Free",
+  "description": "Paste just your opening lines and get a free hook score out of 100: specificity, stakes and cliché risk rated, with one direction to strengthen it. No sign-up.",
+  "updatedAt": "2027-01-01",
+  "h1": "College Essay Hook Rater",
+  "heroText": "Paste just the opening lines of your college essay and get a free hook score out of 100 in seconds — specificity, stakes and cliché risk rated separately, plus one direction that would strengthen the opening most. No sign-up, nothing to install.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-hook-rating-works",
+      "title": "How this college essay hook rater scores an opening",
+      "body": "Admissions readers give every essay a few seconds before deciding how they feel about the rest of it. This hook rater measures what those seconds see: whether the opening line is built from something concrete, whether a reader can tell what is at stake, and whether the phrasing sounds like an essay that has been written ten thousand times before. The [essay grader](/) scores the whole draft; this page narrows the lens to the first lines, because that is where most drafts lose their reader and where the cheapest revision lives. Every point comes from measurements of the text you paste — the same opening always produces the same score, so a rewrite moves the number only because the words moved.",
+      "items": []
+    },
+    {
+      "id": "three-sub-scores",
+      "title": "The three things the hook score measures",
+      "body": "The total breaks into three sub-scores so you can see which one is holding the opening back, rather than being told only that the hook is weak. Each sub-score has a fixed standard, published here, and the same standard applies whether your opening is destined for a Common App personal statement or a two-hundred-word supplemental answer.",
+      "items": [
+        {
+          "title": "Specificity — the concrete-detail test",
+          "body": "A strong opening is anchored in particular nouns: the 6:47 a.m. alarm, the cracked shoulder joint, the hospital waiting room's third chair from the left. This sub-score measures how much of your opening is built from things a reader could photograph, versus announcements of theme such as passion for helping others or a journey of self-discovery. Openings that begin inside a scene score higher than openings that summarize one."
+        },
+        {
+          "title": "Stakes — why this moment mattered",
+          "body": "Specific detail without stakes is a photograph with no caption tension. This sub-score looks for evidence that something depends on the moment you describe: a decision about to be made, a failure about to be discovered, a question the writer cannot yet answer. It does not require drama — stakes can be quiet — but it does require that the reader sense the writer had something to lose or to work out."
+        },
+        {
+          "title": "Cliché risk — how familiar the phrasing is",
+          "body": "Some openers are so common that readers finish them from memory: dictionary definitions, quotations from famous people, since I was a child, a summary of the essay's lesson delivered before any story begins. This sub-score scans your first lines against a published list of those patterns and reports every match. One flag is recoverable; three mean the reader has stopped reading before your story starts."
+        }
+      ]
+    },
+    {
+      "id": "cliche-openers",
+      "title": "The openers this hook rater flags",
+      "body": "The cliché list is not a secret algorithm — it is the same short list of patterns that admissions officers and writing coaches name in public advice, published here so you can check your draft against it before you paste anything. Each pattern below has survived because it is easy to write, not because it works. If your opening matches one, the fix is almost never a rewrite of the whole essay: it is moving the real story, which is usually already in paragraph two, up to the front.",
+      "items": [
+        {
+          "title": "The dictionary or quotation opening",
+          "body": "Per Webster's dictionary, resilience means — followed by a definition the reader did not need. The same risk attaches to opening with a famous quotation, because the quotation carries the interest and your essay has not yet earned any. If a quotation is genuinely the engine of your story, keep it in the body; never lend the opening line to someone else."
+        },
+        {
+          "title": "The since-I-was-a-child opening",
+          "body": "Ever since I was a child, I have loved — compresses years into a claim no reader can verify or picture. The pattern is so common that many readers skim past it automatically. The concrete moment behind that lifelong love — the afternoon it started — is nearly always a stronger opening than the lifetime summary of it."
+        },
+        {
+          "title": "The lesson-first opening",
+          "body": "That summer taught me the true meaning of hard work states the conclusion before the story exists, so the reader now knows how the essay ends and has no reason to continue. Deliver the lesson where you earned it — at the end, after the scene — and open instead on the scene itself."
+        },
+        {
+          "title": "The grand-summary opening",
+          "body": "Throughout my four years of high school I have grown as a student, a leader and a person reads like a résumé paragraph wearing a narrative costume. It is also the opening most likely to be identical to thousands of others. Pick the single moment that changed something and start there."
+        },
+        {
+          "title": "The trauma-led opening",
+          "body": "Opening on the most painful moment you have lived is not automatically strong: if the pain arrives before any of your own agency appears, the reader learns your hardest fact first and your essay has nowhere to go but summary. Hard experiences belong in college essays — the rater simply checks whether the opening shows you acting within the difficulty rather than only suffering it."
+        }
+      ]
+    },
+    {
+      "id": "strong-opening-patterns",
+      "title": "What a strong opening actually does",
+      "body": "The rater's standard is positive as well as negative: it rewards openings that do four things in the first three sentences. None of them requires literary talent, and each one can be checked by eye in your own draft before you ever paste it in.",
+      "items": [
+        {
+          "title": "It starts inside a moment, not around one",
+          "body": "The reader is standing somewhere specific within the first sentence — a garage, a kitchen, a bus stop at 6 a.m. — rather than being told about a period of time from above. Place and clock time are the cheapest specificity there is, and the strongest openings spend both immediately."
+        },
+        {
+          "title": "It gives the reader exactly one image to hold",
+          "body": "Three images in one opening compete with each other; one image done precisely lodges. The rater's specificity sub-score rewards a single concrete noun developed in place over a parade of abstractions, because that is what a tired reader at 11 p.m. can actually carry forward into the rest of the essay."
+        },
+        {
+          "title": "It hints that something is unresolved",
+          "body": "The strongest openings quietly promise a problem: the wire harness pulled loose, the application sitting unsent, the answer that would not come. That promise is stakes in miniature, and it is why the stakes sub-score can be earned in a quiet sentence — no explosion required, only an unfinished thing."
+        },
+        {
+          "title": "It refuses to clear its throat",
+          "body": "Many openings spend their first sentence announcing the essay: In this essay I will discuss, or My college essay begins with a moment that changed my life. The reader knows what kind of document this is. Cutting the announcement and starting on the story is the single highest-yield edit most openings can make, and the rater's cliché sub-score reports it directly."
+        }
+      ]
+    },
+    {
+      "id": "openings-by-essay-type",
+      "title": "Hook expectations differ by essay type",
+      "body": "An opening carries different weight in different applications, and this page's standard adjusts for that in the guidance it gives rather than pretending one rule fits all. The full grading standards live on the [essay-type pages](/common-app-essay-grader/); the hook-specific expectations are summarized below.",
+      "items": [
+        {
+          "title": "Common App personal statement — the hook earns the whole essay",
+          "body": "With 650 words and one essay sent to most of your list, the opening has to make a reader who has already read forty essays today want to read a forty-first. The hook is doing its maximum work here, which is why the [Common App essay grader](/common-app-essay-grader/) applies the same three sub-scores to the whole draft and treats a weak opening as the most expensive single fault a draft can have."
+        },
+        {
+          "title": "UC PIQ — a fast, plain opening",
+          "body": "In 350 words answering one of eight direct questions, a long scene-setting opening can spend a third of your budget before you answer anything. The strongest UC openings are often one or two concrete sentences that both answer the prompt and start the story. See the [UC PIQ grader](/uc-piq-grader/) for the 350-word and four-question standards."
+        },
+        {
+          "title": "Supplemental and transfer essays — the hook buys credibility",
+          "body": "Why-us and transfer essays are read skeptically, because readers are looking for boilerplate. A specific opening detail — the lab bench you worked at, the course number you looked up — proves you researched or lived what follows before the body makes its case. The [supplemental essay grader](/supplemental-essay-grader/) and the [transfer essay grader](/transfer-essay-grader/) weight that proof in their prompt-fit bar."
+        }
+      ]
+    },
+    {
+      "id": "fix-a-weak-hook",
+      "title": "Four fixes that raise a hook score",
+      "body": "When the score comes back low, the useful response is structural, not decorative. These are the four edits that move the sub-scores most, in the order most drafts need them — and each one keeps every fact of your story while changing only where the reader enters it.",
+      "items": [
+        {
+          "title": "Delete your first paragraph and re-read",
+          "body": "In a large share of flagged drafts the real opening is hiding in paragraph two, behind a paragraph of warm-up. Delete the first paragraph, read what is now the opening, and score again. If the score rises, the warm-up was the problem. You can always paste key sentences from the deleted paragraph back in later, further down, where they work as background."
+        },
+        {
+          "title": "Lead with the smallest true detail you have",
+          "body": "Replace your widest claim with your narrowest fact: not leadership, but the roster spreadsheet I rebuilt at 1 a.m.; not a passion for medicine, but the blood pressure cuff that would not fit the child's arm. The narrower fact is harder to write and impossible to fake, which is exactly why readers believe it."
+        },
+        {
+          "title": "Name what was unresolved",
+          "body": "Add or surface one sentence that tells the reader what was at stake in the moment — what you stood to lose, get wrong, or had to decide. This usually raises the stakes sub-score more than any other single edit, and it costs one sentence of your word limit, not a paragraph."
+        },
+        {
+          "title": "Test the opening against the cliché list by hand",
+          "body": "Read your first three sentences against the flagged patterns above. Every pattern you match is a specific edit: cut the definition, move the quotation, replace the since-I-was-a-child summary with its founding scene. Then paste the rewritten opening here again — the score should show precisely which sub-scores moved and which still need work."
+        }
+      ]
+    },
+    {
+      "id": "score-bands",
+      "title": "What a hook score means, band by band",
+      "body": "Because the hook engine is deterministic, its number means the same thing every time you grade the same opening. Read your score against these bands, and remember the hook is one of five bars: a strong opening cannot rescue a draft whose reflection or prompt-fit bar sits low, but a weak opening can hide a draft that deserves the read.",
+      "items": [
+        {
+          "title": "8–10 — earns the read",
+          "body": "A specific scene, question, or tension inside the first two sentences makes a tired admissions reader want the next line. Drafts in this band almost always name a person, a place, or a stake before the paragraph ends."
+        },
+        {
+          "title": "5–7 — serviceable",
+          "body": "The opening is competent but generic: it states a theme instead of showing a moment, or it opens with a conclusion the reader has not yet earned. One revision — replacing the thesis-like first sentence with the scene it summarizes — typically moves this bar two full points."
+        },
+        {
+          "title": "2–4 — flagged",
+          "body": "A scan matched a known cliché opener, a dictionary definition, or a first paragraph that spends more than sixty words before anything happens. The fix list names exactly which pattern matched, so the revision targets the flagged sentence rather than the whole draft."
+        }
+      ]
+    },
+    {
+      "id": "hook-faq",
+      "title": "Hook rater questions students actually ask",
+      "body": "Short answers to the questions this page gets most, kept here so you do not have to leave the tool to get them. The pricing and credit mechanics behind the paid depth review are on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "Can I rate just an opening, without the rest of the essay?",
+          "body": "Yes — that is what this page is for. Paste your first three to six sentences. The rater asks for a minimum of five words and applies no word limit, because openings are judged on quality, not length. Switching the type menu lets the same opening be judged against Common App, UC PIQ, supplemental or transfer expectations."
+        },
+        {
+          "title": "Is a high hook score enough on its own?",
+          "body": "No. A great opening with a thin story behind it still scores poorly on the full [home grader](/), because the other bars — story, reflection, prompt fit, structure — measure the essay after the hook. Treat this page as the fastest diagnostic for the part of the draft readers abandon first, and run the whole draft through the full grader before you submit."
+        },
+        {
+          "title": "Does the rater use AI, and who sees my draft?",
+          "body": "The hook score is computed in your browser by a published rubric — no AI, no upload, nothing leaves the page. The paid depth review does use AI, runs only after you spend a credit, and is covered by the [privacy policy](/privacy/): essays are never sold and never used to train models. We provide coaching and feedback only — we never write or rewrite your essay for you."
+        },
+        {
+          "title": "Is this really free with no account?",
+          "body": "Yes. The hook score, the sub-scores, the cliché flags and the two fixes all run in your browser with no sign-up, no card and no limit on how many drafts or revisions you check. Credits are only needed for the paid sentence-by-sentence depth review."
+        }
+      ]
+    }
+  ]
+}

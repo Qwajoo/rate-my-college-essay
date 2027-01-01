@@ -1,0 +1,202 @@
+{
+  "title": "UC PIQ Grader — Free 350-Word Check & Score, No Sign-Up",
+  "description": "Grade your UC Personal Insight Questions against the official 350-word, answer-4-of-8 format. A free score out of 100, dimension ratings and the fixes that matter most.",
+  "updatedAt": "2027-01-01",
+  "h1": "UC PIQ Grader",
+  "heroText": "Paste any of your University of California personal insight answers and get an instant /100 score against the five-part admissions rubric, a 350-word limit verdict and the two fixes that would lift your number most. It runs in your browser: no sign-up, no upload, no waiting.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-scoring-works",
+      "title": "How this UC PIQ grader reads a 350-word answer",
+      "body": "The University of California asks every applicant to answer four of its eight personal insight questions, at up to 350 words each — and with no recommendation letters and no single main essay, the four answers carry the whole human file. This UC PIQ grader scores each answer on arrival: the same five dimensions the rubric applies everywhere, re-weighted in emphasis for a short-answer format, because 350 words punish a slow opening far harder than 650 do. Every point comes from measurements of your text alone, and the same answer always produces the same score.",
+      "items": [
+        {
+          "title": "Opening hook — up to 15 points",
+          "body": "In a 350-word answer the reader meets your subject in the first line or not at all. The bar rewards openings that land in a specific moment or claim, and flags the announcing openers — ever since I was a child, I have always been passionate about — that a short answer has no room to recover from."
+        },
+        {
+          "title": "Story — up to 25 points",
+          "body": "One answer, one story. The bar measures how much of your 350 words are anchored in particular people, places and actions rather than summary. A single scene told with specifics beats a semester of activities compressed into a list, and the story bar is built to show that difference in points."
+        },
+        {
+          "title": "Reflection — up to 25 points",
+          "body": "UC readers grade the mind behind the answer. This bar looks for the sentences where you work out what the experience meant and what it changed in how you act — and discounts the stated morals (this taught me the value of hard work) that occupy word count without earning it."
+        },
+        {
+          "title": "Prompt fit — up to 20 points",
+          "body": "Each of the eight questions asks something specific: leadership, creativity, a challenge, a passion, an opportunity, and so on. The bar rewards an answer whose content plainly serves the question it sits under. A strong story aimed at the wrong question loses points here — which is a cheap fix compared with a weak story aimed at the right one."
+        },
+        {
+          "title": "Structure — up to 15 points",
+          "body": "At this length, structure is economy: one movement per paragraph, nothing abandoned, a close that moves forward rather than summarises. The bar also reads repetition, which short answers slip into when the writer restates the same insight in two ways to fill the limit."
+        }
+      ]
+    },
+    {
+      "id": "piq-format",
+      "title": "The 350-word format, and what it changes",
+      "body": "Four answers chosen from eight questions, 350 words each, sent to every UC campus you apply to — no appeals, no second versions. The grader enforces the format the way the application does: the word count updates as you edit, the verdict names your exact overflow, and answers under 50 words are refused a score rather than guessed at.",
+      "items": [
+        {
+          "title": "Every word is a bigger fraction",
+          "body": "At 650 words a weak paragraph is a local loss; at 350 it is a tenth of the answer. The rubric weights its bars with that in mind, and the two priority fixes at the end of the report usually name one paragraph — not a structural rewrite — because at this length that is what moves the number."
+        },
+        {
+          "title": "No room for a slow start",
+          "body": "The application gives you the full 350 words on screen, but readers give you a few seconds. An answer that spends its first 60 words on preamble scores lower on hook than one that opens inside the moment; the flag for a cliché first sentence exists precisely because preamble is the most common PIQ failure."
+        },
+        {
+          "title": "Four answers, one voice",
+          "body": "The grader scores each answer separately, but read them together yourself: four answers that all open on childhood, or all close on the same lesson, read as one thin file. Vary the openings across your four before you submit."
+        }
+      ]
+    },
+    {
+      "id": "rule-scan",
+      "title": "The hard-rule scan, tuned for PIQs",
+      "body": "Alongside the rubric, the grader runs its rule scan over your answer: the worn openings, the generic claims and the summary morals that cost credibility in any admissions context, flagged where they appear — with the first sentence checked explicitly, because in a 350-word answer a borrowed opening costs more than anywhere else.",
+      "items": [
+        {
+          "title": "Cliché openings",
+          "body": "Ever since I was a child, from a young age, sparked my interest, changed my life forever — the scan matches these and their cousins in place. In PIQs they tend to arrive as the first clause of the first sentence, burning the answer's scarcest resource: the opening line."
+        },
+        {
+          "title": "Generic claims",
+          "body": "Passionate, hardworking, leadership skills, making a difference — the scan flags them wherever they stand, because they describe every applicant and therefore no one. In a short answer each one is affordable only if the next sentence pays for it with a scene."
+        },
+        {
+          "title": "Stated lessons",
+          "body": "This experience shows that I am a hardworking person is the signature PIQ tell: the lesson pasted over the story. The scan marks it, and the reflection bar prices the difference between a stated moral and a worked-through one."
+        },
+        {
+          "title": "Two fixes, prioritised",
+          "body": "The report closes with the two highest-value repairs for your answer: usually the opening line to rebuild and the paragraph where summary should become scene. At 350 words those two edits are routinely worth more than everything else combined."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "Grade a PIQ in under a minute",
+      "body": "No account, no upload, nothing leaves the page. The scoring runs in your browser against the text you paste.",
+      "items": [
+        {
+          "title": "Paste one answer",
+          "body": "Paste a single PIQ into the draft box. Grade your four answers one at a time — the rubric reads one answer's internal economy, not the set."
+        },
+        {
+          "title": "Switch the type to UC PIQ",
+          "body": "The type menu above the box is preset to UC PIQ on this page, with the 350-word limit. Switch it if you came here to grade a Common App draft, a supplemental or a transfer essay instead."
+        },
+        {
+          "title": "Score and read the bars",
+          "body": "Press Score my draft. You get the /100 total, the five bars, the word-limit verdict, the rule flags and the two priority fixes on the same screen."
+        },
+        {
+          "title": "Repeat for all four",
+          "body": "Grade each of your four chosen questions, fix the lowest bars first, and re-score. Deterministic scoring means the movement you see between versions is the movement in the writing."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, scored against the 350-word rubric",
+      "body": "The example loaded in the grader is a Common App-length robotics draft, scored here against the PIQ format so you can see what the shorter limit does to the same writing: the cliché opener flagged in sentence one, the generic claims marked, and the reflection bar depressed because the lessons are announced rather than worked through. That is the point of showing it on this page — a draft that only reports does this to its own score at any length, and the 350-word format simply makes the damage arrive sooner. Paste a real answer of yours over the example, score it, and compare the shape of the two reports."
+    },
+    {
+      "id": "piq-mistakes",
+      "title": "The mistakes UC PIQs make most",
+      "body": "Short answers fail in shorter ways. If a score disappoints, check these before rewriting the whole answer — each item names the bar it usually drags down.",
+      "items": [
+        {
+          "title": "Spending the opening on context",
+          "body": "Two sentences of scene-setting before anything happens is a third of the answer spent not answering. Open inside the moment; the context you cut was usually inferable."
+        },
+        {
+          "title": "Answering the question you wish they asked",
+          "body": "Prompt fit is 20 points. An answer about creativity filed under leadership reads as evasive to a reader who asked about leading; aim the story at the question on the page."
+        },
+        {
+          "title": "Compressing the résumé",
+          "body": "Eight activities in 350 words is a list, and lists score like lists. One activity with a problem, an action and an outcome outperforms a survey every time the rubric is applied."
+        },
+        {
+          "title": "Repeating the prompt's language back",
+          "body": "Restating describe how you demonstrated leadership in your own words wastes words and adds no evidence. The structure bar reads it as filler; cut it and spend the words on the scene."
+        },
+        {
+          "title": "Ending on the moral",
+          "body": "A last line that restates the lesson surrenders the close. End on the forward line — what you do now because of it — and the reflection bar stops paying for a summary it already discounted."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free score, paid depth",
+      "body": "The PIQ score on this page is free and complete as a score: the /100 total, the five bars, the 350-word verdict, the rule flags and the two priority fixes, no sign-up. Depth is paid in one-time credit packs — never a subscription. The Starter Pack is $9.9 for 5 credits; the Application Pack is $19.9 for 20 credits, sized for a main essay plus the four PIQs and supplementals. A standard full pass — sentence-level highlights, actionable rewrite direction, a cliché and AI-flavor risk scan, and a v1-to-v2 score comparison — costs 1 credit per draft; the Elite Second Opinion deep pass costs 3. One credit grades one PIQ as thoroughly as it grades a main essay, so a pack covers a full UC set several times over."
+    },
+    {
+      "id": "what-it-wont-do",
+      "title": "What this grader will not do",
+      "body": "It does not write, rewrite or ghostwrite PIQs — the terms forbid it, and a UC file written by anyone but you fails the purpose. It does not bypass AI detection and does not predict admission: the score measures craft against the rubric, not your chances at a campus. It is rule-based and deterministic, so it grades what is on the page; an unconventional answer that breaks the rubric brilliantly can score below a tidy one. Use the number to aim revision at your lowest bar, and treat everything above 80 as evidence the answer is doing its job."
+    },
+    {
+      "id": "piq-pairing",
+      "title": "How your four PIQs work together",
+      "body": "The University of California reads your four answers as a set, so the strongest application treats the questions as a portfolio rather than four isolated essays. Each answer keeps its own 350-word limit and its own rubric read on this grader, but one extra portfolio pass before you submit catches what single-answer grading cannot:",
+      "items": [
+        {
+          "title": "Spread the dimensions",
+          "body": "If two answers both showcase leadership, one of them is redundant. Swap one for a question that shows creativity, talent, or academic drive so the set of four covers more of you than any single answer could."
+        },
+        {
+          "title": "Vary the scenes",
+          "body": "Four answers set in classrooms read flat by the third one. Let one happen on a job site, one at home, one online at midnight — the specificity bar rewards places the reader has not already read five times that day."
+        },
+        {
+          "title": "Check the through-line",
+          "body": "Read your four answers in order and ask what a reader believes about you at the end. If the set adds up to a direction — a question you keep circling, a skill you keep using — that coherence lifts every answer's reflection read without touching a word."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "PIQ questions, answered",
+      "body": "The questions this page gets most, answered short. The grader is at the top of the page whenever you are ready.",
+      "items": [
+        {
+          "title": "Which of the eight questions should I answer?",
+          "body": "The four that give you four different true stories — not variations of one. Grade each draft here before committing; the prompt-fit bar will tell you when a story is aimed at the wrong question."
+        },
+        {
+          "title": "Is 350 words a limit or a target?",
+          "body": "A limit. The University's guidance says up to 350; answers in the 280-340 range with every paragraph earning its place routinely outscore padded ones. The verdict beside the score keeps the count honest as you edit."
+        },
+        {
+          "title": "Does the grader know all eight questions?",
+          "body": "It reads prompt fit generically — whether the answer serves the kind of question it sits under. You pick the questions in the application; use the bar to confirm your drafts match their questions."
+        },
+        {
+          "title": "Can I grade a Common App essay on this page?",
+          "body": "Yes, by switching the type menu — the engine is the same and the limit changes to 650. But the Common App draft has its own page; this one is tuned to the short-answer format."
+        },
+        {
+          "title": "Is my answer stored or sent anywhere?",
+          "body": "No. The scoring is in-browser and stateless: nothing is transmitted, nothing is stored, and closing the tab discards everything."
+        },
+        {
+          "title": "What score should I submit with?",
+          "body": "Aim for the 80s on all four before submission — consistency across the set reads better than one 90 flanked by two 70s. The bands are 90+, 80-89, 70-79 and below 70."
+        },
+        {
+          "title": "Will you write my PIQ for me?",
+          "body": "No. Ghostwriting is prohibited by the site's terms; the grader scores, flags and prioritises repairs, and the writing remains yours."
+        },
+        {
+          "title": "Why did the score change when I only cut words?",
+          "body": "Because at 350 words every paragraph is a large share of the answer. Cutting a summary paragraph can raise structure and reflection at once; the bars show which movement your edit caused."
+        }
+      ]
+    }
+  ]
+}

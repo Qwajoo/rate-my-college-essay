@@ -1,0 +1,188 @@
+{
+  "title": "Common App Essay Grader — Free Score & 650-Word Check",
+  "description": "Score your Common App personal statement free: rubric ratings, cliché flags and a 650-word-limit check, with the two fixes that lift your score most. No sign-up.",
+  "updatedAt": "2027-01-01",
+  "h1": "Common App Essay Grader",
+  "heroText": "Paste your Common App personal statement and get an instant /100 score against a five-part admissions rubric, a 650-word limit verdict and the two fixes that would move your number most. Everything runs in your browser: no sign-up, no upload, no waiting.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-scoring-works",
+      "title": "How this common app essay grader scores your draft",
+      "body": "The common app essay grader reads the draft you paste and measures it against the same five dimensions an admissions reader applies to a personal statement: does the opening earn the next line, is there a specific story underneath, does the writer reflect on what the experience meant, does the draft genuinely answer its prompt, and does it hold together from first line to last. Every point comes from measurements of your text alone. The same draft always produces the same score, so when you revise, the number moves only because the writing did.",
+      "items": [
+        {
+          "title": "Opening hook — up to 15 points",
+          "body": "The first lines decide whether a reader leans in or skims. This bar rewards an opening built from a concrete moment — a place, an action, a line a real person said — and penalises openers that announce a theme instead of showing one. Drafts that begin with a summary of passion or growth score lower here than drafts that begin inside a scene."
+        },
+        {
+          "title": "Story — up to 25 points",
+          "body": "A personal statement carries one story told with specifics. This bar measures how much of the draft is anchored in particular nouns and moments: the robotics room, the frayed wiring, the sixth-place finish. Summaries such as we learned a lot, and lists of activities mentioned in passing, dilute the story; a single thread followed from problem to outcome strengthens it."
+        },
+        {
+          "title": "Reflection — up to 25 points",
+          "body": "Admissions readers are not admitting a story, they are admitting a mind. This bar looks for sentences where the writer works out what the experience meant — how a judgement changed, what the writer does differently now because of it. It also discounts formulaic morals, the this taught me the true meaning of teamwork pattern, which states a lesson without earning it."
+        },
+        {
+          "title": "Prompt fit — up to 20 points",
+          "body": "The Common App offers seven prompts, and this bar rewards a draft whose subject plainly answers the question its prompt asks. A robotics essay can fit the problem-solving prompt or the identity prompt, but the draft has to commit to one in its own words — a draft that would sort-of fit two prompts usually fits neither sharply, and the bar shows it."
+        },
+        {
+          "title": "Structure — up to 15 points",
+          "body": "This bar reads paragraph discipline: does the draft open and close on the same subject, does each paragraph carry one movement, is anything repeated or abandoned midway. It also weighs the close — a draft that ends on a summary of lessons scores lower than one that ends by moving forward, because the last line is the position a reader remembers."
+        }
+      ]
+    },
+    {
+      "id": "word-limit-check",
+      "title": "The 650-word limit check",
+      "body": "A Common App personal statement gets the 650-word limit, and the grader counts your draft the same way the application does: whitespace-separated words. The verdict sits beside the score, so you always know whether you are inside the limit, over by exactly how many, or too thin for the rubric to read at all.",
+      "items": [
+        {
+          "title": "Over 650 words",
+          "body": "The application truncates a personal statement at 650 words, which means an over-length essay is read incomplete — mid-sentence, with your ending missing. The grader names the exact overflow so you can cut with intent instead of by feel, and the count updates on every edit."
+        },
+        {
+          "title": "Too short to score",
+          "body": "A draft under 50 words is too thin for the rubric and the grader says so rather than inventing a number. Between 50 and roughly 450 words a draft scores, but the story and reflection bars tend to run low — there is simply no room in that span to develop either one."
+        },
+        {
+          "title": "Writing to the ceiling",
+          "body": "Padding to exactly 650 words reads as padding. Strong drafts most often land between 550 and 620, with every paragraph earning its place. Use the count as a budget, not a target."
+        }
+      ]
+    },
+    {
+      "id": "rule-scan",
+      "title": "The hard-rule scan: clichés, generic claims, summary morals",
+      "body": "Beyond the rubric, the grader runs a hard-rule scan across the draft: a working list of the worn openings and filler claims that cost credibility with admissions readers. Matches are flagged where they appear, and the flag notes when one sits in the very first sentence — an opener that reads as borrowed costs more than the same phrase buried in paragraph three.",
+      "items": [
+        {
+          "title": "Cliché openings",
+          "body": "Phrases such as ever since I was a child, from a young age, sparked my interest and changed my life forever are matched against the draft wherever they occur. These openings were original once; a reader meeting the fourth one in an afternoon has stopped believing them, and the flag is there so the first sentence never has to be one."
+        },
+        {
+          "title": "Generic claims",
+          "body": "Words like passionate, hardworking, dedication, leadership and making a difference are flagged in place, because they describe every applicant and therefore describe no one. Swapping one for the scene that proves it is usually the single fastest way to lift the story bar."
+        },
+        {
+          "title": "Summary morals",
+          "body": "Sentences that announce a lesson — this experience shows that I am a hardworking person — are marked as telling rather than showing. It is the classic first-draft failure, and it is cheaper to fix early: replace the announcement with the moment that demonstrated it."
+        },
+        {
+          "title": "Two fixes, prioritised",
+          "body": "The grader ends its report with the two highest-value repairs for your draft specifically: the flagged opener to replace, the paragraph to rebuild into a scene, or the overflow to cut. Revision starts from the largest leak, not from the top of the essay."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "Grade your Common App essay in under a minute",
+      "body": "There is no account to create and nothing to install. Scoring runs in your browser, against nothing but the text you paste, and the report renders on the same screen as the draft box.",
+      "items": [
+        {
+          "title": "Paste the draft",
+          "body": "Paste your personal statement into the draft box at the top of this page. The word count updates as you paste or edit, so an overflow is visible before you score."
+        },
+        {
+          "title": "Check the essay type",
+          "body": "The type is preset to Common App personal statement, graded against the 650-word limit. If you are actually grading a UC PIQ, a supplemental essay, a transfer essay or just an opening hook, switch the type menu and the same engine re-targets your draft at that format."
+        },
+        {
+          "title": "Score my draft",
+          "body": "Press Score my draft. The report appears beside the input: the /100 total, the five rubric bars, the word-limit verdict, any rule flags, and the two priority fixes."
+        },
+        {
+          "title": "Revise, re-score, compare",
+          "body": "Edit the draft and score again. Because the engine is deterministic — identical text always earns an identical report — any change in the number is a real change in the writing, which is what makes a before-and-after comparison honest."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, scored on arrival",
+      "body": "The grader ships with a worked example already loaded and scored: a robotics-club draft that opens on Ever since I was a child, reports the whole season as summary, and closes on thank you for reading my essay. It is the shape of a thousand real first drafts — a genuine experience, told entirely in report. The example makes the cost visible: the cliché opener flagged in the first sentence, generic claims like hardworking and dedication marked wherever they appear, and the reflection bar pulled down because the draft announces its lessons instead of working through them. Load your own draft over it, score, and the contrast tells you within a minute whether your opener and your reflection are doing real work or echoing the same summary habit."
+    },
+    {
+      "id": "common-mistakes",
+      "title": "The mistakes this rubric catches most",
+      "body": "Across a season of drafts, a short list of failures accounts for most of the lost points. If your total disappoints, work down this list before rewriting anything else — each item names the bar it usually depresses.",
+      "items": [
+        {
+          "title": "Opening with a thesis",
+          "body": "A personal statement is not a five-paragraph essay. Drafts that announce their theme in sentence one and then illustrate it score lower on hook and story than drafts that start inside one specific moment and let the theme surface."
+        },
+        {
+          "title": "Reporting the résumé",
+          "body": "Listing clubs, awards and duties reads as a transcript in prose. The story bar rewards one thread followed to an outcome, not six activities mentioned in passing — depth beats inventory every time."
+        },
+        {
+          "title": "Lessons without evidence",
+          "body": "I learned the value of teamwork is a claim, not a reflection. The reflection bar pays for the sentence that shows the change: what you did differently the following week because of what happened."
+        },
+        {
+          "title": "Choosing a prompt at random",
+          "body": "Prompt fit is worth up to 20 points. A draft that could sit under two prompts equally comfortably usually answers neither sharply; commit to the prompt whose question your draft actually answers, and let the essay say so in its own words."
+        },
+        {
+          "title": "Padding to the ceiling",
+          "body": "Writing toward 650 words rather than toward the story produces filler paragraphs the structure bar can see. Cut until every paragraph earns its place, then spend what is left on specifics."
+        },
+        {
+          "title": "Ending on a thank-you",
+          "body": "Thank you for reading my essay surrenders the strongest position in the draft. End on the forward line instead — what you will carry from this story into the next four years."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free score, paid depth",
+      "body": "The score on this page is free and complete as a score: the /100 total, all five rubric bars, the 650-word verdict, the rule flags and the two priority fixes, with no sign-up. Depth beyond the score is paid in one-time credit packs — never a subscription, nothing that renews. The Starter Pack is $9.9 for 5 credits; the Application Pack is $19.9 for 20 credits, sized to cover a main essay and supplementals through the season. A standard full pass — sentence-level highlights, actionable rewrite direction, a cliché and AI-flavor risk scan, and a before-and-after score comparison from v1 to v2 — costs 1 credit per draft; the Elite Second Opinion deep pass costs 3. Credits carry across drafts, so what you do not spend on the personal statement keeps working on your supplementals.",
+      "items": []
+    },
+    {
+      "id": "what-it-wont-do",
+      "title": "What this grader will not do",
+      "body": "Honest boundaries, stated once. This is a rubric engine, not a writer: it does not draft, rewrite or ghostwrite essays, which the site's terms forbid outright — and which would defeat the point, since the essay must be your own work in your own voice. It does not bypass AI detectors, and it does not estimate admission chances: the score measures craft against a rubric, not whether a particular admissions office says yes. And because the engine is rule-based and deterministic, it reads only what is on the page — a draft that breaks convention brilliantly can score lower than a tidy conventional one. Treat the number as a revision instrument pointed at your lowest bar, never as a verdict on your writing or on you."
+    },
+    {
+      "id": "faq",
+      "title": "Questions students ask before grading",
+      "body": "Short answers to the questions this page gets most. The tool itself is at the top of the page if you want to skip straight to it.",
+      "items": [
+        {
+          "title": "Is the score really free?",
+          "body": "Yes. The /100 total, the five bars, the word-limit verdict and the two fixes render on this page with no account and no payment. Paid credits buy depth — sentence-level notes, rewrite direction, the risk scan, the v1-to-v2 comparison — never the score itself."
+        },
+        {
+          "title": "Does my essay get uploaded anywhere?",
+          "body": "No. Scoring runs entirely in your browser. The draft never leaves the page, nothing is stored, and you can close the tab and it is gone."
+        },
+        {
+          "title": "Which of the seven prompts should I pick?",
+          "body": "The grader reads prompt fit as whether the draft plainly answers the kind of question its prompt asks. You make the final choice in the application; use the bar to check that your draft commits to one prompt rather than sort-of answering two."
+        },
+        {
+          "title": "Can I grade a UC PIQ or a supplemental here?",
+          "body": "You can — switch the type menu above the draft box and the same rubric re-targets. But each format has its own page tuned to it: the UC PIQ grader for the four 350-word insight answers, the supplemental essay grader for Why Us and similar prompts."
+        },
+        {
+          "title": "How is the word count computed?",
+          "body": "Whitespace-separated words, the way the application counts: hyphenated compounds count as one word, and a slash-separated pair also counts as one. The count updates on every keystroke."
+        },
+        {
+          "title": "What is a good score?",
+          "body": "The bands are 90+, 80-89, 70-79 and below 70. Most first drafts land in the 70s; drafts that get submitted usually sit in the 80s. The band matters less than which bar is lowest — that bar is where the next hour of revision pays most."
+        },
+        {
+          "title": "Will it write or rewrite my essay?",
+          "body": "No, and that is a policy rather than a limitation: the terms of use forbid ghostwriting. The grader scores, diagnoses and prioritises repairs; the writing stays yours."
+        },
+        {
+          "title": "Why does the same draft always score the same?",
+          "body": "By design. The engine contains no generative model and makes no network calls — it measures your text against fixed rubric rules, so identical input always produces an identical report. That determinism is what makes revision measurable."
+        }
+      ]
+    }
+  ]
+}

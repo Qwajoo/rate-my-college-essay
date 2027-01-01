@@ -206,6 +206,174 @@
       "copyContractRef": "copy:f9f09f0c3f83cb7438b344c30d36b9e567ca6c3072afecb52510891c97c5b0fa",
       "verdict": "not_applicable",
       "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/common-app-essay-grader/",
+      "contentKey": "common-app-essay-grader",
+      "title": "Common App Essay Grader — Free Score & 650-Word Check",
+      "description": "Score your Common App personal statement free: rubric ratings, cliché flags and a 650-word-limit check, with the two fixes that lift your score most. No sign-up.",
+      "index": true,
+      "canonical": "/common-app-essay-grader/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/common-app-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/uc-piq-grader/",
+      "contentKey": "uc-piq-grader",
+      "title": "UC PIQ Grader — Free 350-Word Check & Score, No Sign-Up",
+      "description": "Grade your UC Personal Insight Questions against the official 350-word, answer-4-of-8 format. A free score out of 100, dimension ratings and the fixes that matter most.",
+      "index": true,
+      "canonical": "/uc-piq-grader/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/uc-piq-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/supplemental-essay-grader/",
+      "contentKey": "supplemental-essay-grader",
+      "title": "Supplemental Essay Grader — Free Score & Fix List",
+      "description": "Grade any supplemental essay free: score out of 100, prompt-fit rating, cliché flags and your two biggest fixes. No sign-up, no card, instant result.",
+      "index": true,
+      "canonical": "/supplemental-essay-grader/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/supplemental-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/college-essay-hook-rater/",
+      "contentKey": "college-essay-hook-rater",
+      "title": "College Essay Hook Rater — Rate Your Opening Lines Free",
+      "description": "Paste just your opening lines and get a free hook score out of 100: specificity, stakes and cliché risk rated, with one direction to strengthen it. No sign-up.",
+      "index": true,
+      "canonical": "/college-essay-hook-rater/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/college-essay-hook-rater/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/college-essay-topic-rater/",
+      "contentKey": "college-essay-topic-rater",
+      "title": "College Essay Topic Rater — Test Your Topic Idea Free",
+      "description": "Test a college essay topic idea free: score out of 100 on specificity, stakes and reflection space, with cliché overlap flagged. Know before you draft. No sign-up.",
+      "index": true,
+      "canonical": "/college-essay-topic-rater/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/college-essay-topic-rater/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/transfer-essay-grader/",
+      "contentKey": "transfer-essay-grader",
+      "title": "Transfer Essay Grader — Free Score & Fix List",
+      "description": "Score your transfer essay free: rubric ratings for the reason you are moving, cliché flags and the two fixes that lift your score most. No sign-up.",
+      "index": true,
+      "canonical": "/transfer-essay-grader/",
+      "routeArchetype": "tool",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/transfer-essay-grader/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About — Method, Model & Boundaries | Rate My College Essay",
+      "description": "Who we are and how scoring works: a published rubric, a deterministic engine and paid AI reviews, coaching and feedback only — never ghostwriting. For US applicants.",
+      "index": true,
+      "canonical": "/about/",
+      "routeArchetype": "article_guide",
+      "coverageMode": "direct_screen",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
     }
   ],
   "nav": [
@@ -216,6 +384,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
@@ -1342,6 +1514,30 @@
         {
           "label": "College essay grader",
           "href": "/"
+        },
+        {
+          "label": "Common App essay grader",
+          "href": "/common-app-essay-grader/"
+        },
+        {
+          "label": "UC PIQ grader",
+          "href": "/uc-piq-grader/"
+        },
+        {
+          "label": "Supplemental essay grader",
+          "href": "/supplemental-essay-grader/"
+        },
+        {
+          "label": "College essay hook rater",
+          "href": "/college-essay-hook-rater/"
+        },
+        {
+          "label": "College essay topic rater",
+          "href": "/college-essay-topic-rater/"
+        },
+        {
+          "label": "Transfer essay grader",
+          "href": "/transfer-essay-grader/"
         }
       ]
     },
@@ -1380,12 +1576,5 @@
       ]
     }
   ],
-  "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction.",
-  "analyticsTags": {
-    "ga4": "G-HZD7L0SQE5",
-    "plausible": {
-      "src": "https://plausible.shipsolo.io/js/script.js",
-      "domain": "ratemycollegeessay.com"
-    }
-  }
+  "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction."
 }
