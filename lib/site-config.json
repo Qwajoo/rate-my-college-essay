@@ -73,7 +73,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Rate My College Essay — Plans, Credit Packs & Pricing",
-      "description": "Rate My College Essay pricing: the free in-browser grader, Pro at $9 a month with 660 cloud generations, yearly plans, and $4.99 credit packs that never expire.",
+      "description": "College essay grader pricing: score your draft free without signing in. Get line-by-line AI feedback with 5 credits for $9.90 or 20 for $19.90, paid once.",
       "index": true,
       "canonical": "/pricing/",
       "routeArchetype": "pricing",
@@ -178,7 +178,7 @@
       "path": "/refund/",
       "contentKey": "refund",
       "title": "Refund & Cancellation — Rate My College Essay",
-      "description": "Refunds at Rate My College Essay: 14 days to ask, unused credit packs refunded in full, cancellations stop the next renewal. Request through the contact form.",
+      "description": "Refunds at Rate My College Essay: request a full refund for an unused 5-Credit Pack or 20-Credit Pack within 14 days of purchase through the contact form.",
       "index": true,
       "canonical": "/refund/",
       "routeArchetype": "legal",
@@ -462,7 +462,7 @@
                 },
                 {
                   "type": "cards",
-                  "variant": "Free / Pro / Credit pack as three quiet tonal cards with the",
+                  "variant": "Free / 5-Credit Pack / 20-Credit Pack as three quiet tonal cards with the",
                   "source": "free-vs-paid"
                 }
               ]
@@ -1376,6 +1376,8 @@
   "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction.",
   "analyticsTags": {
     "ga4": "G-HZD7L0SQE5",
+    "clarity": "102485ye3mk",
+    "gtm": "GTM-M5KS4MRK",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "ratemycollegeessay.com"

@@ -209,6 +209,11 @@ function ScoreCard({
           {s.downloadReport}
         </button>
         <p className="report-footer">{s.reportFooter}</p>
+        <p className="report-footer" data-feedback-invite>
+          <a href="mailto:hello@ratemycollegeessay.com?subject=Feedback%20on%20the%20essay%20grader">
+            {s.feedbackInvite}
+          </a>
+        </p>
       </div>
     </div>
   );
@@ -277,7 +282,7 @@ export default function EssayGrader({
       window.setTimeout(() => {
         void (async () => {
           try {
-            const run = await capabilityRunners["score-essay"](
+            const run = await capabilityRunners["essay-grader"](
               { "essay-type": typeId, essay: draft },
               { params: {} },
             );
@@ -318,7 +323,7 @@ export default function EssayGrader({
     setDraft(text);
     setTypeId(type);
     try {
-      void capabilityRunners["score-essay"](
+      void capabilityRunners["essay-grader"](
         { "essay-type": type, essay: text },
         { params: {} },
       );
@@ -347,8 +352,8 @@ export default function EssayGrader({
     <section
       id="tool"
       className="ss-tool"
-      data-capability="score-essay"
-      data-operation="score-essay"
+      data-capability="essay-grader"
+      data-operation="essay-grader"
       data-split
       data-state={dataState}
       aria-label={s.toolRegionLabel}
@@ -362,6 +367,7 @@ export default function EssayGrader({
               </label>
               <select
                 id="essay-type"
+                data-tool-input="essay-type"
                 className="control ss-field-control"
                 value={typeId}
                 onChange={(event) => setTypeId(event.target.value as EssayTypeId)}
@@ -387,6 +393,7 @@ export default function EssayGrader({
               </div>
               <textarea
                 id="essay"
+                data-tool-input="essay"
                 ref={areaRef}
                 className="control ss-field-control"
                 value={draft}

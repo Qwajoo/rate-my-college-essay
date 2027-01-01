@@ -1,8 +1,9 @@
 {
   "title": "Rate My College Essay — Privacy Policy",
   "description": "Privacy at Rate My College Essay: free scores never leave your device, cloud drafts go to the site's server only, contact form messages are kept for the owner.",
+  "updatedAt": "2027-01-01",
   "h1": "Privacy Policy",
-  "heroText": "What the site stores, for how long, and how to have it deleted. Free scores never leave your device; paid cloud generations are processed on the site's server and not used to train anything.",
+  "heroText": "What the site stores, for how long, and how to have it deleted. Free scores never leave your device; paid AI critiques are processed on the site's server and not used to train anything.",
   "ctas": [
     {
       "label": "Ask a privacy question",
@@ -21,7 +22,7 @@
           "body": "The essay text is processed in your browser and never uploaded. We have no copy of it, so we cannot lose it or read it."
         },
         {
-          "title": "Cloud generations",
+          "title": "AI critiques",
           "body": "A paid cloud generation sends your draft and prompt to the site's server so a stronger cloud model can score it. Drafts sent this way are processed to produce your result and are not sold, shared or used to train models."
         },
         {

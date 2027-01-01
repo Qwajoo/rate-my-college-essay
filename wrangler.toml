@@ -24,9 +24,6 @@ SHIPSITE_ENVIRONMENT = "production"
 SHIPSITE_PROJECT_ID = "prj_101bed62-719"
 WAFFO_STORE_ID = "STO_3wpZalIP96VO34YkgAtF0O"
 # Test-mode product ids ([vars] stays consistent with preview).
-WAFFO_PRODUCT_PRO = "PROD_30EhMJOEb3feUse4scxvX0"
-WAFFO_PRODUCT_PRO_ANNUAL = "PROD_1g5nYlhB0t5RmDMocCbF5K"
-WAFFO_PRODUCT_PACK = "PROD_2eo27Fyx8XFg0qts4KH6Ie"
 
 [env.preview]
 name = "ratemycollegeessay-com-preview"
@@ -49,9 +46,6 @@ NEXT_PUBLIC_SITE_URL = "https://prj-101bed62-719-rate-my-college.shipsite-previe
 SHIPSITE_ENVIRONMENT = "preview"
 SHIPSITE_PROJECT_ID = "prj_101bed62-719"
 WAFFO_STORE_ID = "STO_3wpZalIP96VO34YkgAtF0O"
-WAFFO_PRODUCT_PRO = "PROD_30EhMJOEb3feUse4scxvX0"
-WAFFO_PRODUCT_PRO_ANNUAL = "PROD_1g5nYlhB0t5RmDMocCbF5K"
-WAFFO_PRODUCT_PACK = "PROD_2eo27Fyx8XFg0qts4KH6Ie"
 
 [[env.preview.d1_databases]]
 binding = "DB"

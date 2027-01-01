@@ -4,7 +4,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-const LINK_RE = /\[([^\]]+)\]\(((?:\/|https?:\/\/)[^)\s]+)\)/g;
+const LINK_RE = /\[([^\]]+)\]\(((?:\/|https?:\/\/)[^)\s]*)\)/g;
 const BOLD_RE = /\*\*([^*]+)\*\*/g;
 
 function renderInline(text: string): ReactNode[] {

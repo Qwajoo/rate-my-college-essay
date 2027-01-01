@@ -210,6 +210,4 @@ p,li{text-wrap:pretty;}
 /* freshness line under the page's last section */
 .freshness{font-size:13px;color:var(--text-quiet);margin:0;}
 
-/* full-bleed bands share the container's inner text edge */
-.closing-inner{padding-inline:20px;}
-.contact-hero .ss-container{padding-inline:20px;}
+/* full-bleed bands use .ss-container's own 20px gutter; no extra padding here */

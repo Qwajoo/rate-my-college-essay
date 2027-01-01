@@ -3,7 +3,7 @@
   "description": "Paste a Common App, UC PIQ, supplemental or transfer essay and get a free score out of 100, five rubric bars and the two fixes that cost you most.",
   "h1": "College Essay Grader",
   "updatedAt": "2026-12-31",
-  "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, credit packs start at $4.99. Start with a [college essay grader](/) score, then re-score the same draft under another type from the same tool's menu.",
+  "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, start with the $9.90 one-time 5-Credit Pack. Start with a [college essay grader](/) score, then re-score the same draft under another type from the same tool's menu.",
   "ctas": [
     {
       "label": "Grade my essay free",
@@ -206,16 +206,16 @@
           "body": "Total, five bars, two fixes, word-limit check, rule scans, export. No sign-up, no daily counter. The free score runs on your device, so it never costs you anything. Free is the whole score — the college essay grader holds no part of the report back for paying users."
         },
         {
-          "title": "Pro: $9 a month",
-          "body": "660 cloud generations a month for sentence-by-sentence comments and AI-tone risk scans across a whole application season. A yearly option costs $90 for the same monthly allowance."
+          "title": "5-Credit Pack · $9.90 once",
+          "body": "Get five full line-by-line AI critiques with revision guidance. Use one credit per standard read, then revise in your own words. We never write your essay for you. No auto-renewal. Credits never expire."
         },
         {
-          "title": "Credit pack: $4.99 once",
-          "body": "160 cloud generations, bought once, never expiring — enough for line-by-line passes on a season's drafts without a subscription. [See what one pack unlocks](/pricing/)."
+          "title": "20-Credit Pack · $19.90 once · Best Value",
+          "body": "For multi-school applicants: get 20 full line-by-line AI critiques across your Common App essay, UC PIQs and supplemental essays. Save credits for later drafts. No auto-renewal. Credits never expire."
         },
         {
           "title": "Which one fits you",
-          "body": "Start with the free college essay grader report on every draft. Want to know why a bar scored as it did? Sentence-level comments answer that; a $4.99 pack covers a season of spot checks."
+          "body": "Start with the free score to find your two biggest issues. For a personal statement, five credits let you check how a new opening changes the read and return after another revision. Choose twenty if you’re also working through school-specific prompts with different word limits."
         }
       ],
       "table": {
@@ -231,7 +231,7 @@
             "cells": [
               "Rate My College Essay",
               "Yes — full score report, no account",
-              "$4.99 one-time pack (160 cloud generations, never expire)",
+              "$9.90 one-time 5-Credit Pack (credits never expire)",
               "2026-12-31"
             ],
             "status": "working",
@@ -346,7 +346,7 @@
     },
     {
       "question": "What's the catch?",
-      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back. The only boundary is depth: the college essay grader keeps its whole score free and charges for the longer analysis passes."
+      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a one-time 5-Credit Pack for $9.90 or 20-Credit Pack for $19.90 adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back. The only boundary is depth: the college essay grader keeps its whole score free and charges for the longer analysis passes."
     }
   ],
   "schema": {
@@ -363,24 +363,24 @@
         "offers": [
           {
             "@type": "Offer",
-            "name": "Pro",
-            "price": "9.00",
+            "name": "Free",
+            "price": "0",
             "priceCurrency": "USD",
-            "description": "660 cloud generations a month"
+            "description": "Get an instant score out of 100, five rubric bars, a word-limit check, a rule scan and two prioritized fixes. No sign-in required."
           },
           {
             "@type": "Offer",
-            "name": "Pro (yearly)",
-            "price": "90.00",
+            "name": "5-Credit Pack",
+            "price": "9.90",
             "priceCurrency": "USD",
-            "description": "660 cloud generations a month, billed yearly"
+            "description": "Get five full line-by-line AI critiques with revision guidance. Use one credit per standard read, then revise in your own words. We never write your essay for you. No auto-renewal. Credits never expire."
           },
           {
             "@type": "Offer",
-            "name": "Credit pack",
-            "price": "4.99",
+            "name": "20-Credit Pack",
+            "price": "19.90",
             "priceCurrency": "USD",
-            "description": "160 cloud generations, one-time purchase, never expire"
+            "description": "For multi-school applicants: get 20 full line-by-line AI critiques across your Common App essay, UC PIQs and supplemental essays. Save credits for later drafts. No auto-renewal. Credits never expire."
           }
         ],
         "publisher": {
@@ -430,7 +430,7 @@
             "name": "What's the catch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
+              "text": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a one-time 5-Credit Pack for $9.90 or 20-Credit Pack for $19.90 adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
             }
           }
         ]

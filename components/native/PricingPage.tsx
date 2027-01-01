@@ -14,37 +14,9 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageCta, PageSection } from "@/lib/content";
 import type { Route, SiteConfig } from "@/lib/site-config";
 
-// content's product names → the pricing contract's tier ids on checkout.
-const TIER_IDS: Record<string, string> = {
-  pro: "pro",
-  "pro-yearly": "pro-annual",
-  "pack-160": "pack",
-};
-
-type PlanKind = "free" | "pro" | "proYearly" | "pack" | "plain";
-
-const PLAN_KIND: Record<string, PlanKind> = {
-  Free: "free",
-  Pro: "pro",
-  "Pro (yearly)": "proYearly",
-  "Credit pack": "pack",
-};
-
-const PRICE_MAIN: Record<PlanKind, string> = {
-  free: "$0",
-  pro: "$9",
-  proYearly: "$90",
-  pack: "$4.99",
-  plain: "",
-};
-
-const PRICE_SUB: Record<PlanKind, string> = {
-  free: "",
-  pro: "/ month",
-  proYearly: "/ year",
-  pack: " once",
-  plain: "",
-};
+const PLAN_KIND: Record<string,string> = {Free:"free", "5-Credit Pack":"pack-5", "20-Credit Pack":"pack-20"};
+const PRICE_MAIN: Record<string,string> = {free:"$0", "pack-5":"$9.90", "pack-20":"$19.90"};
+const PRICE_SUB: Record<string,string> = {"pack-5":" one-time", "pack-20":" one-time"};
 
 function CheckoutLink({
   cta,
@@ -55,11 +27,11 @@ function CheckoutLink({
   tier: string;
   ready: boolean | null;
 }) {
-  if (ready === false) return null;
+  if (ready !== true) return null;
   return (
     <a
       className="ss-primary plan-cta"
-      href={`/api/pay/checkout?plan=${tier}`}
+      href={ready ? `/api/pay/checkout?plan=${tier}` : undefined}
       rel="nofollow"
       data-shipsite-checkout
       data-product={tier}
@@ -83,7 +55,6 @@ export default function PricingPage({
   config: SiteConfig;
 }) {
   const s = uiStringsFor("en");
-  const [billing, setBilling] = useState<"month" | "year">("month");
   const [payReady, setPayReady] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -91,7 +62,7 @@ export default function PricingPage({
     fetch("/api/pay/status")
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (alive) setPayReady(Boolean(data && (data.ready ?? data.keysBound)));
+        if (alive) setPayReady(Boolean(data && data.mode === "test" && data.keysBound === true && data.ready === true));
       })
       .catch(() => {
         if (alive) setPayReady(false);
@@ -137,53 +108,18 @@ export default function PricingPage({
             <div className="ss-container">
               <h2>{plans.title}</h2>
               <RichText text={plans.body} className="section-lead" />
-              <div className="billing-toggle" role="group" aria-label="Billing period">
-                <button
-                  type="button"
-                  className="toggle-btn"
-                  aria-pressed={billing === "month"}
-                  onClick={() => setBilling("month")}
-                >
-                  Monthly
-                </button>
-                <button
-                  type="button"
-                  className="toggle-btn"
-                  aria-pressed={billing === "year"}
-                  onClick={() => setBilling("year")}
-                >
-                  Yearly (save 17%)
-                </button>
-              </div>
               <div className="plan-grid">
                 {plans.items?.map((item) => {
                   const kind = PLAN_KIND[item.title] ?? "plain";
-                  const visible =
-                    kind === "pro" ? billing === "month" : kind === "proYearly" ? billing === "year" : true;
-                  const proCta =
-                    kind === "pro"
-                      ? checkoutCtas["pro"]
-                      : kind === "proYearly"
-                        ? checkoutCtas["pro-yearly"]
-                        : kind === "pack"
-                          ? checkoutCtas["pack-160"]
-                          : undefined;
-                  const tier =
-                    kind === "pro"
-                      ? "pro"
-                      : kind === "proYearly"
-                        ? "pro-annual"
-                        : kind === "pack"
-                          ? "pack"
-                          : "";
+                  const tier = kind;
+                  const packCta = checkoutCtas[tier];
                   return (
                     <article
                       className="plan-card"
                       key={item.title}
-                      data-featured={kind === "pro" ? "true" : undefined}
-                      hidden={!visible}
+                      data-featured={kind === "pack-20" ? "true" : undefined}
                     >
-                      <p className="plan-name">{item.title}</p>
+                      <p className="plan-name">{item.title}{kind === "pack-20" ? " · Best Value" : null}</p>
                       {PRICE_MAIN[kind] ? (
                         <p className="plan-price">
                           {PRICE_MAIN[kind]}
@@ -196,8 +132,8 @@ export default function PricingPage({
                           {freeCta.label}
                         </Link>
                       ) : null}
-                      {proCta && tier ? (
-                        <CheckoutLink cta={proCta} tier={tier} ready={payReady} />
+                      {packCta && tier ? (
+                        <CheckoutLink cta={packCta} tier={tier} ready={payReady} />
                       ) : null}
                     </article>
                   );
@@ -246,7 +182,7 @@ export default function PricingPage({
         ) : null}
 
         {faqSection && faq.length ? (
-          <section className="page-section pricing-faq" id="billing-questions">
+          <section className="page-section pricing-faq" id={faqSection.id}>
             <div className="ss-container">
               <h2>{faqSection.title}</h2>
               <RichText text={faqSection.body} className="section-lead" />
@@ -260,6 +196,21 @@ export default function PricingPage({
               </div>
             </div>
           </section>
+        ) : null}
+        {content.updatedAt ? (
+          <div className="ss-container">
+            <p className="freshness">
+              Last updated:{" "}
+              <time dateTime={content.updatedAt}>
+                {new Date(`${content.updatedAt}T00:00:00Z`).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                  timeZone: "UTC",
+                })}
+              </time>
+            </p>
+          </div>
         ) : null}
       </main>
       <SiteFooter config={config} />
