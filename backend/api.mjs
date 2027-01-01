@@ -103,9 +103,13 @@ async function laneUsage(env, key) {
 // The one atomic grant, keyed by store, mode and provider order. The pay_orders
 // row's status flip pending -> paid is the guard: exactly one caller wins.
 async function grantOrder(env, row) {
+  if (!row.provider_order_id || row.provider_order_id === row.provider_session_id) return false;
   const updated = await env.DB.prepare(
-    "UPDATE pay_orders SET status = 'paid', provider_order_id = COALESCE(?1, provider_order_id), granted_at = ?2, updated_at = ?2 WHERE id = ?3 AND status = 'pending'"
-  ).bind(row.provider_order_id ?? row.provider_session_id ?? null, nowIso(), row.id).run();
+    `UPDATE pay_orders SET status = 'paid', provider_order_id = ?1, granted_at = ?2, updated_at = ?2
+     WHERE id = ?3 AND status = 'pending' AND store_id = ?4 AND mode = ?5
+       AND (provider_order_id IS NULL OR provider_order_id = ?1)
+       AND NOT EXISTS (SELECT 1 FROM pay_orders WHERE store_id = ?4 AND mode = ?5 AND provider_order_id = ?1 AND id <> ?3)`
+  ).bind(row.provider_order_id, nowIso(), row.id, row.store_id, row.mode).run();
   if (!updated.meta.changes) return false;
   await insertEvent(env, "purchase", "/api/pay/webhook", {
     plan: row.plan_id, amount_usd: row.amount_usd,
@@ -135,8 +139,10 @@ function bucketLimited(key, cap = 60) {
 
 // No approved tester identities. Catalog completeness alone is never permission.
 function testerAllowed(env, session, request) {
-  return env.SHIPSITE_ENVIRONMENT === 'preview' && !!session?.user_sub &&
-    new URL(request.url).origin === env.AUTHORIZED_PREVIEW_ORIGIN &&
+  const url = new URL(request.url);
+  return env.SHIPSITE_ENVIRONMENT === 'preview' && env.CHECKOUT_DISABLED !== '1' && !!session?.user_sub &&
+    url.protocol === 'https:' && !/(^|\.)shipsite-preview\.dev$/i.test(url.hostname) &&
+    url.origin === env.AUTHORIZED_PREVIEW_ORIGIN &&
     (env.APPROVED_TESTER_SUBS || '').split(',').includes(session.user_sub);
 }
 
@@ -145,7 +151,13 @@ function payStatus(env, authorized = false) {
   const mode = waffo ? waffo.mode : "setup";
   const catalog = Object.fromEntries(PAID_TIERS.map(t => [t, productIdFor(env,t)]));
   const products = Object.fromEntries(PAID_TIERS.filter((t) => catalog[t]).map((t) => [t, catalog[t]]));
-  return { keysBound: !!waffo, ready: !!(authorized && waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
+  const missing = PAID_TIERS.filter(t => !products[t]);
+  const reason = !waffo ? 'credentials_unavailable'
+    : !env.SHIPSITE_PROJECT_ID || !env.WAFFO_STORE_ID ? 'scope_unconfigured'
+    : missing.length ? 'mapping_unconfigured'
+    : new Set(Object.values(products)).size !== PAID_TIERS.length ? 'ambiguous_mapping'
+    : !authorized || mode !== 'test' ? 'checkout_unavailable' : null;
+  return { keysBound: !!waffo, ready: reason === null, reason, missing, tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
 }
 
 /* ---------- /api/pay/plan ---------- */
@@ -190,15 +202,16 @@ async function payCheckout(request, env) {
   const session = await sessionFromRequest(env, request);
   const authorized = testerAllowed(env, session, request);
   if (!authorized) return json({error:'checkout_unavailable'}, 403);
-  if (!PAID_TIERS.includes(tier)) {
+  if (!PAID_TIERS.includes(tier) || ["interval", "period", "billing_period"].some(key => url.searchParams.getAll(key).some(value => value !== plans.tiers[tier].billing_period))) {
     await insertEvent(env, "checkout_error", url.pathname, { reason: "invalid_plan", ...(isProbe(request) ? { probe: 1 } : {}) }, "", true);
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=error#plans", url.origin).href, 302)
       : json({ error: "unknown_plan", detail: "Choose pack-5 or pack-20." }, 400);
   }
   const waffo = waffoFor(env);
-  const productId = waffo && productIdFor(env, tier);
-  if (!waffo || !productId || !payStatus(env, authorized).ready) {
+  const status = payStatus(env, authorized);
+  const productId = status.products[tier];
+  if (!waffo || waffo.mode !== 'test' || !productId || !status.ready) {
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=unavailable#plans", url.origin).href, 302)
       : json({ error: "waffo_not_connected", detail: "Payments are not connected yet." }, 503);
@@ -289,10 +302,9 @@ async function payReturn(request, env) {
   if (row.status === "refunded") return json({ status: "refunded", order_id: row.id, plan: row.plan_id });
   if (!row.provider_session_id) return json({ status: "pending_verification", order_id: row.id });
   const waffo = waffoFor(env);
-  if (waffo) {
+  if (waffo?.mode === 'test' && testerAllowed(env, session, request) && row.mode === waffo.mode && row.store_id === env.WAFFO_STORE_ID && row.provider_order_id) {
     const paid = await providerOrderPaid(waffo, env, row.provider_session_id);
-    if (paid) {
-      await grantOrder(env, row);
+    if (paid && await grantOrder(env, row)) {
       return json({ status: "active", order_id: row.id, plan: row.plan_id });
     }
   }
@@ -313,16 +325,15 @@ async function payWebhook(request, env) {
     .bind(eventId, String(event.eventType ?? ""), null, nowIso()).run();
   if (!fresh.meta.changes) return json({ received: true });
   const row = event.data?.sessionId
-    ? await env.DB.prepare("SELECT * FROM pay_orders WHERE provider_session_id = ? OR provider_order_id = ? ORDER BY created_at DESC LIMIT 1").bind(event.data.sessionId, event.data.orderId ?? event.data.sessionId).first()
+    ? await env.DB.prepare("SELECT * FROM pay_orders WHERE provider_session_id = ? AND store_id = ? AND mode = ? AND provider_order_id = ?").bind(event.data.sessionId, env.WAFFO_STORE_ID, env.SHIPSITE_ENVIRONMENT === "preview" ? "test" : "live", event.data.orderId ?? null).first()
     : null;
   if (event.eventType === "checkout.completed" && event.data?.status === "completed" && row) {
-    if (row.status === "pending") {
+    if (row.status === "pending" && await grantOrder(env, row)) {
       await insertEvent(env, "checkout_completed", "/api/pay/webhook", {
         plan: row.plan_id, amount_usd: row.amount_usd,
         order_id: await orderDigest(row.provider_session_id ?? row.id), provider: "waffo",
         ...(row.mode === "test" ? { test: true } : {}),
       }, "", true);
-      await grantOrder(env, row);
     }
   } else if (event.eventType === "checkout.expired" && row && row.status === "pending") {
     await env.DB.prepare("UPDATE pay_orders SET status = 'expired', updated_at = ? WHERE id = ? AND status = 'pending'").bind(nowIso(), row.id).run();
