@@ -1,0 +1,14 @@
+{
+  "available": [
+    "/images/entities/rmce-own.svg",
+    "/images/entities/essayace-entry.svg",
+    "/images/entities/river-entry.svg",
+    "/images/entities/ceg-entry.svg",
+    "/images/entities/price.svg",
+    "/images/entities/cloud-generations.svg",
+    "/images/entities/where-it-runs.svg",
+    "/images/entities/sign-up-needed.svg",
+    "/images/entities/credits.svg"
+  ],
+  "missing": []
+}

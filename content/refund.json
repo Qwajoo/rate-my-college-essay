@@ -1,0 +1,54 @@
+{
+  "title": "Refund & Cancellation — Rate My College Essay",
+  "description": "Refunds at Rate My College Essay: 14 days to ask, unused credit packs refunded in full, cancellations stop the next renewal. Request through the contact form.",
+  "h1": "Refund and Cancellation Policy",
+  "heroText": "If a purchase turns out wrong for you, ask within 14 days through the contact form and unused purchases are refunded. This page states exactly when that is.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "refunds",
+      "title": "When you get a refund",
+      "body": "One window covers everything: 14 days from the date of the purchase.",
+      "items": [
+        {
+          "title": "Credit packs",
+          "body": "A $4.99 credit pack is refunded in full within 14 days of purchase if the 160 generations in it are unused. Once generations from the pack have been spent, the pack is no longer refundable."
+        },
+        {
+          "title": "Pro monthly and yearly",
+          "body": "Within 14 days of a payment, a subscription is refunded in full if fewer than 10 cloud generations were used in the period being refunded. After that, cancelling stops the next renewal and your plan stays active to the end of the paid period; the period already used is not refunded."
+        },
+        {
+          "title": "How to ask",
+          "body": "Send the request through the message form on the [contact page](/contact/) with the email used at checkout and the date of the payment. Requests are answered within three business days; approved refunds go back through the original payment method."
+        }
+      ]
+    },
+    {
+      "id": "cancelling",
+      "title": "Cancelling a subscription",
+      "body": "Cancel anytime, and no further charge is made. Cancelling keeps your remaining monthly generations available until the period you paid for ends; they do not roll over into a later period. Credit packs never expire, which is why they suit a writer with a single deadline. The conduct rules in the [terms](/terms/) apply to refunded accounts: a balance spent against them is not refundable. The plans themselves are on [pricing](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund and Cancellation Policy",
+    "url": "https://ratemycollegeessay.com/refund/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rate My College Essay"
+    }
+  }
+}

@@ -1,0 +1,1367 @@
+{
+  "title": "Rate My College Essay",
+  "description": "Shipsite generated site for college essay grader",
+  "brandName": "Rate My College Essay",
+  "domain": "ratemycollegeessay.com",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Rate My College Essay",
+    "description": "",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:82f89f2d650410d4c7f0809831a613b43ee45a94251c76c5fef6da76fa0d3e42",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Rate My College Essay",
+    "description": "Write to Rate My College Essay through the message form: a result that looks wrong, a missing feature, a billing question, or a privacy or deletion request.",
+    "index": true,
+    "canonical": "/contact/",
+    "coverageMode": "inherited_template",
+    "publicExposure": true,
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "representativeScreenId": null,
+    "designIrHash": "0672779be92f6212479b71e5180ec86629b604121cc0b88bb15f1661538c8db0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:f69b0e49592d5ba2be2ac3cb9d69f094dca3dfdbc25cf0c8817610421983dcd7",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Rate My College Essay — Plans, Credit Packs & Pricing",
+    "description": "Rate My College Essay pricing: the free in-browser grader, Pro at $9 a month with 660 cloud generations, yearly plans, and $4.99 credit packs that never expire.",
+    "index": true,
+    "canonical": "/pricing/",
+    "routeArchetype": "pricing",
+    "coverageMode": "direct_screen",
+    "publicExposure": true,
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "representativeScreenId": null,
+    "designIrHash": "d4d378076a4ea5eebd8cf13d57c36a1f565203dca5c28a6b4c9de53d602d8e9d",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:4547d9557bcfec203f6d26882eef0497755bf7fa5b3b4689332814737538e117",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Rate My College Essay — Privacy Policy",
+    "description": "Privacy at Rate My College Essay: free scores never leave your device, cloud drafts go to the site's server only, contact form messages are kept for the owner.",
+    "index": true,
+    "canonical": "/privacy/",
+    "routeArchetype": "legal",
+    "coverageMode": "inherited_template",
+    "publicExposure": true,
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "representativeScreenId": null,
+    "designIrHash": "baae110901995eb275217f26db291329aa84f3242cb36c7116041d4f8ea835c2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d0a2b6cf2539ee5b5b4cc6758f884ec183cd86d65e132ae680a46ac563f241f5",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Rate My College Essay — Terms of Use & Acceptable Use Policy",
+    "description": "Terms of use for Rate My College Essay: coaching-only boundaries, the six acceptable-use prohibitions, and how abuse reports are reviewed and enforced.",
+    "index": true,
+    "canonical": "/terms/",
+    "routeArchetype": "legal",
+    "coverageMode": "inherited_template",
+    "publicExposure": true,
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "representativeScreenId": null,
+    "designIrHash": "953e6b40b37b3411372185fbe7a280e37058dc1b4b9d83989f8f394575e29fb0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:e08144b63be58e44df30ba4bddb62032b641e3b026bd9e99021fa75d78f29e5a",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Rate My College Essay — Cookie Policy",
+    "description": "Cookie policy for Rate My College Essay: essential cookies only, no advertising or cross-site tracking, and how to control cookies in your browser.",
+    "index": true,
+    "canonical": "/cookies/",
+    "routeArchetype": "legal",
+    "coverageMode": "inherited_template",
+    "publicExposure": true,
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "representativeScreenId": null,
+    "designIrHash": "0be10d4911f39c75a8f0af5f9ec8b9d636200ea3f74f974ef14b01b4a33904cf",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ff02dc2f8dd3eff3c568eee4fe468b69f3be3547d1f413bc94cec76d05687da1",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund & Cancellation — Rate My College Essay",
+    "description": "Refunds at Rate My College Essay: 14 days to ask, unused credit packs refunded in full, cancellations stop the next renewal. Request through the contact form.",
+    "index": true,
+    "canonical": "/refund/",
+    "routeArchetype": "legal",
+    "coverageMode": "inherited_template",
+    "publicExposure": true,
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "representativeScreenId": null,
+    "designIrHash": "78e280bdb5c76fbe24306505a77abf744833864f52af978364b5b226a535c571",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f9f09f0c3f83cb7438b344c30d36b9e567ca6c3072afecb52510891c97c5b0fa",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  }
+],
+  "nav": [
+  {
+    "label": "Essay grader",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#edeff6",
+  "surface": "#ffffff",
+  "text": "#101322",
+  "accent": "#2338c9",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "Tool-first: one full-bleed ultramarine stage carries the sin",
+  "navigationModel": "Header: square margin-rule mark and wordmark on the left, th",
+  "heroComposition": "Ultramarine field edge to edge, one compact white H1 line on",
+  "radiusFamily": "One nested family: 14px on the score sheet and cards, 9px on",
+  "buttonGeometry": "Flat solid rectangles, 9px corners, 48px minimum height, sen",
+  "surfaceTreatment": "White sheets sit flat on the ultramarine field and on the pa",
+  "backgroundTexture": "None: flat #2338C9 above the fold on every tool page, flat #",
+  "dataDisplay": "Tabular numerals everywhere figures compare. The total is la",
+  "iconLanguage": "Almost none: one 1.75px red-pen tick for rule flags, one che",
+  "sectionSequence": [
+    "tool-stage-h1-score-sheet-status-line",
+    "how-it-works-prose-left-numbered-steps-right",
+    "rubric-prose-and-five-dimension-cards-with-their-real-points",
+    "worked-example-example-prose-and-the-v1-to-v2-re-score-strip-illustration-beside",
+    "essay-types-one-card-per-type-with-its-limit-and-grader-link",
+    "free-vs-paid-free-pro-credit-pack-cards-beside-the-grader-comparison-table",
+    "limits-two-column-limitation-cards",
+    "faq-collapsed-rows",
+    "closing-one-line-and-one-link-button-back-to-tool",
+    "footer"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the five bars grow from zero to their width when the result",
+    "the red-pen band mark and lowest-bar fill arrive with one sh",
+    "a press answers in 80ms: the button takes its pressed tone a"
+  ],
+  "typeScale": 1.45,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#edeff6",
+    "surface": "#ffffff",
+    "text": "#101322",
+    "accent": "#2338c9",
+    "secondary": "#c8203c",
+    "gradient": {
+      "angle": 195,
+      "from": "#d5d9f1",
+      "to": "#b0b8e9"
+    },
+    "font": "'Karla', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "headingFont": "'Bodoni Moda', Georgia, 'Times New Roman', serif"
+  },
+  "variantDefaults": {
+    "hero": "One compact white H1 line, Bodoni Moda 600 at the title step",
+    "tool": "One white score sheet, 14px corners, 20px padding. Left pane",
+    "input": "White fill, 2px solid #6E7794 edge (4.4:1 on white), 9px cor",
+    "select": "Same fill, edge, corner and height as the input with the nat",
+    "textarea": "The paste box: not shorter than 260px on desktop or 200px on",
+    "primaryButton": "Flat solid #2338C9 fill, white 600 Karla label at 17px, 9px",
+    "primaryButtonNotReady": "Same shape and hue at lowered contrast: #B7BFE3 fill with wh",
+    "scorecard": "The result half of the sheet: total, band word, five rows of",
+    "bars": "8px bars in #2338C9 on an #E7E9F2 track, value printed tabul",
+    "ruleFlags": "A list labelled 'Rule scan' — never 'AI comment' — each row",
+    "cards": "Flat white cards, 14px corners, 20px padding, no top icon, n",
+    "table": "Real bordered tables only where data compares (grader compar"
+  },
+  "aestheticDirection": "bluebook exam desk — one saturated ultramarine field, a whit",
+  "customDialect": {
+    "space": {
+      "related": 0.95,
+      "group": 1,
+      "section": 1.15
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "The red pen doesn't flatter.",
+    "lede": "Paste your draft and get a 100-point rubric score, five weighted bars and the two fixes costing you most — free, in your browser."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "label": "Header: square margin-rule mark and wordmark left, three task links close togeth"
+      },
+      {
+        "type": "row",
+        "variant": "exam field stage: one unbroken ultramarine band edge to edge",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact H1 line in white Bodoni Moda 600, left-aligned o",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "white score sheet: left pane = essay-type select, paste text",
+                "source": "tool",
+                "capability": "essay-grader"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "one quiet line on the field under the sheet: free in your br",
+                "source": "tool",
+                "emphasis": "quiet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "how-it-works",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "section heading and lead paragraph at the reading measure",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "plain numbered steps, numbers at text size in Bodoni, short",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "rubric",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "heading and lead at measure, then the dimension cards below",
+                "source": "rubric"
+              },
+              {
+                "type": "cards",
+                "variant": "five dimension cards: name, points out of the total printed",
+                "source": "rubric"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "worked-example",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "heading and lead, then the ordered example items as calm rea",
+                "source": "worked-example"
+              },
+              {
+                "type": "timeline",
+                "variant": "v1 71 to v2 84 re-score strip drawn in code: two score point",
+                "source": "worked-example"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "the section illustration at column width, flat on the ground",
+                "source": "worked-example"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "essay-types",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "heading and lead at measure",
+                "source": "essay-types"
+              },
+              {
+                "type": "cards",
+                "variant": "one card per essay type with its limit and its grader link;",
+                "source": "essay-types"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "free-vs-paid",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "heading and lead at measure",
+                "source": "free-vs-paid"
+              },
+              {
+                "type": "cards",
+                "variant": "Free / Pro / Credit pack as three quiet tonal cards with the",
+                "source": "free-vs-paid"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "table",
+                "variant": "the grader comparison table as a real bordered table, captio",
+                "source": "free-vs-paid"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "limits",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "heading and lead at measure",
+                "source": "limits"
+              },
+              {
+                "type": "cards",
+                "variant": "two-column grid of plain tonal limitation cards, title bold",
+                "source": "limits"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "source": "faq",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "faq",
+                "variant": "collapsed white rows, 14px corners, sentence-case questions,",
+                "source": "faq"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "the page's one closing: one prose line and one filled ultram",
+        "source": "tool"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "variant": "pricing masthead on the ultramarine field: one-line H1, one-",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 plus one line of outcome and the monthly/annual t",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "plans",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three columns side by side on one desktop screen: Free ($0,",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "comparison",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "one-line lead only; the table follows",
+                  "source": "comparison"
+                },
+                {
+                  "type": "table",
+                  "variant": "real bordered comparison table with a tinted recommended col",
+                  "source": "comparison"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "faq",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "heading and lead only",
+                  "source": "faq"
+                },
+                {
+                  "type": "faq",
+                  "variant": "collapsed rows on billing, cancelling and refunds with a dir",
+                  "source": "faq"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "one closing: the free path, 'Start with the free grader', li",
+          "source": "plans"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "variant": "ultramarine masthead band: one compact H1 and the contact ad",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 plus the address line and what to send in one sen",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "what-to-write",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "what to include in a message, as plain reading text",
+                  "source": "what-to-write"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "scoring-dispute checklist: the draft, the score you expected",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "limits",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "limits"
+                },
+                {
+                  "type": "cards",
+                  "source": "limits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 only, left-aligned on the reading ground",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "data",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure, crisp sentence-case s",
+                  "source": "data"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "cookies-and-control",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure",
+                  "source": "cookies-and-control"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 only",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "aup",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure; the coaching-only bou",
+                  "source": "aup"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "abuse",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure",
+                  "source": "abuse"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 only",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "cookies",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure",
+                  "source": "cookies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "controlling-cookies",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure",
+                  "source": "controlling-cookies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "compact H1 only",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "refunds",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure, the 14-day window set",
+                  "source": "refunds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "source": "cancelling",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "legal document at the reading measure",
+                  "source": "cancelling"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "essay-grader",
+    "title": "College Essay Grader",
+    "jtbd": "Score a pasted application essay against a fixed, type-specific admissions rubric in the visitor's own browser and return a 100-point total, a named band, five weighted dimension bars printed as points out of their maximum, a word-limit ver",
+    "inputs": [
+      {
+        "id": "essay-type",
+        "kind": "select",
+        "label": "Essay type",
+        "required": true,
+        "options": [
+          {
+            "value": "common-app",
+            "label": "Common App personal statement (650 words)"
+          },
+          {
+            "value": "uc-piq",
+            "label": "UC PIQ answer (350 words)"
+          },
+          {
+            "value": "supplemental",
+            "label": "Supplemental essay"
+          },
+          {
+            "value": "transfer",
+            "label": "Transfer essay"
+          },
+          {
+            "value": "hook",
+            "label": "Opening hook only"
+          },
+          {
+            "value": "topic",
+            "label": "Topic or idea only"
+          }
+        ]
+      },
+      {
+        "id": "essay",
+        "kind": "text",
+        "label": "Your draft",
+        "placeholder": "Paste your draft here…",
+        "required": true,
+        "multiline": true
+      }
+    ],
+    "output": {
+      "label": "Rubric score sheet",
+      "description": "A card beside the paste box reading, in this order: the total as 'n/100' with the band name in words under it (90 and above, 80-89, 70-79, below 70); five dimension rows named exactly Opening hook, St"
+    },
+    "acceptance": [
+      {
+        "id": "common-app-draft",
+        "given": {
+          "essay-type": "common-app",
+          "essay": "Ever since I was a child, I have always been passionate about science. In high school I joined the robotics club and we worked hard all season to build a robot. We had many problems but we never gave up. My team learned a lot about teamwork and dedication. I think this experience shows that I am a hardworking person who will bring the same dedication to your college. I also volunteered at the library and helped younger students with homework. These activities taught me responsibility and time management. I am excited to bring my passion and my work ethic to campus next year."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "/100"
+          },
+          {
+            "kind": "contains",
+            "value": "Opening hook"
+          },
+          {
+            "kind": "contains",
+            "value": "Story and specificity"
+          },
+          {
+            "kind": "contains",
+            "value": "Reflection and insight"
+          },
+          {
+            "kind": "contains",
+            "value": "Prompt fit"
+          },
+          {
+            "kind": "contains",
+            "value": "Structure and clarity"
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "uc-piq-answer",
+        "given": {
+          "essay-type": "uc-piq",
+          "essay": "I run the snack table at our community clinic every second Saturday. My job is to make sure the volunteers eat and the lines keep moving. One morning the delivery was late and the morning volunteers left before anything arrived. I learned that a plan is not the same as someone owning a task. Next time I wrote every job on a card and taped it to the table, and the line never stopped. That morning changed how I organize any team I work with, and it is still how I run the clinic every second Saturday of the month."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "/100"
+          },
+          {
+            "kind": "contains",
+            "value": "350"
+          },
+          {
+            "kind": "contains",
+            "value": "Prompt fit"
+          },
+          {
+            "kind": "contains",
+            "value": "Rule scan"
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "over-word-limit",
+        "given": {
+          "essay-type": "uc-piq",
+          "essay": "The first time I stood in front of the whole class I had no idea what I was doing and my hands were shaking so badly that the note cards fell on the floor and everyone laughed. The second time I stood in front of the whole class I had practised every line out loud in the kitchen until my brother could recite it with me and my hands stayed steady on the cards. The third time I stood in front of the whole class the questions I had written at the bottom of the page were the only part I needed and I never looked at the cards at all. The habit of practising out loud started because of the morning the cards hit the floor and the room laughed and I wanted never to feel that again. I still practise out loud every time I have to speak, and I still write questions at the bottom of the page in case the room is quiet and nobody wants to be the first to ask one. My history teacher noticed the questions and asked to keep a copy of them for her next class because she said a speaker who prepares for silence is a speaker who respects the people listening. I told her that the questions were only there because the first time my hands shook and the cards fell on the floor and everyone laughed. She said that was the most honest reason for a habit she had heard all year. I have given the same advice to the younger students in our debate club every autumn since."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "over by"
+          },
+          {
+            "kind": "contains",
+            "value": "350"
+          }
+        ]
+      },
+      {
+        "id": "too-short-is-refused",
+        "given": {
+          "essay-type": "common-app",
+          "essay": "Too short to score."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Add at least 50 words"
+          }
+        ],
+        "expectedState": "error"
+      },
+      {
+        "id": "hook-mode-flags-cliche",
+        "given": {
+          "essay-type": "hook",
+          "essay": "Ever since I was a child, I have always been passionate about science and discovery."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Opening hook"
+          },
+          {
+            "kind": "contains",
+            "value": "Rule scan"
+          },
+          {
+            "kind": "contains",
+            "value": "Ever since I was a child"
+          }
+        ],
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The free score is computed in the visitor's own browser with plain rules and word statistics; the essay text is never sent to the site's server and no account is asked for. Only a paid cloud generatio"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":true,"requiresBilling":true},
+  "publicSalesAllowed": true,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "ab9e0dfc9d545990227e61273436d2c910486ed84c0cdb3010b412c400967348",
+  "assetPlan": [
+  {
+    "path": "/images/entities/rmce-own.svg",
+    "subject": "Rate My College Essay",
+    "purpose": "",
+    "alt": "Rate My College Essay",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rmce-own",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/essayace-entry.svg",
+    "subject": "EssayAce (college-essay-grader.com)",
+    "purpose": "",
+    "alt": "EssayAce (college-essay-grader.com)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "essayace-entry",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/river-entry.svg",
+    "subject": "River (meetriver.com)",
+    "purpose": "",
+    "alt": "River (meetriver.com)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "river-entry",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ceg-entry.svg",
+    "subject": "collegeessaygrader.ai",
+    "purpose": "",
+    "alt": "collegeessaygrader.ai",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ceg-entry",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cloud-generations.svg",
+    "subject": "Cloud generations",
+    "purpose": "",
+    "alt": "Cloud generations",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cloud generations",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/where-it-runs.svg",
+    "subject": "Where it runs",
+    "purpose": "",
+    "alt": "Where it runs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Where it runs",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/sign-up-needed.svg",
+    "subject": "Sign-up needed",
+    "purpose": "",
+    "alt": "Sign-up needed",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Sign-up needed",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/credits.svg",
+    "subject": "Credits",
+    "purpose": "",
+    "alt": "Credits",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Credits",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{\n  --background:#EDEFF6;--surface:#FFFFFF;--surface-alt:#F4F5FB;\n  --text:#101322;--text-quiet:#414867;\n  --accent:#2338C9;--accent-strong:#1B2CA3;--accent-press:#16248A;--on-accent:#FFFFFF;\n  --pen:#C8203C;--pen-soft:#FBEAED;\n  --line:#DDE0EC;--edge:#6E7794;--field:#E7E9F2;\n  --on-field-quiet:rgba(255,255,255,0.86);\n  --radius:14px;--radius-sm:9px;--radius-xs:6px;\n  --font-display:'Bodoni Moda',Georgia,'Times New Roman',serif;\n  --font-ui:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;\n}\nhtml{background:var(--background);}\nbody{background:var(--background);color:var(--text);font-family:var(--font-ui);font-size:17px;line-height:1.55;}\nh1,h2,h3,.ss-total{font-family:var(--font-display);font-weight:600;letter-spacing:-0.015em;text-wrap:balance;}\np,li{text-wrap:pretty;}\n::selection{background:#C9D0FF;color:#101322;}\n\n \n.ss-field-control,.ss-primary,.ss-secondary{border-radius:var(--radius-sm);}\n.ss-field-control{border:2px solid var(--edge);background:var(--surface);color:var(--text);}\n.ss-field-control:hover{border-color:var(--accent);}\n.ss-field-control::placeholder{color:#59617A;}\n.ss-field-control:disabled{background:#E4E7F0;color:#59617A;border-color:#9AA1B8;}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);}\n.ss-primary:hover{background:var(--accent-strong);border-color:var(--accent-strong);}\n.ss-primary:active{background:var(--accent-press);border-color:var(--accent-press);transform:translateY(1px);}\n.ss-primary[aria-disabled='true']{background:#B7BFE3;border-color:#B7BFE3;color:#FFFFFF;}\n.ss-secondary{background:var(--surface);color:var(--text);border:2px solid var(--text);}\n.ss-secondary:hover{background:#EEF0F8;}\n\n \n:focus-visible{outline:3px solid var(--accent-press);outline-offset:2px;}\n.ss-hero a:focus-visible,.ss-field-stage a:focus-visible,footer a:focus-visible,.ss-footer :focus-visible{outline:3px solid #FFFFFF;outline-offset:3px;}\n.ss-primary:focus-visible{outline:3px solid var(--accent-press);outline-offset:3px;}\n\n \n.ss-total{font-size:3.25rem;line-height:1;font-variant-numeric:tabular-nums;}\n.ss-bar{height:8px;border-radius:999px;background:var(--field);overflow:hidden;}\n.ss-bar-fill{height:100%;width:100%;border-radius:999px;background:var(--accent);transform-origin:left center;}\n.ss-bar-fill[data-low='true']{background:var(--pen);}\n.ss-points,.ss-figure{font-variant-numeric:tabular-nums;}\n.ss-chip-pen{background:var(--pen-soft);color:#8A1224;border-radius:var(--radius-xs);}\n.ss-flag-match{color:var(--pen);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px;}\n\n \n@keyframes rmBarGrow{from{transform:scaleX(0);}}\n@keyframes rmPenStroke{from{opacity:0;transform:scale(.92);}}\n@keyframes rmFadeUp{from{opacity:0;transform:translateY(6px);}}\n[data-state='success'] .ss-bar-fill{animation:rmBarGrow 260ms cubic-bezier(0.2,0,0,1) both;}\n[data-state='success'] .ss-pen-mark{animation:rmPenStroke 320ms cubic-bezier(0.2,0,0,1) both;}\n[data-state='success'] .ss-result-enter{animation:rmFadeUp 200ms cubic-bezier(0.2,0,0,1) both;}\n.ss-primary,.ss-secondary,.ss-field-control{transition:background-color 120ms ease,border-color 120ms ease,transform 80ms ease;}\n@media (prefers-reduced-motion:reduce){\n  *,*::before,*::after{animation:none!important;transition:none!important;}\n  .ss-bar-fill{transform:none!important;}\n}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "essay-grader"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Essay graders",
+    "links": [
+      {
+        "label": "College essay grader",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Plans and help",
+    "links": [
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Rate My College Essay is an independent site run by its owner, not affiliated with the Common Application, the University of California or any college. It sells coaching and feedback only — your draft stays yours, and a score is a rubric estimate, not an admissions prediction."
+}

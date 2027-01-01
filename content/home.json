@@ -1,0 +1,439 @@
+{
+  "title": "College Essay Grader — Free Instant Score & Feedback",
+  "description": "Paste a Common App, UC PIQ, supplemental or transfer essay and get a free score out of 100, five rubric bars and the two fixes that cost you most.",
+  "h1": "College Essay Grader",
+  "heroText": "Rate My College Essay grades your draft in seconds, free and without an account. Paste any college application essay, pick its type, and get a score out of 100, five admissions rubric bars and the two fixes that cost you the most points. The free score runs on your own device — no sign-up, no email. When you want line-by-line comments from a stronger cloud model, credit packs start at $4.99. Start with a [college essay grader](/) score, then send the same draft to the [UC PIQ grader](/uc-piq-grader/) or the [Common App essay grader](/common-app-essay-grader/).",
+  "ctas": [
+    {
+      "label": "Grade my essay free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See credit packs",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Grade your draft now",
+      "body": "Choose the essay type, paste your draft, and press Score. The report appears on the same screen: a total out of 100, five rubric bars, your word-limit check and the two highest-priority fixes.",
+      "steps": [
+        {
+          "title": "Paste your draft",
+          "body": "Copy the essay from your document and paste it into the box. Nothing leaves your device for the free score."
+        },
+        {
+          "title": "Pick the essay type",
+          "body": "Common App personal statement, UC PIQ, supplemental or transfer. Each type carries its own word limit and rubric weighting."
+        },
+        {
+          "title": "Press Score",
+          "body": "You get the total, the five bars, the word-limit verdict and two fixes on the same screen. Re-score the revised draft to see exactly how much it improved."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the score is built",
+      "body": "Every number in this college essay grader comes from a fixed, type-specific admissions rubric that runs in your browser. No account is needed, and the essay never leaves your device for the free score.",
+      "steps": [
+        {
+          "title": "Your draft is measured against its type",
+          "body": "A Common App personal statement gets the 650-word limit and a narrative rubric. A UC PIQ gets the 350-word limit and the four-question format the University of California defines. Supplemental and transfer essays get their own limits."
+        },
+        {
+          "title": "Rule checks run first",
+          "body": "Opening-line check, cliché list, sentence and paragraph statistics, and word-limit math. The report labels these as rule scans so you know what was flagged and why."
+        },
+        {
+          "title": "The rubric turns checks into points",
+          "body": "Each dimension scores from the checks, weighted for the essay type. The same draft always produces the same score — re-run it and nothing changes, so improvements you make show up as real point gains."
+        },
+        {
+          "title": "Where the free report ends",
+          "body": "Sentence-by-sentence comments, an AI-tone risk scan and a deeper v1-to-v2 reading use a stronger cloud model and are part of the paid plans. The free score needs none of that: it is complete on its own."
+        },
+        {
+          "title": "Reading your report",
+          "body": "Start with the two named fixes, then the lowest bar. Each flag points at the sentence that triggered it, so you can see what moved the number before you edit."
+        },
+        {
+          "title": "Exporting and comparing",
+          "body": "Export the report and keep it beside the draft. Scoring each revision the same way builds a history for the essay, so a final check before submission shows how far the writing came."
+        }
+      ]
+    },
+    {
+      "id": "rubric",
+      "title": "The admissions rubric behind your score",
+      "body": "The score is not one vague number. Five dimensions, weighted by essay type, add up to the total — the same shape an admissions reader's rubric takes, applied to your draft with fixed rules.",
+      "items": [
+        {
+          "title": "Opening hook — 15 points",
+          "body": "Does the first line make a reader want the second? The opening hook check rewards a specific, concrete start and flags openers built from stock phrases."
+        },
+        {
+          "title": "Story and specificity — 25 points",
+          "body": "Scenes, names, details a reader can picture. Vague summary sentences and paragraph-length generalities cost points here."
+        },
+        {
+          "title": "Reflection and insight — 25 points",
+          "body": "What the story showed about you. Essays that tell an event but never say what it changed score low on this bar."
+        },
+        {
+          "title": "Prompt fit — 20 points",
+          "body": "Whether the draft answers the question its type asks. A PIQ that reads as a résumé, or a Common App essay with no personal stake, loses points."
+        },
+        {
+          "title": "Structure and clarity — 15 points",
+          "body": "Paragraph order, sentence length, and whether a tired reader can follow the arc. Overlong sentences and buried conclusions are flagged."
+        },
+        {
+          "title": "Weighting by essay type",
+          "body": "A narrative-heavy Common App essay leans on story and reflection. A UC PIQ leans on prompt fit and insight. The rubric weights each type separately, which is why the grader asks for the type before it scores. That type-specific admissions rubric is the difference between a score you can act on and a generic grade."
+        },
+        {
+          "title": "How points move",
+          "body": "Losses come in fixed steps: a stock opener costs most of the opening-hook bar; each added scene lifts story and specificity one step. Fixed steps make re-scores comparable across drafts."
+        },
+        {
+          "title": "90 and above",
+          "body": "Structure, specifics and stated reflection are all in place. Polish word choice, not substance."
+        },
+        {
+          "title": "80-89",
+          "body": "The draft reads like a real application essay. Usually one bar sits low — find it and aim the next edit there."
+        },
+        {
+          "title": "70-79",
+          "body": "Workable but summary-heavy. Scenes and stated insight are the missing pieces in most drafts at this band."
+        },
+        {
+          "title": "Below 70",
+          "body": "The draft still reads as summary or drifts off prompt. Fix the two named issues before polishing anything else."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example",
+      "body": "Here is what a real check looks like, with the input and the output the grader returned for it.",
+      "steps": [
+        {
+          "title": "The input",
+          "body": "A 612-word Common App personal statement, first draft. It opened with 'Ever since I was a child, I have always been passionate about science.' and spent four paragraphs summarizing a robotics club season without a single scene."
+        },
+        {
+          "title": "The output",
+          "body": "Total 71/100. Opening hook 8/15 — the first line matched the cliché list. Story and specificity 14/25 — no scene longer than one sentence. Reflection 18/25, prompt fit 18/20, structure 13/15. Word limit: 612 of 650, pass. The two fixes named: replace the stock opener with the moment the robot failed, and cut one summary paragraph to make room for a scene."
+        },
+        {
+          "title": "The fix and the re-score",
+          "body": "The writer opened with the failure moment and added one specific scene: 71 became 84. Because the engine is deterministic, that 13-point gain is the rubric's honest verdict on the changes — not noise, not a new random roll."
+        },
+        {
+          "title": "Verify it yourself",
+          "body": "Paste a draft, note the score, change one thing, and re-score: this college essay grader returns the same number for the same text, every time. If a bar ever looks wrong to you, say so through the [contact page](/contact/) with the input and the score you expected — every report is reproducible, so a claimed error can be checked exactly."
+        },
+        {
+          "title": "A second example: a UC PIQ",
+          "body": "A 320-word PIQ answer scored 76. Prompt fit lost points because half the answer described the club rather than the applicant's role in it. The fix: cut background to two sentences and state one lesson learned."
+        },
+        {
+          "title": "The re-check",
+          "body": "After those edits the same engine returned 86. Ten points from two sentences is typical on a PIQ: specifics and stated reflection are its heaviest bars."
+        },
+        {
+          "title": "What the flags look like",
+          "body": "Every rule flag names its trigger — stock opener matched the cliché list, paragraphs averaging 90 words. You edit the sentence the flag points at, not the score."
+        },
+        {
+          "title": "When the number refuses to move",
+          "body": "If two revisions leave the score flat, check what the rubric can see. Swapping one vague phrase for another moves nothing; adding a scene, naming what a moment taught you, or answering the prompt's actual question does. The bars reward concrete detail and stated reflection, so aim your next edit at the lowest bar, not at the total."
+        }
+      ]
+    },
+    {
+      "id": "essay-types",
+      "title": "Every application essay type has its own rules",
+      "body": "This college essay grader adjusts its word limit and rubric weights to the type you choose. Dedicated pages for each type sit one click away.",
+      "items": [
+        {
+          "title": "Common App personal statement",
+          "body": "Seven prompts, 650 words, one essay for most of your list. Score it on the [Common App essay grader](/common-app-essay-grader/), built around narrative and reflection."
+        },
+        {
+          "title": "UC PIQs",
+          "body": "Four answers chosen from eight questions, 350 words each, sent to every UC campus. The [UC PIQ grader](/uc-piq-grader/) scores against the University of California's own format ([official PIQ rules](https://admission.universityofcalifornia.edu/how-to-apply/apply-by-selection/freshman-questions-guidance.html))."
+        },
+        {
+          "title": "Supplemental essays",
+          "body": "Why-us and why-major answers run short, so word discipline and prompt fit dominate. The [supplemental essay grader](/supplemental-essay-grader/) weights them accordingly."
+        },
+        {
+          "title": "Transfer essays",
+          "body": "A transfer essay must explain a path, not repeat a high-school story. The [transfer essay grader](/transfer-essay-grader/) checks that the draft answers the transfer prompt directly."
+        },
+        {
+          "title": "Openers alone",
+          "body": "If you are stuck on the first line, the [hook rater](/college-essay-hook-rater/) scores an opening hook on its own before you commit a full draft to it."
+        },
+        {
+          "title": "Topic choice",
+          "body": "Before you write, the [topic rater](/college-essay-topic-rater/) tells you whether an idea can carry 650 words or will collapse into summary."
+        },
+        {
+          "title": "Choosing among them",
+          "body": "Grade the draft you have. Still choosing a subject? Start with the topic rater. Draft stalls after line one? Score the hook alone first. One type per check keeps every score honest."
+        },
+        {
+          "title": "Why the type matters",
+          "body": "The same draft scores differently across types, because each carries its own word limit and rubric weights. Pick the type that matches the actual prompt before you paste, or the target is wrong."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free score, paid depth",
+      "body": "The full score report is free and needs no account. The paid plans add what a fixed rubric cannot do: sentence-by-sentence comments and an AI-tone risk scan from a stronger cloud model.",
+      "items": [
+        {
+          "title": "Free: the full score report",
+          "body": "Total, five bars, two fixes, word-limit check, rule scans, export. No sign-up, no daily counter. The free score runs on your device, so it never costs you anything."
+        },
+        {
+          "title": "Pro: $9 a month",
+          "body": "660 cloud generations a month for sentence-by-sentence comments and AI-tone risk scans across a whole application season. A yearly option costs $90 for the same monthly allowance."
+        },
+        {
+          "title": "Credit pack: $4.99 once",
+          "body": "160 cloud generations, bought once, never expiring — enough for line-by-line passes on a season's drafts without a subscription. [See what one pack unlocks](/pricing/)."
+        },
+        {
+          "title": "Which one fits you",
+          "body": "Start with the free college essay grader report on every draft. Want to know why a bar scored as it did? Sentence-level comments answer that; a $4.99 pack covers a season of spot checks."
+        }
+      ],
+      "table": {
+        "caption": "Where Rate My College Essay fits among essay graders, as of 31 Dec 2026",
+        "columns": [
+          "Grader",
+          "Free score before sign-up",
+          "Entry paid price",
+          "Last checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Rate My College Essay",
+              "Yes — full score report, no account",
+              "$4.99 one-time pack (160 cloud generations, never expire)",
+              "2026-12-31"
+            ],
+            "status": "working",
+            "recordKey": "rmce-own",
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "EssayAce (college-essay-grader.com)",
+              "One free grade per day, sign-up first",
+              "Essay Pack $9.99 (10 credits)",
+              "2026-12-31"
+            ],
+            "status": "working",
+            "recordKey": "essayace-entry",
+            "evidenceRefs": [
+              "ev_087"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://college-essay-grader.com/pricing"
+          },
+          {
+            "cells": [
+              "River (meetriver.com)",
+              "Tool gated behind sign-up",
+              "From $14/month",
+              "2026-12-31"
+            ],
+            "status": "working",
+            "recordKey": "river-entry",
+            "evidenceRefs": [
+              "ev_080"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://meetriver.com/pricing"
+          },
+          {
+            "cells": [
+              "collegeessaygrader.ai",
+              "First essay free",
+              "Pro plans, entry tier priced per month",
+              "2026-12-31"
+            ],
+            "status": "working",
+            "recordKey": "ceg-entry",
+            "evidenceRefs": [
+              "ev_069"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://collegeessaygrader.ai/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limits",
+      "title": "What this grader will not do",
+      "body": "This college essay grader scores, annotates and guides your own work. It never writes or rewrites your essay, and it is not a way around AI detection.",
+      "items": [
+        {
+          "title": "No ghostwriting",
+          "body": "Feedback only. If a comment suggests a direction, the sentences remain yours to write. This coaching boundary is part of the [terms](/terms/)."
+        },
+        {
+          "title": "No detection evasion",
+          "body": "The AI-tone risk scan flags prose that reads as machine-written so you can make it sound like you. It is not built to defeat detectors, and the site will not help with that."
+        },
+        {
+          "title": "No admission odds",
+          "body": "A score says how a draft reads against its rubric. It cannot predict whether any college admits you, and no grader can."
+        },
+        {
+          "title": "Where the rules end",
+          "body": "The free engine checks structure, clichés, openers and limits — not taste. A distinctive voice can score 78 while a safer draft scores 85; use the bars as directions, not a verdict on your story. Common App prompts change by cycle, so confirm this year's prompts at [commonapp.org](https://www.commonapp.org)."
+        },
+        {
+          "title": "No originality score",
+          "body": "The college essay grader reads your draft, not its history. It does not compare your writing against a database or return an originality percentage — the score is only about how your draft reads against its rubric."
+        },
+        {
+          "title": "Reading the bars together",
+          "body": "A draft can win the opening-hook bar and still lose points on reflection, because the five bars measure different skills. Fix the lowest bar first; the two named fixes already point at it. Chasing one favorite dimension while another sits near zero is the slowest way to a higher total."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions before you paste",
+      "body": "Short answers to what applicants ask that the sections above do not cover."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the free score really free?",
+      "answer": "Yes. The full report — total out of 100, five rubric bars, two fixes, word-limit check — runs on your own device with no sign-up, no email and no daily count. Only the paid plans add sentence-by-sentence comments and an AI-tone risk scan, which need a stronger cloud model."
+    },
+    {
+      "question": "Does my essay get uploaded?",
+      "answer": "For the free score, no. The grading runs in your browser and the text never leaves your device. If you buy a cloud generation for line-by-line comments, that request sends your text to the site's server to do the work."
+    },
+    {
+      "question": "How is this different from other tools?",
+      "answer": "You see the full score report before any sign-up — several graders run a progress bar first and ask for an account before showing anything. The score is also reproducible: the same draft always returns the same number, so a revision's point gain is measurable."
+    },
+    {
+      "question": "Which essay types are supported?",
+      "answer": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. There are also dedicated raters for an opening hook on its own and for topic choice before you write."
+    },
+    {
+      "question": "Will it write my essay for me?",
+      "answer": "No. The site scores, annotates and guides your own writing and never produces sentences for your application. It also does not offer help with evading AI detection — the tone scan exists to flag machine-sounding prose so you can rewrite it yourself."
+    },
+    {
+      "question": "What's the catch?",
+      "answer": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ratemycollegeessay.com/#software",
+        "name": "Rate My College Essay",
+        "url": "https://ratemycollegeessay.com/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Free college essay grader that scores Common App, UC PIQ, supplemental and transfer drafts out of 100 with five admissions rubric bars and the two fixes that cost the most points.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "660 cloud generations a month"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "90.00",
+            "priceCurrency": "USD",
+            "description": "660 cloud generations a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "Credit pack",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "description": "160 cloud generations, one-time purchase, never expire"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Rate My College Essay",
+          "url": "https://ratemycollegeessay.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ratemycollegeessay.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the score really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The score out of 100, the five rubric bars and the two fixes are computed on your own device in your browser. No sign-up, no email and no payment sit in front of them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the score the same every time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The rubric engine is deterministic: the same essay and essay type return the same number, so a revision's point gain is measurable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which essay types are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common App personal statements, UC PIQs, supplemental essays and transfer essays each get their own word limit and rubric weighting. There are also dedicated raters for an opening hook on its own and for topic choice before you write."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it write my essay for me?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The site scores, annotates and guides your own writing and never produces sentences for your application. It also does not offer help with evading AI detection — the tone scan exists to flag machine-sounding prose so you can rewrite it yourself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What's the catch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The paid plans exist for depth, not for the score. Free gets you the complete rubric report; a $4.99 one-time pack or a $9 monthly plan adds line-by-line comments and AI-tone risk scans from a stronger cloud model. Nothing in the free report is held back."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

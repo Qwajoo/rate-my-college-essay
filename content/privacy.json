@@ -1,0 +1,67 @@
+{
+  "title": "Rate My College Essay — Privacy Policy",
+  "description": "Privacy at Rate My College Essay: free scores never leave your device, cloud drafts go to the site's server only, contact form messages are kept for the owner.",
+  "h1": "Privacy Policy",
+  "heroText": "What the site stores, for how long, and how to have it deleted. Free scores never leave your device; paid cloud generations are processed on the site's server and not used to train anything.",
+  "ctas": [
+    {
+      "label": "Ask a privacy question",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "data",
+      "title": "What we collect and keep",
+      "body": "The site is built to need as little of your data as the product allows.",
+      "items": [
+        {
+          "title": "Free in-browser scores",
+          "body": "The essay text is processed in your browser and never uploaded. We have no copy of it, so we cannot lose it or read it."
+        },
+        {
+          "title": "Cloud generations",
+          "body": "A paid cloud generation sends your draft and prompt to the site's server so a stronger cloud model can score it. Drafts sent this way are processed to produce your result and are not sold, shared or used to train models."
+        },
+        {
+          "title": "Account and payment data",
+          "body": "Checkout is handled by our payment provider; your card details go to the provider, not to us. We keep the account record (email, plan, generation balance) needed to deliver what you bought."
+        },
+        {
+          "title": "Contact form messages",
+          "body": "Messages sent through the contact form are kept by the site's own backend for the owner to answer, and are read only for that purpose."
+        }
+      ]
+    },
+    {
+      "id": "cookies-and-control",
+      "title": "Cookies, trackers and your control",
+      "body": "Your choices on this site are simple, and the defaults favour keeping your drafts to yourself.",
+      "items": [
+        {
+          "title": "Cookies",
+          "body": "The site uses only the essential cookies described on the [cookies page](/cookies/). No advertising trackers, no third-party analytics identifiers."
+        },
+        {
+          "title": "Deletion requests",
+          "body": "Ask through the [contact form](/contact/) and we delete your account record and any stored drafts; requests are handled within 30 days."
+        },
+        {
+          "title": "Other policies",
+          "body": "The conduct rules are in the [terms](/terms/), and refunds follow the [refund policy](/refund/). The free grader on the [home page](/) runs without any account at all."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://ratemycollegeessay.com/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rate My College Essay"
+    }
+  }
+}

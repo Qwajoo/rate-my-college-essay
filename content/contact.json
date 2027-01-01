@@ -1,0 +1,53 @@
+{
+  "title": "Contact Rate My College Essay",
+  "description": "Write to Rate My College Essay through the message form: a result that looks wrong, a missing feature, a billing question, or a privacy or deletion request.",
+  "h1": "Contact",
+  "heroText": "The message form below goes straight to the owner. One question per message, and include the details listed here so it can be answered without a follow-up round.",
+  "ctas": [
+    {
+      "label": "Score a draft free",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to include in your message",
+      "body": "Most messages fall into one of these, and each needs its own details to be actionable.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Paste the input (the prompt and, briefly, the text or a description of the draft) and the score or feedback you expected instead. 'The cliché flag fired on a sentence that is not one' is answerable; 'the grader is bad' is not."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say the essay type and the task you wanted done — for example, a PIQ shorter than 350 words, or a specific supplemental prompt format. Feature requests shape the roadmap; the ones that recur get built."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Name the plan (Pro monthly, Pro yearly, or the $4.99 credit pack) and the email used at checkout. Refund requests are answered under the policy on the [refund page](/refund/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "State what you want deleted and the account email; the handling time is in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "Three things, said plainly. It does not write, rewrite or edit essays into final form — coaching and feedback only. It does not give admissions advice about your chances at a specific school. It does not review another applicant's essay on their behalf. For what the tool is and how it grades, see [about](/about/); to try it first, the free grader is on the [home page](/), and the plans are on [pricing](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact",
+    "url": "https://ratemycollegeessay.com/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rate My College Essay"
+    }
+  }
+}

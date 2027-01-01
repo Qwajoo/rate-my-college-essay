@@ -1,0 +1,24 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+_(none yet)_
+
+## Open issues
+_(none yet)_
+
+## Lessons
+- 2027-01-01 · Rate My College Essay (run 3): the direction is the "bluebook exam desk" — ultramarine #2338C9 field, white score sheet with the live rubric card as its right pane, #C8203C red pen only for the lowest bar and rule flags, — why: Earlier runs lost turns rediscovering the palette/type and re-breaking the phone header and control edges; the home render in run 3 measured the narrow stacked paste column, native select widget and sideways-scrolling header, all three fixed in the design syst (from run_4af03670-f0a)
+- 2027-01-01 · Rate My College Essay design: ultramarine #2338C9 exam field, white two-pane scorecard, #C8203C red pen, Bodoni Moda + Karla; control edge must be #6E7794 (not #9AA3C4) for 3:1 on white/paper; phone header folds 4 links  — why: The home's first render measured faint control borders (2.4:1), a wrapped phone header, a crushed scorecard and the report below the fold; all fixes are now in the design_system variant_defaults and prose so the build does not repeat them. (from run_2c2b0c46-b4d)

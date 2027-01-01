@@ -1,0 +1,79 @@
+{
+  "title": "Rate My College Essay — Terms of Use & Acceptable Use Policy",
+  "description": "Terms of use for Rate My College Essay: coaching-only boundaries, the six acceptable-use prohibitions, and how abuse reports are reviewed and enforced.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover what the service does, what you may not use it for, and what happens when the rules are broken. The rule that matters most: this is a feedback tool for your own work, not a ghostwriter.",
+  "ctas": [
+    {
+      "label": "Read the refund policy",
+      "href": "/refund/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "aup",
+      "title": "Acceptable use policy",
+      "body": "By using Rate My College Essay you agree to these rules. The service scores, annotates and guides your own writing; it never writes or rewrites an essay for submission and never offers help evading AI detection.",
+      "items": [
+        {
+          "title": "1. Lawful use only",
+          "body": "Do not use the site for anything illegal, or in a way that infringes others' rights, including copyright in drafts that are not yours."
+        },
+        {
+          "title": "2. No malicious abuse",
+          "body": "No attempts to overload, break into, scrape at scale, or circumvent the metering and payment of the service."
+        },
+        {
+          "title": "3. No content exploiting minors",
+          "body": "Content that sexualizes or exploits minors, including CSAM, is prohibited; attempts are reported to law enforcement."
+        },
+        {
+          "title": "4. No violent or self-harm content",
+          "body": "Do not submit material glorifying violence, terrorism, or self-harm."
+        },
+        {
+          "title": "5. No harassment or unlawful speech",
+          "body": "No hate speech, targeted harassment, or unlawful sexual content."
+        },
+        {
+          "title": "6. No impersonation or fraud",
+          "body": "No impersonating people or institutions, no fraudulent claims, no deepfakes, and no use of the tool on another applicant's essay without their consent."
+        },
+        {
+          "title": "Also expected of you",
+          "body": "Submit only drafts you have the right to submit, keep your account credentials to yourself, and accept that feedback is coaching: the essay that goes to a college must stay your own work."
+        }
+      ]
+    },
+    {
+      "id": "abuse",
+      "title": "Reporting and enforcement",
+      "body": "If you see the service used against these rules, report it through the message form on the [contact page](/contact/); billing disputes are handled under the [refund policy](/refund/) where they apply.",
+      "items": [
+        {
+          "title": "How reports are handled",
+          "body": "Every report is reviewed within three business days. We may ask you for the draft, plan or generation involved so we can act on something specific."
+        },
+        {
+          "title": "Enforcement ladder",
+          "body": "First, the content or behaviour is removed or blocked and the account holder is warned. Repeated or serious violations suspend the account and its unused generations. Fraud, CSAM, threats or impersonation skip the ladder: immediate termination, no refund of a balance spent against these terms, and cooperation with law enforcement where the law requires it."
+        },
+        {
+          "title": "Related policies",
+          "body": "How your data is handled is in the [privacy policy](/privacy/); what the plans cost is on [pricing](/pricing/); what the site is and is not, on [about](/about/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://ratemycollegeessay.com/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rate My College Essay"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Rate My College Essay",
+  "short_name": "Rate My College Essay",
+  "description": "Shipsite generated site for college essay grader",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edeff6",
+  "theme_color": "#edeff6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

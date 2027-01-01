@@ -1,0 +1,228 @@
+{
+  "title": "Rate My College Essay — Plans, Credit Packs & Pricing",
+  "description": "Rate My College Essay pricing: the free in-browser grader, Pro at $9 a month with 660 cloud generations, yearly plans, and $4.99 credit packs that never expire.",
+  "h1": "Plans and Pricing",
+  "heroText": "Use the college essay grader free in your own browser, or buy cloud generations for the deeper admissions-officer-style feedback. Every plan below is coaching and feedback only: your draft stays yours.",
+  "ctas": [
+    {
+      "label": "Start with the free grader",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Subscribe to Pro",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Subscribe yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy a credit pack",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pack-160",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "What each plan buys",
+      "body": "Three ways to pay, plus the free option. The free [college essay grader](/) runs entirely in your browser, so it costs nothing and needs no sign-up; the paid plans buy cloud generations, where a stronger cloud model reads your draft the way an admissions reader would.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. The full rubric score, cliché scan and AI-tone risk check run in your browser. Nothing is uploaded and there is no count to watch."
+        },
+        {
+          "title": "Pro",
+          "body": "$9 a month, 660 cloud generations a month, for essays you want read end to end: Common App personal statements, UC PIQs, supplemental and transfer drafts. Cancels anytime."
+        },
+        {
+          "title": "Pro (yearly)",
+          "body": "$90 a year. The same 660 cloud generations a month at $7.50 a month, save 17%. Billed $90 once a year. Cancels anytime."
+        },
+        {
+          "title": "Credit pack",
+          "body": "$4.99 once. 160 cloud generations in one purchase, and they never expire. Fits a final polish week: one personal statement, a few PIQs, the supplements left before the deadline."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Free vs paid, side by side",
+      "body": "One sentence sums it up: the free option scores your draft in your browser; the paid plans add cloud generations, where the essay is read end to end on the site's server.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "What you get",
+          "Free",
+          "Pro",
+          "Pro (yearly)",
+          "Credit pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$9 / month",
+              "$90 / year ($7.50 / month)",
+              "$4.99 once"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Cloud generations",
+              "none — sold on paid plans only",
+              "660 a month",
+              "660 a month",
+              "160 once"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Where it runs",
+              "in your browser",
+              "on the site's server",
+              "on the site's server",
+              "on the site's server"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Sign-up needed",
+              "no",
+              "comes with checkout",
+              "comes with checkout",
+              "comes with checkout"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Credits",
+              "n/a",
+              "reset each month",
+              "reset each month",
+              "never expire"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-31"
+          }
+        ],
+        "lastCheckedAt": "2026-12-31"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The questions buyers ask before checkout, answered as the terms state them."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the college essay grader really free?",
+      "answer": "Yes. The rubric score, cliché scan and AI-tone check run in your browser on your own device, so they cost nothing and never ask for sign-in. What is never free is a cloud generation: the deeper admissions-style read is sold on Pro or in credit packs, so a paid plan is the only way to get it."
+    },
+    {
+      "question": "What happens to my credits if I cancel?",
+      "answer": "Cancelling stops the next renewal, and your plan stays active to the end of the period you have paid for, so you can use the generations left in it. Credit packs are one-time purchases, so the 160 generations in a pack keep working even after a subscription ends."
+    },
+    {
+      "question": "Do credit packs expire?",
+      "answer": "No. A pack is a one-time purchase of 160 cloud generations, and those generations never expire. If your applications slip a cycle, the pack waits with you. That is the difference from Pro, where the 660 monthly generations reset each month and do not roll over."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes, under the policy on the [refund page](/refund/): ask within 14 days and unused purchases are refunded in full; a subscription is refunded within 14 days if barely used. Send the request through the message form on the contact page and it is answered within three business days."
+    },
+    {
+      "question": "Will the tool write or rewrite my essay?",
+      "answer": "No. Rate My College Essay sells coaching and feedback only. It scores, annotates and explains — what works, what a cliché costs you, where the prompt fit slips — but it never writes or rewrites your submission and never promises to evade AI detection. Your draft must stay your own work."
+    },
+    {
+      "question": "Where do the paid reads run?",
+      "answer": "Cloud generations run on the site's own server through a stronger cloud model; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [about page](/about/) explains what the deeper read can and cannot judge."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Rate My College Essay",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "url": "https://ratemycollegeessay.com/",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "660 cloud generations a month"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "90.00",
+            "priceCurrency": "USD",
+            "description": "660 cloud generations a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "Credit pack",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "description": "160 cloud generations, one-time purchase"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the college essay grader really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The rubric score, cliché scan and AI-tone check run in your browser on your own device, so they cost nothing and never ask for sign-in. Cloud generations are sold on Pro or in credit packs only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do credit packs expire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A pack is a one-time purchase of 160 cloud generations, and those generations never expire. Pro's 660 monthly generations reset each month and do not roll over."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
