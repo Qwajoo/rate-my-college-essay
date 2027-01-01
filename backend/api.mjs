@@ -61,16 +61,22 @@ async function insertEvent(env, name, path, props, sid, server = false) {
 
 function waffoFor(env) {
   const test = env.SHIPSITE_ENVIRONMENT === "preview";
+  if (!test && env.SHIPSITE_ENVIRONMENT !== "production") return null;
   const merchantId = test ? env.PAYMENT_TEST_MERCHANT_ID : env.PAYMENT_MERCHANT_ID;
   const privateKey = test ? env.PAYMENT_TEST_PRIVATE_KEY : env.PAYMENT_PRIVATE_KEY;
   if (!merchantId || !privateKey) return null;
   const pem = privateKey.replace(/\\n/g, "\n").trim();
   try { return { client: new WaffoPancake({ merchantId, privateKey: pem }), mode: test ? "test" : "live" }; }
-  catch (e) { console.error("waffoFor ctor failed:", e?.message ?? e); return null; }
+  catch { return null; }
 }
 const tierEnvVar = (tier) => "WAFFO_PRODUCT_" + tier.toUpperCase().replace(/-/g, "_");
-const productIdFor = (env, tier) =>
-  env[tierEnvVar(tier)] ?? plans.products?.[env.SHIPSITE_ENVIRONMENT === "preview" ? "test" : "live"]?.[tier] ?? null;
+function productIdFor(env, tier) {
+  const override = env[tierEnvVar(tier)];
+  if (env.SHIPSITE_ENVIRONMENT === 'production') return override ?? plans.products?.live?.[tier] ?? null;
+  const verified = plans.products?.test?.[tier];
+  if (env.SHIPSITE_ENVIRONMENT !== 'preview' || !verified || (override && override !== verified)) return null;
+  return verified;
+}
 
 /* ---------- sessions ---------- */
 
@@ -103,10 +109,20 @@ async function laneUsage(env, key) {
 // The one atomic grant, keyed by store, mode and provider order. The pay_orders
 // row's status flip pending -> paid is the guard: exactly one caller wins.
 async function grantOrder(env, row) {
+  if (env.SHIPSITE_ENVIRONMENT === 'preview') {
+    if (row.mode !== 'test' || !row.provider_order_id || row.provider_order_id === row.provider_session_id) return false;
+    const result = await env.DB.prepare(`UPDATE pay_orders SET status='paid', provider_order_id=?1, granted_at=?2, updated_at=?2
+      WHERE id=?3 AND status='pending' AND mode='test' AND store_id=?4 AND order_ref=?5 AND session_id=?6
+      AND provider_session_id=?7 AND (provider_order_id IS NULL OR provider_order_id=?1)
+      AND NOT EXISTS (SELECT 1 FROM pay_orders WHERE mode='test' AND store_id=?4 AND provider_order_id=?1 AND id<>?3)`)
+      .bind(row.provider_order_id, nowIso(), row.id, env.WAFFO_STORE_ID, row.order_ref, row.session_id, row.provider_session_id).run();
+    if (!result.meta.changes) return false;
+  } else {
   const updated = await env.DB.prepare(
     "UPDATE pay_orders SET status = 'paid', provider_order_id = COALESCE(?1, provider_order_id), granted_at = ?2, updated_at = ?2 WHERE id = ?3 AND status = 'pending'"
   ).bind(row.provider_order_id ?? row.provider_session_id ?? null, nowIso(), row.id).run();
   if (!updated.meta.changes) return false;
+  }
   await insertEvent(env, "purchase", "/api/pay/webhook", {
     plan: row.plan_id, amount_usd: row.amount_usd,
     order_id: await orderDigest(row.provider_session_id ?? row.id), provider: "waffo",
@@ -142,10 +158,10 @@ function testerAllowed(env, session, request) {
 
 function payStatus(env, authorized = false) {
   const waffo = waffoFor(env);
-  const mode = waffo ? waffo.mode : "setup";
+  const mode = env.SHIPSITE_ENVIRONMENT === 'preview' ? 'test' : waffo?.mode ?? 'setup';
   const catalog = Object.fromEntries(PAID_TIERS.map(t => [t, productIdFor(env,t)]));
   const products = Object.fromEntries(PAID_TIERS.filter((t) => catalog[t]).map((t) => [t, catalog[t]]));
-  return { keysBound: !!waffo, ready: !!(authorized && waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
+  return { keysBound: !!waffo, ready: !!(authorized && env.CHECKOUT_DISABLED !== "1" && waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
 }
 
 /* ---------- /api/pay/plan ---------- */
@@ -177,6 +193,13 @@ async function payPlan(request, env) {
 
 /* ---------- /api/pay/checkout ---------- */
 
+// Persist an opaque commitment to this project and product alongside the
+// order's explicit store, mode, buyer and pricing columns before redirect.
+async function checkoutReference(env, id, buyer, tier, product) {
+  return "rmce" + (await sha256hex(JSON.stringify([id, buyer, env.SHIPSITE_PROJECT_ID,
+    env.WAFFO_STORE_ID, "test", tier, product, plans.tiers[tier].billing_period, plans.tiers[tier].price_usd, "USD"]))).slice(0, 40);
+}
+
 async function payCheckout(request, env) {
   const url = new URL(request.url);
   const tier = url.searchParams.get("plan") ?? "";
@@ -197,14 +220,16 @@ async function payCheckout(request, env) {
       : json({ error: "unknown_plan", detail: "Choose pack-5 or pack-20." }, 400);
   }
   const waffo = waffoFor(env);
-  const productId = waffo && productIdFor(env, tier);
-  if (!waffo || !productId || !payStatus(env, authorized).ready) {
+  const status = payStatus(env, authorized);
+  const productId = status.products[tier];
+  if (['period','interval','billing_period'].some(k => url.searchParams.getAll(k).some(v => v !== plans.tiers[tier].billing_period))) return json({error:'wrong_interval'}, 400);
+  if (!waffo || !productId || !status.ready) {
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=unavailable#plans", url.origin).href, 302)
       : json({ error: "waffo_not_connected", detail: "Payments are not connected yet." }, 503);
   }
   const id = "ord_" + hex(24);
-  const orderRef = "rmce" + hex(20);
+  const orderRef = await checkoutReference(env, id, session.user_sub, tier, productId);
   const tierDef = plans.tiers[tier];
   await env.DB.prepare(
     "INSERT INTO pay_orders (id, account_email, plan_id, status, created_at, mode, session_id, order_ref, amount_usd, currency, period, store_id) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)"
@@ -276,6 +301,37 @@ async function providerOrderPaid(waffo, env, sessionId) {
   return null; // could not read — leave the grant to the signed webhook
 }
 
+// Preview: a signed event and a browser return are triggers, not evidence of payment.
+async function reconcileTest(env, row, expectedOrder) {
+  const waffo = waffoFor(env);
+  const tier = plans.tiers[row.plan_id];
+  if (waffo?.mode !== 'test' || row.mode !== 'test' || row.status !== 'pending' || !row.provider_session_id ||
+      !PAID_TIERS.includes(row.plan_id) || row.store_id !== env.WAFFO_STORE_ID || !row.store_id ||
+      row.period !== 'once' || row.currency !== 'USD' || row.amount_usd !== tier.price_usd) return false;
+  const product = payStatus(env, true).products[row.plan_id];
+  if (!product || row.order_ref !== await checkoutReference(env, row.id, row.session_id, row.plan_id, product)) return false;
+  try {
+    const result = await waffo.client.graphql.query({query: `query ($ref: String!) {
+      payments(filter: { orderMerchantExternalId: { eq: $ref } }) {
+        orderId status orderMerchantExternalId
+        onetimeOrder { id status storeId testMode checkoutSessionId productId currency
+          priceSnapshot { currency subtotal total discountAmount } }
+        refunds { id }
+      }
+    }`, variables: {ref: row.order_ref}});
+    const payments = result?.payments;
+    if (!Array.isArray(payments) || payments.length !== 1) return false;
+    const payment = payments[0], order = payment.onetimeOrder, price = order?.priceSnapshot;
+    const cents = Math.round(row.amount_usd * 100);
+    if (payment.status !== 'succeeded' || payment.orderMerchantExternalId !== row.order_ref ||
+        !Array.isArray(payment.refunds) || payment.refunds.length || !order?.id || order.id !== payment.orderId ||
+        (expectedOrder && order.id !== expectedOrder) || order.status !== 'completed' || order.testMode !== true ||
+        order.storeId !== row.store_id || order.checkoutSessionId !== row.provider_session_id || order.productId !== product ||
+        order.currency !== 'USD' || price?.currency !== 'USD' || price.subtotal !== cents || price.total !== cents || price.discountAmount !== 0) return false;
+    return await grantOrder(env, {...row, provider_order_id: order.id});
+  } catch { return false; }
+}
+
 async function payReturn(request, env) {
   const url = new URL(request.url);
   const order = url.searchParams.get("order") ?? "";
@@ -289,7 +345,10 @@ async function payReturn(request, env) {
   if (row.status === "refunded") return json({ status: "refunded", order_id: row.id, plan: row.plan_id });
   if (!row.provider_session_id) return json({ status: "pending_verification", order_id: row.id });
   const waffo = waffoFor(env);
-  if (waffo) {
+  if (env.SHIPSITE_ENVIRONMENT === 'preview') {
+    if (testerAllowed(env, session, request) && await reconcileTest(env, row))
+      return json({status:'active', order_id:row.id, plan:row.plan_id});
+  } else if (waffo) {
     const paid = await providerOrderPaid(waffo, env, row.provider_session_id);
     if (paid) {
       await grantOrder(env, row);
