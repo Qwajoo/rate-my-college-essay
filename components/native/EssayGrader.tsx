@@ -118,91 +118,97 @@ function ScoreCard({
 
   return (
     <div className="st st-revised" data-result>
-      {isSample ? (
-        <p className="sample-note" data-shipsite-sample>
-          {revised ? <strong className="revised-badge">{s.revisedBadge}. </strong> : null}
-          {s.sampleNote}
-        </p>
-      ) : null}
-      <div className="score-top">
-        <p>
-          <span className="ss-total">{report.total}</span>{" "}
-          <span className="score-den">{s.totalSub}</span>
-        </p>
-        <p className="score-band">
-          <span className="chip-pen">{fill(s.bandChipTemplate, { band: bandLabel(report.band) })}</span>
-          {delta !== null ? (
-            <>
-              <br />
-              <span className="delta">
-                {fill(s.deltaTemplate, { from: prev?.total ?? report.total, to: report.total })} ·{" "}
-                {delta >= 0
-                  ? fill(s.gainTemplate, { delta })
-                  : fill(s.dropTemplate, { delta: Math.abs(delta) })}
-              </span>
-            </>
-          ) : null}
-        </p>
-      </div>
-      <ul className="bars" aria-label={s.dimensionsTitle}>
-        {report.dimensions.map((dim) => {
-          const isLowest = dim.key === lowest;
-          const pct = Math.round((dim.points / dim.max) * 100);
-          return (
-            <li className="bar-row" key={dim.key}>
-              <span className="bar-name">{DIMENSION_LABELS[dim.key]}</span>
-              <span
-                className="bar-track"
-                role="img"
-                aria-label={`${DIMENSION_LABELS[dim.key]}: ${dim.points} of ${dim.max}${
-                  isLowest ? ` — ${s.lowestHint}` : ""
-                }`}
-              >
-                <span
-                  className="bar-fill"
-                  data-low={isLowest || undefined}
-                  style={{ "--fill": `${pct}%` } as CSSProperties}
-                />
-              </span>
-              <span className="bar-points">
-                {dim.points}/{dim.max}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-      <p className="wordlimit">
-        <strong>{s.wordLimitTitle}</strong> {limitLine}
-      </p>
-      <div className="rule-scan">
-        <p className="rs-title">{s.flagsTitle}</p>
-        {report.flags.length ? (
-          report.flags.map((flag, i) => (
-            <p key={i}>
-              <span className="flag-match">{"\u201C"}{flag.match}{"\u201D"}</span>
-              {flag.opener ? ` ${s.flagsOpenerPrefix} ${s.flagsOpenerSuffix}` : ""}
+      <div className="ss-grid">
+        <div className="ss-stack">
+          {isSample ? (
+            <p className="sample-note" data-shipsite-sample>
+              {revised ? <strong className="revised-badge">{s.revisedBadge}. </strong> : null}
+              {s.sampleNote}
             </p>
-          ))
-        ) : (
-          <p>{s.flagsEmpty}</p>
-        )}
-      </div>
-      <div className="fixes-block">
-        <p className="rs-title">{s.fixesTitle}</p>
-        <ol className="fixes">
-          {report.fixes.length ? (
-            report.fixes.map((fix, i) => (
-              <li key={i}>
-                <strong>
-                  {s.fixWord} — {fix.title}.
-                </strong>{" "}
-                {fix.body}
-              </li>
-            ))
-          ) : (
-            <li>{s.fixesEmpty}</li>
-          )}
-        </ol>
+          ) : null}
+          <div className="score-top">
+            <p>
+              <span className="ss-total">{report.total}</span>{" "}
+              <span className="score-den">{s.totalSub}</span>
+            </p>
+            <p className="score-band">
+              <span className="chip-pen">{fill(s.bandChipTemplate, { band: bandLabel(report.band) })}</span>
+              {delta !== null ? (
+                <>
+                  <br />
+                  <span className="delta">
+                    {fill(s.deltaTemplate, { from: prev?.total ?? report.total, to: report.total })} ·{" "}
+                    {delta >= 0
+                      ? fill(s.gainTemplate, { delta })
+                      : fill(s.dropTemplate, { delta: Math.abs(delta) })}
+                  </span>
+                </>
+              ) : null}
+            </p>
+          </div>
+          <ul className="bars" aria-label={s.dimensionsTitle}>
+            {report.dimensions.map((dim) => {
+              const isLowest = dim.key === lowest;
+              const pct = Math.round((dim.points / dim.max) * 100);
+              return (
+                <li className="bar-row" key={dim.key}>
+                  <span className="bar-name">{DIMENSION_LABELS[dim.key]}</span>
+                  <span
+                    className="bar-track"
+                    role="img"
+                    aria-label={`${DIMENSION_LABELS[dim.key]}: ${dim.points} of ${dim.max}${
+                      isLowest ? ` — ${s.lowestHint}` : ""
+                    }`}
+                  >
+                    <span
+                      className="bar-fill"
+                      data-low={isLowest || undefined}
+                      style={{ "--fill": `${pct}%` } as CSSProperties}
+                    />
+                  </span>
+                  <span className="bar-points">
+                    {dim.points}/{dim.max}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+        <div className="ss-stack">
+          <p className="wordlimit">
+            <strong>{s.wordLimitTitle}</strong> {limitLine}
+          </p>
+          <div className="rule-scan">
+            <p className="rs-title">{s.flagsTitle}</p>
+            {report.flags.length ? (
+              report.flags.map((flag, i) => (
+                <p key={i}>
+                  <span className="flag-match">{"\u201C"}{flag.match}{"\u201D"}</span>
+                  {flag.opener ? ` ${s.flagsOpenerPrefix} ${s.flagsOpenerSuffix}` : ""}
+                </p>
+              ))
+            ) : (
+              <p>{s.flagsEmpty}</p>
+            )}
+          </div>
+        </div>
+        <div className="fixes-block">
+          <p className="rs-title">{s.fixesTitle}</p>
+          <ol className="fixes">
+            {report.fixes.length ? (
+              report.fixes.map((fix, i) => (
+                <li key={i}>
+                  <strong>
+                    {s.fixWord} — {fix.title}.
+                  </strong>{" "}
+                  {fix.body}
+                </li>
+              ))
+            ) : (
+              <li>{s.fixesEmpty}</li>
+            )}
+          </ol>
+        </div>
       </div>
       <div className="sheet-foot">
         <button type="button" className="ss-ghost" onClick={download}>
@@ -404,48 +410,53 @@ export default function EssayGrader({
                 aria-describedby="essay-wordcount"
               />
             </div>
-            <button
-              type="button"
-              className="ss-primary"
-              onClick={runScore}
-              disabled={working}
-              aria-disabled={working || !ready ? "true" : undefined}
-            >
-              {working ? s.scoreButtonBusy : s.scoreButton}
-            </button>
-            <div className="ss-aux">
+            <div className="ss-cluster">
               <button
                 type="button"
-                className="ss-ghost"
-                onClick={() => loadExample("sample")}
+                className="ss-primary"
+                onClick={runScore}
                 disabled={working}
+                aria-disabled={working || !ready ? "true" : undefined}
               >
-                {s.loadExample}
+                {working ? s.scoreButtonBusy : s.scoreButton}
               </button>
-              <button
-                type="button"
-                className="ss-ghost"
-                onClick={() => loadExample("revised")}
-                disabled={working}
-              >
-                {s.loadRevised}
-              </button>
-              <button
-                type="button"
-                className="ss-ghost"
-                onClick={undo}
-                aria-disabled={undoDepth === 0 ? "true" : undefined}
-              >
-                {s.undo}
-              </button>
-              <button
-                type="button"
-                className="ss-ghost"
-                onClick={clearDraft}
-                disabled={working}
-              >
-                {s.clearDraft}
-              </button>
+              <details className="ss-tool-more">
+                <summary>More options</summary>
+                <div className="ss-aux">
+                  <button
+                    type="button"
+                    className="ss-ghost"
+                    onClick={() => loadExample("sample")}
+                    disabled={working}
+                  >
+                    {s.loadExample}
+                  </button>
+                  <button
+                    type="button"
+                    className="ss-ghost"
+                    onClick={() => loadExample("revised")}
+                    disabled={working}
+                  >
+                    {s.loadRevised}
+                  </button>
+                  <button
+                    type="button"
+                    className="ss-ghost"
+                    onClick={undo}
+                    aria-disabled={undoDepth === 0 ? "true" : undefined}
+                  >
+                    {s.undo}
+                  </button>
+                  <button
+                    type="button"
+                    className="ss-ghost"
+                    onClick={clearDraft}
+                    disabled={working}
+                  >
+                    {s.clearDraft}
+                  </button>
+                </div>
+              </details>
             </div>
           </div>
         </div>
