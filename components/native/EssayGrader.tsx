@@ -20,7 +20,8 @@ import type { UiStrings } from "@/lib/ui-strings";
 
 /** {var} substitution for the string templates. Exported — the home page
  *  reuses it for the pricing table's checked-date line. */
-export function fill(template: string, vars: Record<string, string | number>): string {
+/** {var} substitution for string templates (server-safe copy of EssayGrader's fill). */
+function fill(template: string, vars: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>
     key in vars ? String(vars[key]) : match,
   );

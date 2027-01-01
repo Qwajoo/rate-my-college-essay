@@ -6,7 +6,7 @@
 // result on both widths.
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import EssayGrader, { fill } from "./EssayGrader";
+import EssayGrader from "./EssayGrader";
 import { uiStringsFor } from "@/lib/ui-strings";
 import {
   DIMENSION_LABELS,
