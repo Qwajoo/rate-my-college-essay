@@ -4,7 +4,6 @@
 //   GET  /api/pay/checkout  — creates a Waffo checkout session for one tier, 302 to the provider
 //   GET  /api/pay/return    — verifies the original checkout server-side and grants the entitlement
 //   POST /api/pay/webhook   — signature-verified provider events, idempotent grant
-//   GET  /api/pay/portal    — the buyer's Waffo billing portal
 //   POST /api/grade/cloud   — the metered cloud lane (signed-in, per-account allowance)
 //   POST /api/_site/contact — the contact form inbox
 //   POST /api/_site/events  — the analytics event inbox (browser events only)
@@ -15,7 +14,7 @@ import plans from "./plans.json";
 import { recordTrialTask } from "./trial-task.mjs";
 import { WaffoPancake, verifyWebhook } from "@waffo/pancake-ts";
 
-const PAID_TIERS = ["pro", "pro-annual", "pack"];
+const PAID_TIERS = ["pack-5", "pack-20"];
 const GRADE_TYPES = ["common-app", "uc-piq", "supplemental", "transfer"];
 const MOMENTS = new Set(["wait", "limit", "result", "export", "return", "page"]);
 const FUNNEL_RE = /^[a-z0-9][a-z0-9_.-]{0,39}$/i;
@@ -91,32 +90,14 @@ async function sessionFromRequest(env, request) {
 // Same shape lib/shipsite-auth.mjs accountTier reads: plans joined to orders,
 // provider-verified, not expired.
 async function entitlementFor(env, userSub) {
-  if (!env.DB) return { tier: "free", subscription: null, monthlyAllowance: 0, packCredits: 0 };
-  try {
-    const { results } = await env.DB.prepare(
-      `SELECT p.tier AS tier FROM plans p JOIN orders o ON o.id = p.order_id
-       WHERE p.user_id = ? AND typeof(p.expires_at) = 'integer' AND p.expires_at > ?
-         AND p.source = 'stripe_verified' AND o.status = 'paid'
-         AND o.stripe_session_id IS NOT NULL AND TRIM(o.stripe_session_id) != ''
-         AND o.amount_paid_usd > 0 AND o.currency = 'USD'`
-    ).bind("usr_" + userSub, Date.now()).all();
-    const rows = results ?? [];
-    const subs = rows.filter((r) => r.tier === "pro" || r.tier === "pro-annual");
-    const packs = rows.filter((r) => r.tier === "pack").length;
-    return {
-      tier: subs.length ? subs[0].tier : packs ? "pack" : "free",
-      subscription: subs.length ? subs[0].tier : null,
-      monthlyAllowance: subs.length ? 660 : 0,
-      packCredits: packs * 160,
-    };
-  } catch { return { tier: "free", subscription: null, monthlyAllowance: 0, packCredits: 0 }; }
+  const { results } = await env.DB.prepare(`SELECT plan_id FROM pay_orders WHERE session_id = ? AND status = 'paid' AND plan_id IN ('pack-5','pack-20') AND currency = 'USD' AND provider_order_id IS NOT NULL`).bind(userSub).all();
+  const packCredits = results.reduce((n, r) => n + (r.plan_id === 'pack-20' ? 20 : 5), 0);
+  return { tier: results.some(r => r.plan_id === 'pack-20') ? 'pack-20' : packCredits ? 'pack-5' : 'free', packCredits };
 }
 
 async function laneUsage(env, key) {
-  const month = new Date().toISOString().slice(0, 7);
-  const pro = (await env.DB.prepare("SELECT used FROM usage_counters WHERE account_email = ? AND period = ?").bind(key, month).first())?.used ?? 0;
-  const pack = (await env.DB.prepare("SELECT used FROM usage_counters WHERE account_email = ? AND period = ?").bind(key, "pack").first())?.used ?? 0;
-  return { month, pro, pack };
+  const row = await env.DB.prepare("SELECT used FROM usage_counters WHERE account_email = ? AND period = 'pack'").bind(key).first();
+  return { pack: row?.used ?? 0 };
 }
 
 // The one atomic grant, keyed by store, mode and provider order. The pay_orders
@@ -126,16 +107,6 @@ async function grantOrder(env, row) {
     "UPDATE pay_orders SET status = 'paid', provider_order_id = COALESCE(?1, provider_order_id), granted_at = ?2, updated_at = ?2 WHERE id = ?3 AND status = 'pending'"
   ).bind(row.provider_order_id ?? row.provider_session_id ?? null, nowIso(), row.id).run();
   if (!updated.meta.changes) return false;
-  const userId = "usr_" + (row.session_id ?? "unknown");
-  const orderId = "kit_" + row.id;
-  const now = Date.now();
-  const expires = row.plan_id === "pro" ? now + 31 * 864e5 : row.plan_id === "pro-annual" ? now + 366 * 864e5 : 4102444800000; // pack: no expiry
-  await env.DB.prepare(
-    "INSERT OR IGNORE INTO orders (id, user_id, tier_id, tier, status, stripe_session_id, amount_paid_usd, currency, created_at) VALUES (?,?,?,?,?,?,?,?,?)"
-  ).bind(orderId, userId, row.plan_id, row.plan_id, "paid", row.provider_session_id ?? "waffo", row.amount_usd, row.currency ?? "USD", nowIso()).run();
-  await env.DB.prepare(
-    "INSERT OR IGNORE INTO plans (user_id, tier, order_id, tier_id, expires_at, source) VALUES (?,?,?,?,?,'stripe_verified')"
-  ).bind(userId, row.plan_id, orderId, row.plan_id, expires).run();
   await insertEvent(env, "purchase", "/api/pay/webhook", {
     plan: row.plan_id, amount_usd: row.amount_usd,
     order_id: await orderDigest(row.provider_session_id ?? row.id), provider: "waffo",
@@ -165,9 +136,9 @@ function bucketLimited(key, cap = 60) {
 function payStatus(env) {
   const waffo = waffoFor(env);
   const mode = waffo ? waffo.mode : "setup";
-  const catalog = plans.products?.[mode] ?? {};
+  const catalog = Object.fromEntries(PAID_TIERS.map(t => [t, productIdFor(env,t)]));
   const products = Object.fromEntries(PAID_TIERS.filter((t) => catalog[t]).map((t) => [t, catalog[t]]));
-  return { keysBound: !!waffo, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
+  return { keysBound: !!waffo, ready: !!(waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
 }
 
 /* ---------- /api/pay/plan ---------- */
@@ -188,9 +159,7 @@ async function payPlan(request, env) {
     if (ent.tier !== "free") {
       paid = true; plan = ent.tier; limits = plans.tiers[ent.tier].limits;
       const usage = await laneUsage(env, session.user_sub);
-      used = ent.subscription
-        ? { cloud_generations: usage.pro, period: usage.month, credits: Math.max(0, usage.pro + ent.packCredits - usage.pro - usage.pack) }
-        : { cloud_generations: usage.pack, period: "lifetime", credits: Math.max(0, ent.packCredits - usage.pack) };
+      used = { cloud_generations: usage.pack, period: "lifetime", credits: Math.max(0, ent.packCredits - usage.pack) };
     }
   }
   return json({
@@ -215,17 +184,17 @@ async function payCheckout(request, env) {
   if (!session) {
     return wantsHtml(request)
       ? Response.redirect(new URL(`/api/auth/google/start?returnTo=${encodeURIComponent(request.url)}`, url.origin).href, 302)
-      : json({ error: "sign_in_required", detail: "Sign in to buy a plan or credit pack." }, 401);
+      : json({ error: "sign_in_required", detail: "Sign in to buy a credit pack." }, 401);
   }
   if (!PAID_TIERS.includes(tier)) {
     await insertEvent(env, "checkout_error", url.pathname, { reason: "invalid_plan", ...(isProbe(request) ? { probe: 1 } : {}) }, "", true);
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=error#plans", url.origin).href, 302)
-      : json({ error: "unknown_plan", detail: "plan must be one of pro, pro-annual, pack." }, 400);
+      : json({ error: "unknown_plan", detail: "Choose pack-5 or pack-20." }, 400);
   }
   const waffo = waffoFor(env);
   const productId = waffo && productIdFor(env, tier);
-  if (!waffo || !productId) {
+  if (!waffo || !productId || !payStatus(env).ready) {
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=unavailable#plans", url.origin).href, 302)
       : json({ error: "waffo_not_connected", detail: "Payments are not connected yet." }, 503);
@@ -247,7 +216,7 @@ async function payCheckout(request, env) {
       expiresInSeconds: 3600,
       orderMerchantExternalId: orderRef,
       metadata: {
-        shipsite_project_id: env.SHIPSITE_PROJECT_ID ?? "",
+        shipsite_project_id: env.SHIPSITE_PROJECT_ID,
         shipsite_tier_id: tier,
         shipsite_plan: tier,
         order_ref: orderRef,
@@ -276,10 +245,10 @@ async function payCheckout(request, env) {
 /* ---------- /api/pay/return ---------- */
 
 // Finds the provider order for one checkout session by querying the store's
-// one-time and subscription orders over GraphQL, whatever shape the API
+// one-time orders over GraphQL, whatever shape the API
 // answers with.
 async function providerOrderPaid(waffo, env, sessionId) {
-  for (const list of ["onetimeOrders", "subscriptionOrders"]) {
+  for (const list of ["onetimeOrders"]) {
     for (const shape of [`{ ${list}(storeId: "${env.WAFFO_STORE_ID}", limit: 50) { id status checkoutSessionId } }`,
                          `query($s: ID!) { ${list}(storeId: $s, limit: 50) { nodes { id status checkoutSessionId } } }`]) {
       try {
@@ -355,32 +324,6 @@ async function payWebhook(request, env) {
   return json({ received: true });
 }
 
-/* ---------- /api/pay/portal ---------- */
-
-async function payPortal(request, env) {
-  const url = new URL(request.url);
-  const session = await sessionFromRequest(env, request);
-  if (!session) {
-    return wantsHtml(request)
-      ? Response.redirect(new URL(`/api/auth/google/start?returnTo=${encodeURIComponent(url.pathname)}`, url.origin).href, 302)
-      : json({ error: "not_signed_in" }, 401);
-  }
-  const waffo = waffoFor(env);
-  if (!waffo) return wantsHtml(request)
-    ? htmlCard("Billing portal", "The billing portal is not connected yet. Email hello@ratemycollegeessay.com and we will handle your plan directly.")
-    : json({ error: "waffo_not_connected" }, 503);
-  try {
-    const link = await waffo.client.auth.createCustomerPortalLink({ storeId: env.WAFFO_STORE_ID, buyerIdentity: session.user_sub });
-    if (!link?.portalUrl) throw new Error("no_portal_url");
-    return wantsHtml(request)
-      ? new Response(null, { status: 302, headers: { Location: link.portalUrl, "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } })
-      : json({ portal_url: link.portalUrl, expires_at: link.expiresAt ?? null });
-  } catch {
-    return wantsHtml(request)
-      ? htmlCard("Billing portal", "The billing portal could not be opened just now. Email hello@ratemycollegeessay.com and we will handle your plan directly.")
-      : json({ error: "portal_failed" }, 502);
-  }
-}
 
 /* ---------- /api/grade/cloud ---------- */
 
@@ -394,25 +337,25 @@ async function gradeCloud(request, env) {
   if (words.length < 50 || words.length > 1000) return json({ error: "invalid_request", detail: "essay must be 50-1000 words." }, 400);
   const ent = await entitlementFor(env, session.user_sub);
   const usage = await laneUsage(env, session.user_sub);
-  const proRemaining = Math.max(0, ent.monthlyAllowance - usage.pro);
+  const cost = body.elite === true ? 3 : 1;
   const packRemaining = Math.max(0, ent.packCredits - usage.pack);
-  if (proRemaining + packRemaining <= 0) {
+  if (packRemaining < cost) {
     await recordTrialTask(env.DB, {
       analyticsAllowed: true, production: env.SHIPSITE_ENVIRONMENT === "production", realVisitor: true,
       probe: isProbe(request), test: false, sample: false,
       projectId: env.SHIPSITE_PROJECT_ID ?? null, jobId: await sha256hex(session.user_sub + ":cap"),
-      outcome: "error", completedAt: nowIso(), access: ent.tier, allowance: ent.monthlyAllowance || ent.packCredits,
+      outcome: "error", completedAt: nowIso(), access: ent.tier, allowance: ent.packCredits,
       hit: true, coveredFrom: null,
     });
-    return json({ error: "monthly_cap_exceeded", detail: ent.subscription ? "Your 660 cloud generations for this month are used up." : "Your credit pack is used up." }, 429);
+    return json({ error: "insufficient_credits", detail: "Not enough credits for this critique." }, 429);
   }
   if (!env.LLM_API_KEY) return json({ error: "llm_not_connected", detail: "The cloud lane is not connected yet." }, 503);
   const jobId = await sha256hex(`${session.user_sub}:${await sha256hex(words.join(" "))}:${body.essay_type}`).then((h) => h.slice(0, 24));
-  const lane = proRemaining > 0 ? { period: usage.month } : { period: "pack" };
-  const spent = await env.DB.prepare("UPDATE usage_counters SET used = used + 1 WHERE account_email = ? AND period = ?").bind(session.user_sub, lane.period).run();
-  if (!spent.meta.changes) await env.DB.prepare("INSERT INTO usage_counters (account_email, period, used) VALUES (?,?,1)").bind(session.user_sub, lane.period).run();
+  const spent = await env.DB.prepare(`INSERT INTO usage_counters (account_email, period, used) VALUES (?, 'pack', ?)
+    ON CONFLICT(account_email, period) DO UPDATE SET used = used + excluded.used WHERE used + excluded.used <= ?`).bind(session.user_sub, cost, ent.packCredits).run();
+  if (!spent.meta.changes) return json({ error: 'insufficient_credits' }, 429);
   const refund = async () => {
-    await env.DB.prepare("UPDATE usage_counters SET used = used - 1 WHERE account_email = ? AND period = ? AND used > 0").bind(session.user_sub, lane.period).run();
+    await env.DB.prepare("UPDATE usage_counters SET used = used - ? WHERE account_email = ? AND period = 'pack' AND used >= ?").bind(cost, session.user_sub, cost).run();
   };
   try {
     const base = (env.LLM_BASE_URL ?? "https://generativelanguage.googleapis.com/v1beta/openai").replace(/\/$/, "");
@@ -443,7 +386,7 @@ async function gradeCloud(request, env) {
       analyticsAllowed: true, production: env.SHIPSITE_ENVIRONMENT === "production", realVisitor: true,
       probe: isProbe(request), test: false, sample: false,
       projectId: env.SHIPSITE_PROJECT_ID ?? null, jobId, outcome: "ok", completedAt: nowIso(),
-      access: ent.tier, allowance: ent.monthlyAllowance + ent.packCredits, hit: false, coveredFrom: null,
+      access: ent.tier, allowance: ent.packCredits, hit: false, coveredFrom: null,
     });
     return json(out);
   } catch {
@@ -452,7 +395,7 @@ async function gradeCloud(request, env) {
       analyticsAllowed: true, production: env.SHIPSITE_ENVIRONMENT === "production", realVisitor: true,
       probe: isProbe(request), test: false, sample: false,
       projectId: env.SHIPSITE_PROJECT_ID ?? null, jobId, outcome: "error", completedAt: nowIso(),
-      access: ent.tier, allowance: ent.monthlyAllowance + ent.packCredits, hit: false, coveredFrom: null,
+      access: ent.tier, allowance: ent.packCredits, hit: false, coveredFrom: null,
     });
     return json({ error: "generation_failed", detail: "The grading model did not answer. Your credit was not spent." }, 502);
   }
@@ -508,7 +451,6 @@ async function legacyMe(request, env) {
     signedIn: true,
     user: { email: session.user_email, name: session.user_email?.split("@")[0] ?? null, picture: null },
     plan: ent.tier ?? "free",
-    subscription: !!ent.subscription,
   });
 }
 
@@ -525,7 +467,6 @@ export async function handleApi(request, env, _ctx) {
       case pathname === "/api/pay/checkout" && method === "GET": return await payCheckout(request, env);
       case pathname === "/api/pay/return" && method === "GET": return await payReturn(request, env);
       case pathname === "/api/pay/webhook" && method === "POST": return await payWebhook(request, env);
-      case pathname === "/api/pay/portal" && method === "GET": return await payPortal(request, env);
       case pathname === "/api/grade/cloud" && method === "POST": return await gradeCloud(request, env);
       case pathname === "/api/grade/cloud": return json({ error: "method_not_allowed" }, 405);
       case pathname === "/api/_site/contact" && method === "POST": return await siteContact(request, env);

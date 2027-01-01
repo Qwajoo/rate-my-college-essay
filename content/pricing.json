@@ -1,9 +1,9 @@
 {
   "title": "College Essay Grader Pricing — Plans, Credit Packs & Rates",
-  "description": "Rate My College Essay pricing: the free in-browser grader, Pro at $9 a month with 660 cloud generations, yearly plans, and $4.99 credit packs that never expire.",
+  "description": "College essay grader pricing: score your draft free without signing in. Get line-by-line AI feedback with 5 credits for $9.90 or 20 for $19.90, paid once.",
   "updatedAt": "2027-01-01",
   "h1": "Plans and Pricing",
-  "heroText": "Use the college essay grader free in your own browser, or buy cloud generations for the deeper admissions-officer-style feedback. Every plan below is coaching and feedback only: your draft stays yours.",
+  "heroText": "Use the college essay grader free in your own browser, or choose a one-time credit pack for the deeper admissions-officer-style feedback. Every plan below is coaching and feedback only: your draft stays yours.",
   "ctas": [
     {
       "label": "Start with the free grader",
@@ -11,86 +11,71 @@
       "primary": true
     },
     {
-      "label": "Subscribe to Pro",
+      "label": "Buy 5-Credit Pack · $9.90",
       "href": "/pricing/",
       "primary": false,
       "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "product": "pack-5",
+      "provider": "waffo"
     },
     {
-      "label": "Subscribe yearly",
+      "label": "Buy 20-Credit Pack · $19.90",
       "href": "/pricing/",
       "primary": false,
       "action": "checkout",
-      "product": "pro-yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy a credit pack",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pack-160",
-      "provider": "stripe"
+      "product": "pack-20",
+      "provider": "waffo"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "What each plan buys",
-      "body": "Three ways to pay, plus the free option. The free [college essay grader](/) runs entirely in your browser, so it costs nothing and needs no sign-up; the paid plans buy cloud generations, where a stronger cloud model reads your draft the way an admissions reader would.",
+      "body": "Two one-time packs, plus the free option. The free [college essay grader](/) runs entirely in your browser, so it costs nothing and needs no sign-up; credits unlock line-by-line critiques, where a stronger cloud model reads your draft the way an admissions reader would.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. The full rubric score, cliché scan and AI-tone risk check run in your browser. Nothing is uploaded and there is no count to watch."
+          "body": "Get an instant score out of 100, five rubric bars, a word-limit check, a rule scan and two prioritized fixes. No sign-in required."
         },
         {
-          "title": "Pro",
-          "body": "$9 a month, 660 cloud generations a month, for essays you want read end to end: Common App personal statements, UC PIQs, supplemental and transfer drafts. Cancels anytime."
+          "title": "5-Credit Pack",
+          "body": "Get five full line-by-line AI critiques with revision guidance. Use one credit per standard read, then revise in your own words. We never write your essay for you. No auto-renewal. Credits never expire."
         },
         {
-          "title": "Pro (yearly)",
-          "body": "$90 a year. The same 660 cloud generations a month at $7.50 a month, save 17%. Billed $90 once a year. Cancels anytime."
-        },
-        {
-          "title": "Credit pack",
-          "body": "$4.99 once. 160 cloud generations in one purchase, and they never expire. Fits a final polish week: one personal statement, a few PIQs, the supplements left before the deadline."
+          "title": "20-Credit Pack",
+          "body": "For multi-school applicants: get 20 full line-by-line AI critiques across your Common App essay, UC PIQs and supplemental essays. Save credits for later drafts. No auto-renewal. Credits never expire."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "Free vs paid, side by side",
-      "body": "One sentence sums it up: the free option scores your draft in your browser; the paid plans add cloud generations, where the essay is read end to end on the site's server.",
+      "body": "One sentence sums it up: the free option scores your draft in your browser; the paid plans add deep AI critiques, where the essay is read end to end on the site's server.",
       "table": {
         "caption": "Plan comparison",
         "columns": [
           "What you get",
           "Free",
-          "Pro",
-          "Pro (yearly)",
-          "Credit pack"
+          "5-Credit Pack",
+          "20-Credit Pack"
         ],
         "rows": [
           {
             "cells": [
               "Price",
               "$0",
-              "$9 / month",
-              "$90 / year ($7.50 / month)",
-              "$4.99 once"
+              "$9.90 once",
+              "$19.90 once"
             ],
             "status": "working",
             "observedAt": "2026-12-31"
           },
           {
             "cells": [
-              "Cloud generations",
-              "none — sold on paid plans only",
-              "660 a month",
-              "660 a month",
-              "160 once"
+              "Standard critiques",
+              "None",
+              "5",
+              "20"
             ],
             "status": "working",
             "observedAt": "2026-12-31"
@@ -98,21 +83,19 @@
           {
             "cells": [
               "Where it runs",
-              "in your browser",
-              "on the site's server",
-              "on the site's server",
-              "on the site's server"
+              "In your browser",
+              "On our server",
+              "On our server"
             ],
             "status": "working",
             "observedAt": "2026-12-31"
           },
           {
             "cells": [
-              "Sign-up needed",
-              "no",
-              "comes with checkout",
-              "comes with checkout",
-              "comes with checkout"
+              "Sign-in needed",
+              "No",
+              "Yes",
+              "Yes"
             ],
             "status": "working",
             "observedAt": "2026-12-31"
@@ -120,10 +103,9 @@
           {
             "cells": [
               "Credits",
-              "n/a",
-              "reset each month",
-              "reset each month",
-              "never expire"
+              "Not needed",
+              "Never expire",
+              "Never expire"
             ],
             "status": "working",
             "observedAt": "2026-12-31"
@@ -141,19 +123,19 @@
   "faq": [
     {
       "question": "Is the college essay grader really free?",
-      "answer": "Yes. The rubric score, cliché scan and AI-tone check run in your browser on your own device, so they cost nothing and never ask for sign-in. What is never free is a cloud generation: the deeper admissions-style read is sold on Pro or in credit packs, so a paid plan is the only way to get it."
+      "answer": "Yes. The instant score, five rubric bars, word-limit check, rule scan and two prioritized fixes run in your browser without sign-in. You only need credits for deeper feedback."
     },
     {
-      "question": "What happens to my credits if I cancel?",
-      "answer": "Cancelling stops the next renewal, and your plan stays active to the end of the period you have paid for, so you can use the generations left in it. Credit packs are one-time purchases, so the 160 generations in a pack keep working even after a subscription ends."
+      "question": "Do I need to cancel after my last draft?",
+      "answer": "No. Each pack is a one-time purchase. There is no auto-renewal or future payment to cancel. Buy more credits only when you need them."
     },
     {
       "question": "Do credit packs expire?",
-      "answer": "No. A pack is a one-time purchase of 160 cloud generations, and those generations never expire. If your applications slip a cycle, the pack waits with you. That is the difference from Pro, where the 660 monthly generations reset each month and do not roll over."
+      "answer": "No. Use a credit on your first draft today and save the rest for your next revision or another application cycle. Both packs work across essay types."
     },
     {
       "question": "Can I get a refund?",
-      "answer": "Yes, under the policy on the [refund page](/refund/): ask within 14 days and unused purchases are refunded in full; a subscription is refunded within 14 days if barely used. Send the request through the message form on the contact page and it is answered within three business days."
+      "answer": "Yes, under the policy on the [refund page](/refund/): ask within 14 days and unused purchases are refunded in full. Send the request through the message form on the contact page and it is answered within three business days."
     },
     {
       "question": "Will the tool write or rewrite my essay?",
@@ -161,7 +143,7 @@
     },
     {
       "question": "Where do the paid reads run?",
-      "answer": "Cloud generations run on the site's own server through a stronger cloud model — Google's Gemini, called through its official API; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [terms of use](/terms/) spell out the boundary: coaching and feedback only, never ghostwriting or AI-detection evasion."
+      "answer": "AI critiques run on the site's own server through a stronger cloud model — Google's Gemini, called through its official API; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [terms of use](/terms/) spell out the boundary: coaching and feedback only, never ghostwriting or AI-detection evasion."
     }
   ],
   "schema": {
@@ -178,28 +160,22 @@
             "@type": "Offer",
             "name": "Free",
             "price": "0",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "description": "Get an instant score out of 100, five rubric bars, a word-limit check, a rule scan and two prioritized fixes. No sign-in required."
           },
           {
             "@type": "Offer",
-            "name": "Pro",
-            "price": "9.00",
+            "name": "5-Credit Pack",
+            "price": "9.90",
             "priceCurrency": "USD",
-            "description": "660 cloud generations a month"
+            "description": "Get five full line-by-line AI critiques with revision guidance. Use one credit per standard read, then revise in your own words. We never write your essay for you. No auto-renewal. Credits never expire."
           },
           {
             "@type": "Offer",
-            "name": "Pro (yearly)",
-            "price": "90.00",
+            "name": "20-Credit Pack",
+            "price": "19.90",
             "priceCurrency": "USD",
-            "description": "660 cloud generations a month, billed yearly"
-          },
-          {
-            "@type": "Offer",
-            "name": "Credit pack",
-            "price": "4.99",
-            "priceCurrency": "USD",
-            "description": "160 cloud generations, one-time purchase"
+            "description": "For multi-school applicants: get 20 full line-by-line AI critiques across your Common App essay, UC PIQs and supplemental essays. Save credits for later drafts. No auto-renewal. Credits never expire."
           }
         ]
       },
@@ -211,7 +187,15 @@
             "name": "Is the college essay grader really free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The rubric score, cliché scan and AI-tone check run in your browser on your own device, so they cost nothing and never ask for sign-in. Cloud generations are sold on Pro or in credit packs only."
+              "text": "Yes. The instant score, five rubric bars, word-limit check, rule scan and two prioritized fixes run in your browser without sign-in. You only need credits for deeper feedback."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to cancel after my last draft?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Each pack is a one-time purchase. There is no auto-renewal or future payment to cancel. Buy more credits only when you need them."
             }
           },
           {
@@ -219,7 +203,31 @@
             "name": "Do credit packs expire?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. A pack is a one-time purchase of 160 cloud generations, and those generations never expire. Pro's 660 monthly generations reset each month and do not roll over."
+              "text": "No. Use a credit on your first draft today and save the rest for your next revision or another application cycle. Both packs work across essay types."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, under the policy on the [refund page](/refund/): ask within 14 days and unused purchases are refunded in full. Send the request through the message form on the contact page and it is answered within three business days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the tool write or rewrite my essay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Rate My College Essay sells coaching and feedback only. It scores, annotates and explains — what works, what a cliché costs you, where the prompt fit slips — but it never writes or rewrites your submission and never promises to evade AI detection. Your draft must stay your own work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the paid reads run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI critiques run on the site's own server through a stronger cloud model — Google's Gemini, called through its official API; the free in-browser grader never sends your essay anywhere. The site is independent, run by its owner, and the [terms of use](/terms/) spell out the boundary: coaching and feedback only, never ghostwriting or AI-detection evasion."
             }
           }
         ]

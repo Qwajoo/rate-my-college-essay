@@ -9,7 +9,7 @@
 //   - Signed out: one "Sign in" control (data-shipsite-google-login) from GET /api/auth/config: ready, a link to
 //     /api/auth/google/start?returnTo=<this page>. A failed config read can be retried without leaving the page.
 //   - Signed in: the avatar (the Google picture, else the initial) and the name or the email before the @
-//     (data-shipsite-account), opening a menu: the plan, Manage subscription (/api/pay/portal) for a subscriber or
+//     (data-shipsite-account), opening a menu: the plan, Credit packs (/api/pay/portal) for a subscriber or
 //     Upgrade on a free plan with an offer, and Sign out (POST /api/auth/logout with X-Requested-With: fetch,
 //     data-shipsite-sign-out — a button that fetches, never a bare link to the API).
 //   - The state is read from GET /api/auth/me on every page load and on pageshow (a page restored by Back), so the page
@@ -28,7 +28,7 @@ export type AccountUser = { email: string; name: string | null; picture: string 
 export type Account =
   | { status: "loading" }
   | { status: "signed-out"; signInReady: boolean; options?: Options; configUnavailable?: true }
-  | { status: "signed-in"; user: AccountUser; plan: string; subscription: boolean };
+  | { status: "signed-in"; user: AccountUser; plan: string };
 
 const HINT_COOKIE = "shipsite_session_hint";
 
@@ -46,7 +46,7 @@ function clearSessionHint(): void {
 }
 
 /** The signed-in user in an account answer, whatever its envelope ({data: …}, signedIn or authenticated). */
-export function accountOf(body: unknown): { user: AccountUser; plan: string; subscription: boolean } | null {
+export function accountOf(body: unknown): { user: AccountUser; plan: string } | null {
   const outer = body && typeof body === "object" ? body as Record<string, unknown> : null;
   const data = outer && outer.data && typeof outer.data === "object" ? outer.data as Record<string, unknown> : outer;
   if (!data || data.signedIn === false || data.authenticated === false) return null;
@@ -57,7 +57,7 @@ export function accountOf(body: unknown): { user: AccountUser; plan: string; sub
   return {
     user: { email, name: raw?.name ? String(raw.name) : null, picture: typeof raw?.picture === "string" && /^https:\/\//.test(raw.picture) ? raw.picture : null },
     plan,
-    subscription: data.subscription === true || (data.subscription === undefined && plan !== "free"),
+
   };
 }
 
@@ -137,7 +137,7 @@ export type AccountAreaLabels = {
 
 const ENGLISH: AccountAreaLabels = {
   google:"Continue with Google", email:"Email", emailLink:"Send sign-in link", sent:"Check your inbox for a sign-in link.", retry:"Could not send the link. Try again.", close:"Close",
-  signIn: "Sign in", retrySignIn: "Retry sign-in", comingSoon: "Sign-in coming soon", signOut: "Sign out", manage: "Manage subscription", upgrade: "Upgrade",
+  signIn: "Sign in", retrySignIn: "Retry sign-in", comingSoon: "Sign-in coming soon", signOut: "Sign out", manage: "Credit packs", upgrade: "Upgrade",
   account: "Account", plan: (name) => `Plan: ${name}`,
 };
 
@@ -149,7 +149,7 @@ export type AccountAreaProps = {
   planName?: (planId: string) => string;
   /** A real offer in the editor or a custom pricing page. Set null when sales are closed. */
   pricingHref?: string | null;
-  portalHref?: string;
+
   className?: string;
 };
 
@@ -298,7 +298,7 @@ function defaultPricingHref() {
 }
 
 /** The account area for a given account (what AccountArea renders; a page that already holds the account may use it). */
-export function AccountAreaView({ account, layout = "menu", labels, planName, pricingHref = defaultPricingHref(), portalHref = "/api/pay/portal", className }: AccountAreaProps & { account: Account }) {
+export function AccountAreaView({ account, layout = "menu", labels, planName, pricingHref = defaultPricingHref(), className }: AccountAreaProps & { account: Account }) {
   const words = { ...ENGLISH, ...labels };
   const [open, setOpen] = useState(false);
   const [retrying, setRetrying] = useState(false);
@@ -333,14 +333,12 @@ export function AccountAreaView({ account, layout = "menu", labels, planName, pr
     );
   }
 
-  const { user, plan, subscription } = account;
+  const { user, plan } = account;
   const shownPlan = planName?.(plan) ?? (plan === "free" ? "Free" : plan.charAt(0).toUpperCase() + plan.slice(1));
   const items = (
     <>
       <p style={look.meta}>{user.email}<br />{words.plan(shownPlan)}</p>
-      {subscription
-        ? <a href={portalHref} data-shipsite-billing-portal="true" style={look.item}>{words.manage}</a>
-        : plan === "free" && pricingHref?.trim() ? <a href={pricingHref} style={look.item}>{words.upgrade}</a> : null}
+      {pricingHref?.trim() ? <a href={pricingHref} style={look.item}>Credit packs</a> : null}
       <button type="button" data-shipsite-sign-out="true" onClick={leave} style={look.item}>{words.signOut}</button>
     </>
   );

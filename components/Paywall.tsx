@@ -41,15 +41,15 @@ export type PaywallMoment = "wait" | "limit" | "result" | "export" | "return";
 
 /** The entry offer, every field from the pricing contract. */
 export type PaywallOffer = {
-  /** The offer's id for the funnel (data-shipsite-offer): short, no spaces, such as "studio-intro". */
+  /** The offer's id for the funnel (data-shipsite-offer): short, no spaces, such as "pack-5". */
   id: string;
   /** The plan's tier id (data-product). */
   tierId: string;
-  /** The button's words with today's price: "Get Studio — $2 first month". */
+  /** The button's words with today's price: "Get 5 credits — $9.90 once". */
   button: string;
   /** The terms line under it: "then $9/month"; null when nothing follows today's price. */
   terms: string | null;
-  /** Straight to the plan's checkout: "/api/pay/checkout?plan=studio". */
+  /** Straight to the plan's checkout: "/api/pay/checkout?plan=pack-5". */
   href: string;
 };
 
@@ -284,7 +284,7 @@ export type WaitCompareProps = Marks & {
   freeSeconds: number | null | undefined;
   /** The paid path's typical time for this job, from the contract or measured runs; unknown renders nothing. */
   paidSeconds: number | null | undefined;
-  /** The two rows' names: "Free, on your device" and "Studio, on our server". */
+  /** The two rows' names: "Free, on your device" and "5-Credit Pack, on our server". */
   freeLabel: string;
   paidLabel: string;
   lang?: string;
@@ -362,7 +362,7 @@ export type LimitCardProps = Marks & {
   /** What just happened at the control, in one line, with the visitor's number. */
   title: string;
   limit: PlanAllowance;
-  /** The two rows' names: "Free" and "Studio". */
+  /** The two rows' names: "Free" and "5-Credit Pack". */
   freeLabel: string;
   paidLabel: string;
   /** The words for an unlimited paid allowance; required when limit.paid is null. */
