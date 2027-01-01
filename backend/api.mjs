@@ -80,7 +80,7 @@ async function sessionFromRequest(env, request) {
   try {
     const row = await env.DB.prepare("SELECT id, user_sub, user_email, expires_at FROM shipsite_sessions WHERE token_hash = ?").bind(await sha256hex(token)).first();
     if (!row) return null;
-    if (new Date(row.expires_at).getTime() <= Date.now()) return null;
+    if (!(Date.parse(row.expires_at) > Date.now())) return null;
     return row;
   } catch { return null; }
 }
@@ -133,12 +133,19 @@ function bucketLimited(key, cap = 60) {
 
 /* ---------- /api/pay/status ---------- */
 
-function payStatus(env) {
+// No approved tester identities. Catalog completeness alone is never permission.
+function testerAllowed(env, session, request) {
+  return env.SHIPSITE_ENVIRONMENT === 'preview' && !!session?.user_sub &&
+    new URL(request.url).origin === env.AUTHORIZED_PREVIEW_ORIGIN &&
+    (env.APPROVED_TESTER_SUBS || '').split(',').includes(session.user_sub);
+}
+
+function payStatus(env, authorized = false) {
   const waffo = waffoFor(env);
   const mode = waffo ? waffo.mode : "setup";
   const catalog = Object.fromEntries(PAID_TIERS.map(t => [t, productIdFor(env,t)]));
   const products = Object.fromEntries(PAID_TIERS.filter((t) => catalog[t]).map((t) => [t, catalog[t]]));
-  return { keysBound: !!waffo, ready: !!(waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
+  return { keysBound: !!waffo, ready: !!(authorized && waffo && env.SHIPSITE_PROJECT_ID && env.WAFFO_STORE_ID && PAID_TIERS.every(t => products[t])), tiers: plans.tiers, mode, project: env.SHIPSITE_PROJECT_ID ?? null, products };
 }
 
 /* ---------- /api/pay/plan ---------- */
@@ -146,13 +153,13 @@ function payStatus(env) {
 async function payPlan(request, env) {
   const url = new URL(request.url);
   const sessionId = url.searchParams.get("session_id");
-  if (sessionId && env.DB) {
-    const row = await env.DB.prepare("SELECT plan_id, status FROM pay_orders WHERE provider_session_id = ? OR provider_order_id = ? ORDER BY created_at DESC LIMIT 1").bind(sessionId, sessionId).first();
+  const session = await sessionFromRequest(env, request);
+  if (sessionId && session) {
+    const row = await env.DB.prepare("SELECT * FROM pay_orders WHERE provider_session_id = ? AND session_id = ?").bind(sessionId, session.user_sub).first();
     if (!row) return json({ status: "pending", plan: null, paid: false });
     const status = row.status === "paid" ? "active" : row.status === "refunded" ? "refunded" : row.status === "expired" ? "canceled" : "pending";
     return json({ status, plan: status === "active" ? row.plan_id : null, paid: row.status === "paid" });
   }
-  const session = await sessionFromRequest(env, request);
   let paid = false, plan = null, limits = plans.tiers.free.limits, used = {};
   if (session) {
     const ent = await entitlementFor(env, session.user_sub);
@@ -181,11 +188,8 @@ async function payCheckout(request, env) {
   const moment = url.searchParams.get("moment");
   if (MOMENTS.has(moment)) funnel.shipsite_moment = moment;
   const session = await sessionFromRequest(env, request);
-  if (!session) {
-    return wantsHtml(request)
-      ? Response.redirect(new URL(`/api/auth/google/start?returnTo=${encodeURIComponent(request.url)}`, url.origin).href, 302)
-      : json({ error: "sign_in_required", detail: "Sign in to buy a credit pack." }, 401);
-  }
+  const authorized = testerAllowed(env, session, request);
+  if (!authorized) return json({error:'checkout_unavailable'}, 403);
   if (!PAID_TIERS.includes(tier)) {
     await insertEvent(env, "checkout_error", url.pathname, { reason: "invalid_plan", ...(isProbe(request) ? { probe: 1 } : {}) }, "", true);
     return wantsHtml(request)
@@ -194,7 +198,7 @@ async function payCheckout(request, env) {
   }
   const waffo = waffoFor(env);
   const productId = waffo && productIdFor(env, tier);
-  if (!waffo || !productId || !payStatus(env).ready) {
+  if (!waffo || !productId || !payStatus(env, authorized).ready) {
     return wantsHtml(request)
       ? Response.redirect(new URL("/pricing/?checkout=unavailable#plans", url.origin).href, 302)
       : json({ error: "waffo_not_connected", detail: "Payments are not connected yet." }, 503);
@@ -230,7 +234,9 @@ async function payCheckout(request, env) {
       ? Response.redirect(new URL("/pricing/?checkout=error#plans", url.origin).href, 302)
       : json({ error: "checkout_failed" }, 502);
   }
-  await env.DB.prepare("UPDATE pay_orders SET provider_session_id = ?, provider_order_id = ?, updated_at = ? WHERE id = ?").bind(created.sessionId, created.sessionId, nowIso(), id).run();
+  if (!created.sessionId || !created.checkoutUrl) return json({error:'checkout_failed'},502);
+  const saved = await env.DB.prepare("UPDATE pay_orders SET provider_session_id = ?, updated_at = ? WHERE id = ? AND provider_session_id IS NULL AND status = 'pending'").bind(created.sessionId, nowIso(), id).run();
+  if (saved.meta.changes !== 1) return json({error:'checkout_not_saved'},503);
   await insertEvent(env, "checkout_started", url.pathname, {
     plan_id: tier, offer_id: funnel.shipsite_offer ?? null, variant: funnel.shipsite_variant ?? null,
     moment: funnel.shipsite_moment ?? null, ref: funnel.shipsite_ref ?? null,
@@ -274,7 +280,8 @@ async function payReturn(request, env) {
   const url = new URL(request.url);
   const order = url.searchParams.get("order") ?? "";
   if (!env.DB) return json({ error: "storage_unavailable" }, 503);
-  const row = order ? await env.DB.prepare("SELECT * FROM pay_orders WHERE id = ?").bind(order).first() : null;
+  const session = await sessionFromRequest(env, request);
+  const row = order && session ? await env.DB.prepare("SELECT * FROM pay_orders WHERE id = ? AND session_id = ?").bind(order, session.user_sub).first() : null;
   if (!row) return wantsHtml(request)
     ? htmlCard("Order not found", "We could not find that order reference. If you completed a purchase, sign in with the same Google account and the plan is applied automatically.")
     : json({ error: "order_not_found" }, 404);
@@ -462,7 +469,7 @@ export async function handleApi(request, env, _ctx) {
   const route = `${method} ${pathname}`;
   try {
     switch (true) {
-      case pathname === "/api/pay/status" && method === "GET": return json(payStatus(env));
+      case pathname === "/api/pay/status" && method === "GET": return json(payStatus(env, testerAllowed(env, await sessionFromRequest(env, request), request)));
       case pathname === "/api/pay/plan" && method === "GET": return await payPlan(request, env);
       case pathname === "/api/pay/checkout" && method === "GET": return await payCheckout(request, env);
       case pathname === "/api/pay/return" && method === "GET": return await payReturn(request, env);

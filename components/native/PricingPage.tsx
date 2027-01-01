@@ -27,7 +27,7 @@ function CheckoutLink({
   tier: string;
   ready: boolean | null;
 }) {
-  if (ready === false) return null;
+  if (ready !== true) return null;
   return (
     <a
       className="ss-primary plan-cta"
@@ -62,7 +62,7 @@ export default function PricingPage({
     fetch("/api/pay/status")
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (alive) setPayReady(Boolean(data && data.mode !== "setup" && data.ready === true));
+        if (alive) setPayReady(Boolean(data && data.mode === "test" && data.keysBound === true && data.ready === true));
       })
       .catch(() => {
         if (alive) setPayReady(false);

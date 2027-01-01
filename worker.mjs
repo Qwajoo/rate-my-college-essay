@@ -270,6 +270,10 @@ function withApiHeaders(response, env) {
 async function handleAny(request, env, ctx) {
   const { pathname } = new URL(request.url);
   if (pathname === "/api" || pathname.startsWith("/api/")) {
+    // No public sign-in during the free-first release. Existing sessions and
+    // logout still go through the bridge. There is no approved tester yet.
+    if (pathname.replace(/\/+$/, '') === '/api/auth/config') return withApiHeaders(Response.json({sign_in_ready:false}, {headers:{'Cache-Control':'no-store'}}), env);
+    if (pathname.startsWith('/api/auth/google/')) return withApiHeaders(Response.json({error:'sign_in_unavailable'}, {status:403}), env);
     const auth = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
     if (auth) return auth;
     const relay = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: () => false });
