@@ -512,7 +512,8 @@ async function legacyMe(request, env) {
 /* ---------- router ---------- */
 
 export async function handleApi(request, env, _ctx) {
-  const { pathname, method } = new URL(request.url);
+  const { pathname } = new URL(request.url);
+  const method = request.method;
   const route = `${method} ${pathname}`;
   try {
     switch (true) {

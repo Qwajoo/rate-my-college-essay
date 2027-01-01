@@ -284,4 +284,4 @@ async function handleAny(request, env, ctx) {
 // pages may opt into the inline-v1 flow (X-Shipsite-Checkout) that turns the
 // provider redirect into { redirect } JSON. This checkout returns a hosted
 // redirect or sign-in, so the site advertises the handoff.
-export default checkoutHandoff(handleAny, (request, env) => env.CHECKOUT_DISABLED === "1");
+export default { fetch: checkoutHandoff(handleAny, (request, env) => env.CHECKOUT_DISABLED === "1") };
