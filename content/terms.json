@@ -1,7 +1,7 @@
 {
   "title": "Rate My College Essay — Terms of Use & Acceptable Use Policy",
   "description": "Terms of use for Rate My College Essay: coaching-only boundaries, the six acceptable-use prohibitions, and how abuse reports are reviewed and enforced.",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "h1": "Terms of Use",
   "heroText": "These terms cover what the service does, what you may not use it for, and what happens when the rules are broken. The rule that matters most: this is a feedback tool for your own work, not a ghostwriter.",
   "ctas": [
@@ -50,7 +50,7 @@
     {
       "id": "abuse",
       "title": "Reporting and enforcement",
-      "body": "If you see the service used against these rules, report it through the message form on the [contact page](/contact/); one-time Waffo payments ($9.90 for 5 credits or $19.90 for 20) never renew automatically. Credits never expire. Billing disputes are handled under the [refund policy](/refund/) where they apply.",
+      "body": "If you see the service used against these rules, report it through the message form on the [contact page](/contact/) or email hello@ratemycollegeessay.com. One-time Waffo payments ($9.90 for 5 credits or $19.90 for 20) never renew automatically. Credits never expire. Billing disputes are handled under the [refund policy](/refund/) where they apply.",
       "items": [
         {
           "title": "How reports are handled",
@@ -62,7 +62,37 @@
         },
         {
           "title": "Related policies",
-          "body": "How your data is handled is in the [privacy policy](/privacy/); what the plans cost is on [pricing](/pricing/); the boundary between coaching and ghostwriting is the first rule of the acceptable use policy above."
+          "body": "How your data is handled is in the [privacy policy](/privacy/); what the plans cost is on [pricing](/pricing/); the full refund rules are on the [refund policy](/refund/) and summarized in the payment and refund section of [these terms](/terms/); the boundary between coaching and ghostwriting is the first rule of the acceptable use policy above."
+        }
+      ]
+    },
+    {
+      "id": "payments-refunds",
+      "title": "One-time payments and refunds",
+      "body": "The [Terms of Use](/terms/) govern two one-time credit packs paid through Waffo: the 5-Credit Pack ($9.90, 5 uses) and the 20-Credit Pack ($19.90, 20 uses). Each pack is a one-time purchase with no subscription and no auto-renewal, so there is no recurring payment to cancel. Credits never expire. Full refund terms are published in the [refund policy](/refund/); the rules below are identical.",
+      "items": [
+        {
+          "title": "14-day unused-pack refund",
+          "body": "You may request a full refund within 14 days of purchase if the credit pack has been completely unused (zero credits used). Email hello@ratemycollegeessay.com or use the message form on the [contact page](/contact/) with the checkout email and purchase date."
+        },
+        {
+          "title": "Used packs and technical failures",
+          "body": "A credit pack is not refundable once any credit from it has been used. If a site technical failure prevents a score or critique from being delivered, no credit is deducted; any credit deducted in error is returned or restored in full."
+        },
+        {
+          "title": "Refund timing and payment method",
+          "body": "Approved refunds are returned to the original payment method within 5–10 business days after the request is reviewed and approved. Refund conduct remains subject to the acceptable use rules above; a balance spent against those rules is not refundable. See the [refund policy](/refund/) for the complete policy."
+        }
+      ]
+    },
+    {
+      "id": "disclaimers",
+      "title": "Disclaimers and Limitation of Liability",
+      "body": "Rate My College Essay provides coaching and automated feedback only. Scores, critiques and suggestions are informational, do not guarantee admission, scholarships or any particular outcome, and are not professional admissions counseling. Your essays and application decisions remain your responsibility.",
+      "items": [
+        {
+          "title": "Service provided as available",
+          "body": "We work to keep the service accurate and available but do not warrant that every critique will be error-free or that access will always be uninterrupted. To the extent permitted by law, liability arising from a paid pack is limited to the amount you paid for that pack, and we are not liable for indirect or consequential losses."
         }
       ]
     }
