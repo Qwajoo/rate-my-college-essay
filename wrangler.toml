@@ -70,10 +70,12 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://ratemycollegeessay-com.ltao-litao.workers.dev"
+NEXT_PUBLIC_SITE_URL = "https://ratemycollegeessay.com"
 SHIPSITE_ENVIRONMENT = "production"
 SHIPSITE_PROJECT_ID = "prj_101bed62-719"
 WAFFO_STORE_ID = "STO_3wpZalIP96VO34YkgAtF0O"
+WAFFO_PRODUCT_PACK_5 = "PROD_4kkLoa6kw7So6C5vWe5oYu"
+WAFFO_PRODUCT_PACK_20 = "PROD_6JZz9rEwLM1TNHh1QgTyhR"
 
 [[env.production.d1_databases]]
 binding = "DB"
