@@ -1,7 +1,7 @@
 {
   "title": "Rate My College Essay — Terms of Use & Acceptable Use Policy",
   "description": "Terms of use for Rate My College Essay: coaching-only boundaries, the six acceptable-use prohibitions, and how abuse reports are reviewed and enforced.",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "h1": "Terms of Use",
   "heroText": "These terms cover what the service does, what you may not use it for, and what happens when the rules are broken. The rule that matters most: this is a feedback tool for your own work, not a ghostwriter.",
   "ctas": [
@@ -50,7 +50,7 @@
     {
       "id": "abuse",
       "title": "Reporting and enforcement",
-      "body": "If you see the service used against these rules, report it through the message form on the [contact page](/contact/); one-time Waffo payments ($9.90 for 5 credits or $19.90 for 20) never renew automatically. Credits never expire. Billing disputes are handled under the [refund policy](/refund/) where they apply.",
+      "body": "If you see the service used against these rules, report it through the message form on the [contact page](/contact/) or email hello@ratemycollegeessay.com; one-time Waffo payments ($9.90 for 5 credits or $19.90 for 20) never renew automatically. Credits never expire. Billing disputes are handled under the [refund policy](/refund/) where they apply.",
       "items": [
         {
           "title": "How reports are handled",
@@ -63,6 +63,24 @@
         {
           "title": "Related policies",
           "body": "How your data is handled is in the [privacy policy](/privacy/); what the plans cost is on [pricing](/pricing/); the boundary between coaching and ghostwriting is the first rule of the acceptable use policy above."
+        }
+      ]
+    },
+    {
+      "id": "disclaimers-liability",
+      "title": "Disclaimers and Limitation of Liability",
+      "items": [
+        {
+          "title": "Coaching Reference Only — No Admissions Guarantee",
+          "body": "Scores, rubric bars, and AI feedback are provided only as educational writing-coaching references. They do not predict admissions outcomes or guarantee higher scores or admission to any school. You are responsible for your final essays and decisions."
+        },
+        {
+          "title": "Service Provided \"As Is\"",
+          "body": "The service is provided AS IS and AS AVAILABLE, without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, or accuracy of AI outputs."
+        },
+        {
+          "title": "Limitation of Liability",
+          "body": "To the maximum extent permitted by law, Rate My College Essay is not liable for indirect, incidental, consequential, or punitive damages or for outcomes from using the feedback. Its total cumulative liability is capped at the amount you paid to Rate My College Essay during the 12 months preceding the claim."
         }
       ]
     }
